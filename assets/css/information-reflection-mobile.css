@@ -1,0 +1,29 @@
+/* Figma 1706:3085 — mobile background/purpose revision only.
+   The decoration is byte-identical to the existing 1706:402 export. */
+body.system-background-page .info-content .reflection-mobile-break { display: none; }
+
+@media (width < 760px) {
+  body.system-background-page .info-content .info-page-title { margin-bottom: 16px; }
+  body.system-background-page .info-content .info-intro-hero {
+    min-height: 0;
+    margin-bottom: 48px;
+    padding: 24px 16px;
+    background-image: url('../images/information/advance-directive/advance-decoration-1706.svg');
+    background-size: 232px 232px;
+    background-position: right -124px top -92px;
+  }
+  body.system-background-page .info-intro-hero__icon { display: none; }
+  body.system-background-page .info-intro-hero__copy { gap: 8px; }
+  body.system-background-page .info-intro-hero .reflection-desktop-break { display: none; }
+  body.system-background-page .info-content .reflection-mobile-break,
+  body.system-background-page .info-intro-hero .reflection-shared-break { display: initial; }
+  body.system-background-page .info-content .info-intro-hero p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22.5px;
+  }
+  body.system-background-page .system-background-meaning__copy br { display: initial; }
+}

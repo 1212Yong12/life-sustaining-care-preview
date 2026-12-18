@@ -1,0 +1,267 @@
+/* Registered-institution overview: Figma 2001:2398. Shared card styles remain reusable. */
+body.page-overview .subpage-content > h1 {
+  margin-bottom: 40px;
+}
+
+.page-overview .content-section {
+  margin-top: 80px;
+}
+
+.page-overview .content-section:first-of-type {
+  margin-top: 0;
+}
+
+.page-overview .content-section > h2 {
+  color: #1d1d1d;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+.overview-program-list {
+  container-type: inline-size;
+  display: grid;
+  gap: 16px;
+}
+
+.overview-program {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  align-items: center;
+  gap: 80px;
+  padding: 40px;
+  border: 1px solid #d8d8d8;
+  border-radius: 12px;
+}
+
+.overview-program--advanced {
+  align-items: start;
+}
+
+.overview-program__lead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.overview-program__lead h3 {
+  margin: 0;
+  color: #2d2d2d;
+  font-size: 21px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.overview-program__lead img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.overview-program__rows {
+  display: grid;
+  gap: 32px;
+  min-width: 0;
+}
+
+.overview-program__row {
+  display: grid;
+  grid-template-columns: 198px 198px minmax(0, 1fr);
+  gap: 48px;
+  min-width: 0;
+  margin: 0;
+}
+
+.overview-program__field {
+  position: relative;
+  min-width: 0;
+}
+
+.overview-program__field + .overview-program__field::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -24px;
+  width: 1px;
+  background: #e4e4e4;
+  content: "";
+}
+
+.overview-program__field dt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  color: #2d2d2d;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.overview-program__field dt img {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.overview-program__field dd {
+  margin: 0;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.page-overview .overview-program__field dd + dd {
+  margin-top: 16px;
+}
+
+body.page-overview[data-portal-table-policy] .registered-overview-table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+body.page-overview[data-portal-table-policy] .registered-overview-table th {
+  height: auto;
+  padding: 8px 16px;
+  background: #f0f0f0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+body.page-overview[data-portal-table-policy] .registered-overview-table th:last-child {
+  width: 160px !important;
+}
+
+body.page-overview[data-portal-table-policy] .registered-overview-table td {
+  height: auto;
+  padding: 12px 16px;
+  border-bottom: 1px solid #cdd1d5;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.page-overview .registered-overview-process .steps {
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
+  min-height: 0;
+  padding: 40px 16px;
+}
+
+.page-overview .registered-overview-process .step {
+  min-width: 0;
+  width: auto;
+  color: #2d2d2d;
+}
+
+.page-overview .registered-overview-process .step > img {
+  display: block;
+  margin-inline: auto;
+}
+
+.page-overview .registered-overview-process .step b {
+  margin-top: 24px;
+  color: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.page-overview .registered-overview-process .step span {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.page-overview .registered-overview-process .step span + span {
+  font-weight: 400;
+}
+
+.page-overview .registered-overview-process .step-arrow {
+  align-self: center;
+}
+
+.page-overview .registered-overview-process .note {
+  margin-top: 24px;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+@media (width < 1240px) {
+  .page-overview .registered-overview-process .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+    padding: 32px 24px;
+  }
+
+  .page-overview .registered-overview-process .step-arrow { display: none; }
+}
+
+@media (width < 760px) {
+  body.page-overview[data-portal-table-policy] .registered-overview-table th:last-child {
+    width: 72px !important;
+  }
+}
+
+@media (width < 480px) {
+  .page-overview .registered-overview-process .steps { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container (max-width: 860px) {
+  .overview-program {
+    gap: 40px;
+    padding: 32px;
+  }
+
+  .overview-program__row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+  }
+
+  .overview-program__field + .overview-program__field::before {
+    left: -16px;
+  }
+}
+
+@container (max-width: 700px) {
+  .overview-program {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .overview-program__lead {
+    flex-direction: row;
+    gap: 16px;
+  }
+}
+
+@container (max-width: 540px) {
+  .overview-program__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .overview-program__field + .overview-program__field {
+    padding-top: 20px;
+    border-top: 1px solid #e4e4e4;
+  }
+
+  .overview-program__field + .overview-program__field::before {
+    content: none;
+  }
+
+  .overview-program__field dt {
+    margin-bottom: 8px;
+  }
+
+  .overview-program__rows > .overview-program__row + .overview-program__row {
+    padding-top: 32px;
+    border-top: 1px solid #d8d8d8;
+  }
+}

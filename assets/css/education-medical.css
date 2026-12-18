@@ -1,0 +1,203 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.medical-program-card {
+  display: grid;
+  grid-template-columns: 98px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 40px;
+  border: 1px solid #d8d8d8;
+  border-radius: 12px;
+}
+
+.medical-program-card + .medical-program-card {
+  margin-top: 16px;
+}
+
+.medical-program-card--advanced {
+  align-items: start;
+}
+
+.medical-program-card__icon {
+  width: 98px;
+  height: 98px;
+  object-fit: contain;
+}
+
+.medical-program-card--advanced .medical-program-card__icon {
+  margin-top: 8px;
+}
+
+.medical-program-card__rows,
+.medical-program-row {
+  min-width: 0;
+}
+
+.medical-program-row {
+  display: grid;
+  grid-template-columns: minmax(210px, .9fr) minmax(250px, 1.1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.medical-program-row + .medical-program-row {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #e4e4e4;
+}
+
+.medical-program-row__name,
+.medical-program-row__target {
+  min-width: 0;
+}
+
+.medical-program-row__name h3,
+.medical-program-row__name p,
+.medical-program-row__target p {
+  margin: 0;
+}
+
+.medical-program-row__name h3 {
+  margin-bottom: 8px;
+  color: #2d2d2d;
+  font-size: 25px;
+  line-height: 1.5;
+}
+
+.medical-program-row__name p,
+.medical-program-row__target p {
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.medical-program-row__target {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  padding-left: 24px;
+  border-left: 1px solid #e4e4e4;
+}
+
+.medical-program-row__target strong {
+  color: #2d2d2d;
+  font-size: 19px;
+}
+
+.page-medical-course .medical-course-tabs {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.page-medical-course .course-tabs a.is-active {
+  background: #ff8300;
+}
+
+.page-medical-course .goal-flow span:nth-child(1) {
+  --goal-color: #0e2b5e;
+}
+
+.page-medical-course .goal-flow span:nth-child(2) {
+  --goal-color: #773dbd;
+}
+
+.page-medical-course .goal-flow span:nth-child(3) {
+  --goal-color: #006072;
+}
+
+.page-medical-course .course-apply .button--primary {
+  border-color: #2d2d2d;
+  background: #2d2d2d;
+}
+
+.page-medical-schedule .filter-actions .button--primary {
+  border-color: #2d2d2d;
+  background: #2d2d2d;
+}
+
+@media (max-width: 900px) {
+  .medical-program-card {
+    padding: 32px;
+  }
+
+  .medical-program-row {
+    grid-template-columns: minmax(180px, .85fr) minmax(220px, 1.15fr);
+  }
+}
+
+@media (width < 760px) {
+  .page-medical-course .medical-course-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-medical-course .medical-course-tabs a:nth-child(3) {
+    border-top: 1px solid var(--course-tab-line);
+    border-left: 0;
+  }
+
+  .page-medical-course .medical-course-tabs a:nth-child(4) {
+    border-top: 1px solid var(--course-tab-line);
+  }
+
+  .medical-program-card {
+    grid-template-columns: 72px minmax(0, 1fr);
+    padding: 28px;
+  }
+
+  .medical-program-card__icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .medical-program-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .medical-program-row__target {
+    padding-top: 16px;
+    padding-left: 0;
+    border-top: 1px solid #e4e4e4;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 620px) {
+  .page-medical-course .medical-course-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .page-medical-course .medical-course-tabs a + a {
+    border-top: 1px solid var(--course-tab-line);
+    border-left: 0;
+  }
+
+  .page-medical-course .medical-course-tabs a.is-active {
+    border-radius: 0;
+  }
+
+  .medical-program-card {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    padding: 24px;
+  }
+
+  .medical-program-card--advanced .medical-program-card__icon {
+    margin-top: 0;
+  }
+
+  .medical-program-row__name h3 {
+    font-size: 21px;
+  }
+}

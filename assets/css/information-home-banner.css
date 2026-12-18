@@ -1,0 +1,57 @@
+/* PC banner controls: original group.svg, 500 × 56.
+   Keep the source vector at 1:1 scale; only the space between groups can grow.
+   Mobile keeps its separate Figma layout in information-home-mobile.css. */
+@media (min-width: 760px) {
+  .information-home .home-banner__controls {
+    top: 8px;
+    width: 152px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: url("../images/information/home/banner-controls.svg") no-repeat 0 -8px / 500px 56px;
+  }
+
+  /* The supplied vector includes the five decorative position indicators. */
+  .information-home .home-banner__controls span {
+    display: none;
+  }
+
+  .information-home .home-banner__controls button {
+    position: absolute;
+    top: 8px;
+    left: 100px;
+    width: 16px;
+    height: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 0;
+  }
+
+  .information-home .home-banner__controls button + button {
+    left: 120px;
+  }
+
+  .information-home .home-banner__head {
+    top: 8px;
+    gap: 8px;
+  }
+
+  .information-home .home-banner__head button {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: url("../images/information/home/banner-controls.svg") no-repeat -412px -8px / 500px 56px;
+    font-size: 0;
+  }
+
+  .information-home .home-banner__head button + button {
+    background-position: -460px -8px;
+  }
+
+  .information-home .home-banner button:focus-visible {
+    outline: 2px solid #006072;
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,68 @@
+/* 공통 웹폰트 */
+@font-face {
+  font-family: PretendardGOV;
+  src: url("../fonts/PretendardGOV-Regular.subset.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: PretendardGOV;
+  src: url("../fonts/PretendardGOV-Bold.subset.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* 공통 디자인 변수 */
+:root {
+  --orange: #ff8300;
+  --blue: #256ef4;
+  --ink: #1e2124;
+  --muted: #555;
+  --line: #d8d8d8;
+  --surface: #eef2f7;
+  --footer: #30333b;
+  --footer-dark: #272a32;
+  --content: 1200px;
+  --portal-gnb-active-color: #1d1d1d;
+  --portal-gnb-active-line-size: 4px;
+  --portal-gnb-divider-color: #cdd1d5;
+  --portal-table-header-bg: #f0f0f0;
+  --portal-table-header-text: #1d1d1d;
+  --portal-table-body-text: #464c53;
+  --portal-table-line: #cdd1d5;
+  --portal-gnb-hover-surface: #f8f8f8;
+  --portal-gnb-pressed-surface: #f0f0f0;
+  --portal-focus-color: #256ef4;
+}
+
+/* 문서 기본 스타일 */
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+body {
+  color: var(--ink);
+  background: #fff;
+  font-family: PretendardGOV, "Noto Sans KR", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* 본문 바로가기 */
+.skip-link {
+  position: fixed;
+  top: -60px;
+  left: 20px;
+  z-index: 1000;
+  padding: 10px 18px;
+  background: #fff;
+  border: 2px solid var(--blue);
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

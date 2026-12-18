@@ -1,0 +1,84 @@
+/* 작성 시 유의사항 — Figma 540:4144. Page-scoped content spacing. */
+.advance-precautions-page .document-page {
+  padding-bottom: 0;
+}
+
+.advance-precautions-page .info-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.advance-precautions-page .document-page .info-page-title {
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.advance-precautions-page .document-copy-section + .document-copy-section {
+  margin-top: 80px;
+}
+
+.advance-precautions-page .document-copy-section h2 {
+  margin: 0 0 24px;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.advance-precautions-page .document-copy-section ul,
+.advance-precautions-page .document-copy-section ol {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.advance-precautions-page .document-copy-section p,
+.advance-precautions-page .document-copy-section li {
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.advance-precautions-page .document-copy-section li {
+  position: relative;
+  min-width: 0;
+  padding-left: 32px;
+}
+
+.advance-precautions-page .document-copy-section li + li {
+  margin-top: 0;
+}
+
+.advance-precautions-page .document-copy-section li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--info-subtle);
+}
+
+.advance-precautions-page .document-copy-section .document-notice {
+  margin: 24px 0 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+@media (max-width: 1000px) {
+  .advance-precautions-page .precaution-desktop-break {
+    display: none;
+  }
+}

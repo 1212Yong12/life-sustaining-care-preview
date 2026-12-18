@@ -1,0 +1,14 @@
+/* Legal resources stay a bulletin-board table, including on phones.
+   Use the shared board type scale without shrinking dates or view counts. */
+.information-page .legal-pagination-mobile-icon { display: none; }
+@media (width < 760px) {
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table :is(th, td) { padding: 12px 4px; }
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table th { font-size: 15px; }
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table td { font-size: 17px; }
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table th:first-child { width: 52px !important; }
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table th:nth-child(3) { width: 100px !important; }
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table th:nth-child(4) { width: 56px !important; }
+  body[data-info-page='information-system-legal-resources.html'] .system-board-table :is(th, td):nth-child(n+3) {
+    white-space: nowrap !important;
+  }
+}

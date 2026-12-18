@@ -1,0 +1,90 @@
+/* 기록열람신청 안내 — Figma 599:14214. Keep shared banners and section gaps. */
+.record-access-page .system-record-callout {
+  margin-bottom: 40px;
+  padding: 24px 32px;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  border-radius: 12px;
+  background: #e6f5f4;
+  color: var(--info-text);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.record-access-page .system-record-callout p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.record-access-page .system-record-callout .system-callout__icon img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.information-page.record-access-page .system-content-section h2 {
+  margin: 0 0 24px;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  overflow-wrap: break-word;
+}
+
+.information-page.record-access-page .system-content-section h2:only-child {
+  margin-bottom: 0;
+}
+
+.information-page.record-access-page .system-bullets {
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.information-page.record-access-page .system-bullets li {
+  padding-left: 32px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.information-page.record-access-page .system-bullets li::before {
+  width: 6px;
+  height: 6px;
+  top: 10px;
+  left: 8px;
+  background: var(--info-subtle);
+}
+
+.information-page.record-access-page .system-external-button {
+  min-width: 64px;
+  margin: 12px 0 0 32px;
+  padding: 8px 12px;
+  gap: 4px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.information-page.record-access-page .system-external-button img {
+  flex: 0 0 16px;
+}
+
+@media (width < 760px) {
+  .information-page.record-access-page .system-content-section h2 {
+    font-size: 19px;
+    letter-spacing: 0;
+  }
+
+  .record-access-page .system-record-callout {
+    padding: 24px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

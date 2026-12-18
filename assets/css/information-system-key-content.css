@@ -1,0 +1,185 @@
+/* 주요내용 — 사전 결정 437:1124, 유보 및 중단 revision 597:9469. */
+.system-key-content-page .info-page-title {
+  letter-spacing: 1px;
+}
+
+.information-page.system-key-content-page .system-tabs {
+  margin-bottom: 40px;
+  border: 1px solid #b1b8be;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.information-page.system-key-content-page .system-tabs a {
+  height: 54px;
+  min-height: 54px;
+  padding: 0 16px;
+  border: 0;
+  color: var(--info-subtle);
+  font-size: 19px;
+  line-height: 29px;
+  white-space: nowrap;
+}
+
+.information-page.system-key-content-page .system-tabs a:first-child {
+  border-right: 1px solid #b1b8be;
+  border-radius: 7px 0 0 7px;
+}
+
+.information-page.system-key-content-page .system-tabs a:last-child {
+  border-radius: 0 7px 7px 0;
+}
+
+.information-page.system-key-content-page .system-tabs a.is-active {
+  color: #fff;
+  background: var(--info-primary);
+}
+
+.information-page.system-key-content-page .system-tabs a.is-active::after {
+  display: none;
+}
+
+.information-page.system-key-content-page .system-tabs a:focus-visible {
+  outline: 2px solid var(--info-primary);
+  outline-offset: -6px;
+}
+
+.information-page.system-key-content-page .system-tabs a.is-active:focus-visible {
+  outline-color: #fff;
+}
+
+.system-key-content-page .system-key-panel[hidden] {
+  display: none;
+}
+
+/* Without JavaScript both anchor destinations remain readable. */
+.system-key-content-page .system-key-panel + .system-key-panel {
+  margin-top: 40px;
+}
+
+.system-key-content-page .system-key-panel[hidden] + .system-key-panel {
+  margin-top: 0;
+}
+
+.system-key-content-page .system-callout--advance,
+.system-key-content-page .system-callout--withdrawal {
+  margin-bottom: 40px;
+  padding: 24px 32px;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  background: #e6f5f4;
+  color: var(--info-text);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 29px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.system-key-content-page .system-callout--advance p,
+.system-key-content-page .system-callout--withdrawal p {
+  min-width: 0;
+  flex: 1;
+  margin: 0;
+}
+
+.system-key-content-page .system-callout--advance .system-callout__icon img,
+.system-key-content-page .system-callout--withdrawal .system-callout__icon img {
+  display: block;
+  width: 60px;
+  height: 60px;
+}
+
+.system-key-content-page #advance-decision .system-bullets {
+  gap: 12px;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.system-key-content-page #advance-decision .system-bullets li {
+  padding-left: 32px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.system-key-content-page #advance-decision .system-bullets li::before {
+  width: 6px;
+  height: 6px;
+  top: 10px;
+  left: 8px;
+  background: var(--info-subtle);
+}
+
+.system-key-content-page .system-comparison {
+  margin-top: 40px;
+  border-top: 0;
+}
+
+.system-key-content-page .system-comparison .info-table th,
+.system-key-content-page .system-comparison .info-table td {
+  min-height: 0;
+  border-bottom: 0;
+  text-align: left;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.system-key-content-page .system-comparison .info-table th:first-child {
+  width: 200px;
+}
+
+.system-key-content-page .system-comparison .info-table thead th {
+  padding: 8px 16px;
+  box-shadow: inset 0 -1px 0 #c6c6c6;
+  background: #f0f0f0;
+  color: #131416;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 23px;
+}
+
+.system-key-content-page .system-comparison .info-table tbody th,
+.system-key-content-page .system-comparison .info-table tbody td {
+  padding: 12px 16px;
+  box-shadow: inset 0 -1px 0 var(--info-line);
+  background: #fff;
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.system-key-content-page .system-comparison:focus-visible {
+  outline: 2px solid var(--info-primary);
+  outline-offset: 4px;
+}
+
+@media (width < 760px) {
+  .information-page.system-key-content-page .system-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 24px;
+  }
+
+  .information-page.system-key-content-page .system-tabs a {
+    display: block;
+    height: auto;
+    min-height: 64px;
+    padding: 8px;
+    font-size: 17px;
+    line-height: 1.5;
+    white-space: normal;
+  }
+
+  .system-key-content-page .system-callout--advance,
+  .system-key-content-page .system-callout--withdrawal {
+    padding: 24px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .system-key-content-page .system-key-intro-break {
+    display: none;
+  }
+}

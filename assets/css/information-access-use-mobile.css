@@ -1,0 +1,40 @@
+/* Figma 1710:6393 — page-scoped mobile revision; desktop 1709:5535 stays intact.
+   Load after the shared information-content-spacing policy. */
+.advance-access-page .advance-access-mobile-intro { display: none; }
+
+@media (width < 760px) {
+  .advance-access-page .info-breadcrumb > span:last-child { display: none; }
+  .advance-access-page .document-page .info-page-title { margin-bottom: 24px; }
+  .advance-access-page .document-access-list { gap: 48px; }
+  .advance-access-page .document-access-item h2 {
+    margin-bottom: 16px;
+    color: #1e2124;
+    font-size: 19px;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+
+  .advance-access-page .document-process.advance-access-process { gap: 16px; }
+  .advance-access-page .document-process.advance-access-process > li {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .advance-access-page .document-process.advance-access-process > li:not(:last-child) {
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .advance-access-page .advance-access-step-copy {
+    flex: 1;
+    min-width: 0;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .advance-access-page .advance-access-step-title br,
+  .advance-access-page .advance-access-step-connector,
+  .advance-access-page .advance-access-desktop-intro { display: none; }
+  .advance-access-page .advance-access-mobile-intro { display: inline; }
+
+  .advance-access-page .advance-access-process + .document-access-bullets,
+  .advance-access-page .advance-access-registration-cards { margin-top: 16px; }
+}

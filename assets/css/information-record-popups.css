@@ -1,0 +1,122 @@
+/* Figma Page 10 · 454:43909. Overrides are isolated from directive popups. */
+.record-popup-page { padding: 0; background: #fff; align-content: start; }
+.record-popup-page [hidden] { display: none !important; }
+.record-popup-page .info-popup-frame { width: 760px; box-shadow: none; }
+.record-popup-page .info-popup-body { padding: 40px; }
+.record-popup-page .popup-page-title { font-size: 40px; }
+.record-popup-page .popup-progress__label { padding-right: 24px; }
+.record-popup-page .popup-progress__label strong { font-size: 15px; }
+.record-popup-page .popup-progress__marker.is-current { border: 0; box-shadow: none; }
+.record-popup-page .popup-progress__marker.is-current::after { content: ''; width: 14px; height: 14px; border: 1.6px solid #fff; border-radius: 50%; }
+.record-popup-page .popup-field-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.record-popup-page .popup-field--wide { grid-column: 1 / -1; }
+.record-popup-page .popup-field, .record-popup-page .popup-field input { min-width: 0; }
+.record-popup-page .popup-field input, .record-popup-page .popup-field select { font-size: 17px; }
+.record-popup-page .popup-button { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; }
+.record-popup-page :is(button, a, input, select):focus-visible { outline: 2px solid #006072; outline-offset: 3px; }
+.record-popup-page[data-record-step="1"] .info-popup-body { gap: 24px; }
+.record-popup-page[data-record-step="1"] .popup-title-stepper { margin-bottom: 16px; }
+.record-popup-page[data-record-step="1"] .popup-button-row { margin-top: 16px; }
+.record-popup-page #privacy-title { font-weight: 700; }
+.record-popup-page .popup-form-section:has(#privacy-title) { padding-bottom: 0; border-bottom: 0; }
+.record-popup-page .popup-privacy-table { min-width: 0; }
+.record-popup-page .popup-privacy-table th:nth-child(1) { width: auto; }
+.record-popup-page .popup-privacy-table th:nth-child(2), .record-popup-page .popup-privacy-table th:nth-child(3) { width: 160px; }
+.record-popup-page .popup-privacy-table td { font-size: 17px; }
+.record-popup-page .popup-relation-card, .record-popup-page .popup-choice-card { grid-template-columns: 20px minmax(0, 1fr); padding: 16px; gap: 4px 8px; border-color: #b1b8be; }
+.record-popup-page .popup-relation-card input, .record-popup-page .popup-choice-card input { width: 20px; height: 20px; margin: 3px 0 0; grid-column: 1; grid-row: 1 / span 2; }
+.record-popup-page .popup-relation-card:not(:has(small)) input { grid-row: 1; }
+.record-popup-page .popup-relation-card input { appearance: none; border: 1px solid #58616a; border-radius: 50%; background: #fff; }
+.record-popup-page .popup-relation-card input:checked { border: 1.4px solid #006072; background: radial-gradient(circle, #006072 0 5px, #fff 5px); }
+.record-popup-page .popup-relation-card span { font-size: 17px; }
+.record-popup-page .popup-relation-card small { font-size: 15px; }
+.record-popup-page .popup-choice-card input { border-radius: 4px; }
+.record-popup-page .popup-choice-card:has(input:checked) { border-color: #006072; background: rgba(0, 96, 114, .05); }
+.record-popup-page .record-email { gap: 8px; }
+/* Figma 628:16577: 4px title/copy, 16px copy/label, 8px label/control. */
+.record-popup-page .record-email > .popup-section-head { margin-bottom: 8px; }
+.record-popup-page .record-email h3 { margin: 0; font-size: 19px; }
+.record-popup-page .popup-email-row { grid-template-columns: minmax(0, 1fr) 15px minmax(0, 1fr) minmax(0, 1fr); }
+.record-popup-page .popup-email-row select:last-child { grid-column: auto; white-space: nowrap; text-overflow: ellipsis; }
+.record-popup-page[data-record-step="3"] .popup-form-section { padding-bottom: 0; border-bottom: 0; }
+.record-popup-page .popup-info-section { padding: 24px 0; gap: 12px; border-block: 1px solid #d8d8d8; }
+.record-popup-page .popup-info-box { padding: 16px; border-radius: 6px; gap: 8px; }
+.record-popup-page .popup-info-box strong { font-size: 17px; }
+.record-popup-page .popup-info-box ul { padding-left: 20px; font-size: 15px; line-height: 1.5; }
+.record-popup-page[data-record-step="4"] .popup-form-section { gap: 40px; }
+.record-popup-page .popup-document-item { gap: 24px; }
+.record-popup-page .popup-submit-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.record-popup-page .popup-submit-tabs button { display: flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; cursor: pointer; }
+.record-popup-page .popup-submit-tabs button img { display: none; width: 16px; height: 16px; }
+.record-popup-page .popup-submit-tabs button[aria-selected="true"] { color: #006072; border-color: #006072; background: rgba(0, 96, 114, .05); }
+.record-popup-page .popup-submit-tabs button[aria-selected="true"] img { display: block; }
+.record-popup-page .popup-upload-card, .record-popup-page .popup-wallet-card, .record-popup-page .popup-qr-card, .record-popup-page .record-auth-result { padding: 40px; border: 1px solid #b1b8be; border-radius: 12px; background: #fff; }
+.record-popup-page .popup-drop-area { position: relative; min-height: 108.5px; padding: 40px; cursor: pointer; overflow-wrap: anywhere; text-align: center; }
+.record-popup-page .popup-drop-area input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.record-popup-page .popup-drop-area:focus-within { outline: 2px solid #006072; outline-offset: 3px; }
+.record-popup-page .popup-drop-area.is-dragover { outline: 2px dashed #006072; }
+.record-popup-page .record-file-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; overflow-wrap: anywhere; color: #464c53; font-size: 15px; }
+.record-popup-page .record-file-actions button { border: 1px solid #58616a; background: #fff; border-radius: 4px; padding: 6px 12px; white-space: nowrap; }
+.record-popup-page .record-mobile-panels { display: grid; gap: 24px; }
+/* Figma 631:17689 / 631:17694: one authentication method at a time. */
+.record-popup-page .record-auth-entry { display: grid; gap: 24px; padding: 40px; border: 1px solid #b1b8be; border-radius: 12px; background: #fff; }
+.record-popup-page .record-auth-tabs { display: flex; gap: 8px; }
+.record-popup-page .record-auth-tabs button { min-width: 56px; height: 40px; padding: 0 12px; border: 0; border-radius: 6px; background: #d8d8d8; color: #464c53; font-size: 17px; font-weight: 700; cursor: pointer; }
+.record-popup-page .record-auth-tabs button[aria-selected="true"] { background: #006072; color: #fff; }
+/* Figma 633:18465: PUSH uses the mobile app, without collecting name/phone. */
+.record-popup-page .record-auth-push { display: grid; justify-items: start; gap: 16px; }
+.record-popup-page .record-auth-push > p { margin: 0; color: #464c53; font-size: 17px; line-height: 26px; }
+.record-popup-page .record-push-request { display: inline-flex; align-items: center; justify-content: center; min-width: 120px; height: 40px; padding: 0 12px; border: 1px solid #58616a; border-radius: 6px; background: transparent; color: #1e2124; font-size: 15px; line-height: 1.5; cursor: pointer; }
+.record-popup-page .record-auth-push .record-push-status { font-size: 15px; }
+.record-popup-page .record-auth-entry .popup-qr-card { padding: 0; border: 0; border-radius: 0; }
+.record-popup-page .popup-qr-card { grid-template-columns: 120px minmax(0, 1fr); gap: 40px; align-items: start; }
+.record-popup-page .popup-qr-area { width: 120px; height: 120px; font-size: 17px; }
+.record-popup-page .popup-qr-copy strong { margin: 0 0 4px; font-size: 40px; line-height: 1.5; letter-spacing: 1px; }
+.record-popup-page .popup-qr-copy p { margin-bottom: 16px; }
+.record-popup-page .popup-retry { height: 40px; border-radius: 6px; font-size: 15px; cursor: pointer; }
+.record-popup-page .record-auth-result h3 { display: flex; align-items: center; gap: 4px; margin: 0; color: #1d1d1d; font-size: 25px; line-height: 1.5; }
+.record-popup-page .record-auth-result--failure h3 { color: #e71825; }
+.record-popup-page .record-auth-result p { margin: 4px 0 0; font-size: 17px; color: #464c53; }
+.record-popup-page .record-status-icon { display: grid; place-items: center; flex: 0 0 24px; width: 24px; height: 24px; }
+.record-popup-page .record-status-icon img { width: 20px; height: 20px; }
+.record-popup-page .popup-required-card { padding: 32px; text-align: left; }
+.record-popup-page .popup-required-card > img:first-child { grid-row: 1; }
+.record-popup-page .popup-required-card > img:nth-child(3) { width: 24px; height: 24px; grid-column: 3; grid-row: 1; }
+.record-popup-page .popup-required-card p { grid-column: 2; font-size: 17px; }
+.record-popup-page .popup-legal { font-size: 15px; line-height: 1.5; }
+.record-popup-page .popup-complete { min-height: 0; padding: 80px 40px; }
+.record-popup-page .popup-complete h2 { margin-bottom: 24px; max-width: none; font-size: 40px; line-height: 1.5; }
+.record-popup-page .popup-complete p { font-size: 17px; line-height: 1.5; }
+/* Publishing-only notice and controls are deliberately outside the Figma frame. */
+.record-popup-page .record-demo-note { width: 760px; max-width: 100%; padding: 12px 24px; border-bottom: 1px solid #cdd1d5; background: #f4f5f6; color: #464c53; font-size: 13px; }
+.record-popup-page .record-demo-note p { margin: 4px 0; }
+.record-popup-page .record-demo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 8px; }
+.record-popup-page .record-demo-actions a { color: #006072; text-decoration: underline; }
+.record-popup-page .record-demo-actions button { border: 1px solid #b1b8be; border-radius: 4px; background: #fff; padding: 4px 8px; cursor: pointer; }
+.record-popup-page .record-demo-status:empty { display: none; }
+@media (width < 760px) {
+  .record-popup-page .record-auth-entry { padding: 24px; }
+  .record-popup-page .info-popup-body { padding: 28px 20px; }
+  .record-popup-page .popup-page-title { font-size: 32px; }
+  .record-popup-page .popup-field-grid { grid-template-columns: 1fr; }
+  .record-popup-page .popup-privacy-table th:nth-child(1) { width: 50%; }
+  .record-popup-page .popup-privacy-table th:nth-child(2), .record-popup-page .popup-privacy-table th:nth-child(3) { width: 25%; }
+  .record-popup-page .popup-privacy-table :is(th, td) { padding: 8px; font-size: 13px; overflow-wrap: anywhere; }
+  .record-popup-page .popup-progress__label { padding-right: 4px; white-space: normal; word-break: keep-all; }
+  .record-popup-page .popup-progress__label strong { font-size: 12px; }
+  .record-popup-page .popup-email-row { grid-template-columns: minmax(0, 1fr) 15px minmax(0, 1fr); }
+  .record-popup-page .popup-email-row select:last-child { grid-column: 3; }
+  .record-popup-page .popup-upload-card, .record-popup-page .popup-wallet-card, .record-popup-page .popup-qr-card, .record-popup-page .record-auth-result { padding: 24px; }
+  .record-popup-page .popup-qr-card { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; }
+  .record-popup-page .popup-qr-area { width: 96px; height: 96px; font-size: 13px; }
+  .record-popup-page .popup-qr-copy strong { font-size: 32px; }
+  .record-popup-page .popup-required-card { padding: 24px; gap: 8px 16px; }
+  .record-popup-page .popup-required-card p { grid-column: 1 / -1; }
+  .record-popup-page .popup-complete { padding: 64px 24px; }
+  .record-popup-page .popup-complete h2 { font-size: 32px; }
+}
+@media (max-width: 400px) {
+  .record-popup-page .popup-submit-tabs button { padding-inline: 4px; font-size: 15px; }
+  .record-popup-page .popup-qr-card { grid-template-columns: 1fr; }
+  .record-popup-page .record-auth-result h3 { font-size: 21px; }
+}

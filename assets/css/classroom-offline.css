@@ -1,0 +1,88 @@
+/* Offline classroom: Figma 429:2448. Reuses the classroom shell and KRDS controls. */
+.classroom-offline-document { scrollbar-gutter: auto; }
+.is-offline .classroom-app { width: min(988px, 100%); min-height: 700px; }
+.is-offline .classroom-layout { min-height: 632px; }
+.is-offline.offline-home .classroom-app { min-height: 654px; }
+.is-offline.offline-home .classroom-layout { min-height: 586px; }
+.is-offline .classroom-header { border-bottom-color: var(--classroom-line); }
+.is-offline .offline-brand { gap: 8px; }
+.is-offline .offline-brand img { width: 43.748px; height: 43px; }
+.is-offline .offline-brand span { color: #000; font-size: 17px; font-weight: 700; line-height: 1.2; }
+.is-offline .classroom-sidebar { padding: 24px 24px 80px; }
+.is-offline .sidebar-heading { margin: 0 0 24px; padding-bottom: 10px; border-bottom: 1px solid rgba(255, 255, 255, .5); font-size: 25px; line-height: 38px; }
+.is-offline .classroom-nav a { min-height: 45px; padding: 8px; gap: 8px; border-radius: 6px; font-size: 19px; line-height: 29px; }
+.is-offline .classroom-nav a.is-active { color: var(--classroom-text); background: #fff; }
+.is-offline .classroom-nav img,
+.is-offline .mobile-current img { filter: brightness(0) invert(1); }
+.is-offline .classroom-nav a.is-active img { filter: brightness(0) invert(.18); }
+.is-offline .classroom-nav a:focus-visible { outline: 2px solid var(--classroom-orange); outline-offset: 2px; }
+.is-offline .classroom-content { padding: 24px 40px; }
+.is-offline:not(.offline-home) .classroom-content { background: #ffffff; }
+.is-offline .content-title { margin: 0 0 10px; color: #1d1d1d; line-height: 38px; }
+
+/* The home details are one padded card, without table row fills or dividers. */
+.is-offline .offline-detail { display: grid; gap: 16px; margin: 0; padding: 24px; color: #131416; font-size: 17px; line-height: 26px; }
+.is-offline .detail-row { grid-template-columns: 120px minmax(0, 1fr); gap: 24px; border: 0; }
+.is-offline .detail-row dt,
+.is-offline .detail-row dd { margin: 0; padding: 0; background: transparent; }
+.is-offline .detail-row dd { overflow-wrap: anywhere; }
+.is-offline .detail-row dd p { margin: 0; }
+.is-offline .shortcut-grid { margin-top: 16px; }
+.is-offline .shortcut-grid a { min-height: 52px; padding: 12px 16px; font-size: 17px; line-height: 26px; }
+
+.is-offline .search-tools { grid-template-columns: 160px minmax(0, 1fr); gap: 16px; margin: 0 0 24px; }
+.is-offline .search-tools select,
+.is-offline .search-field input { height: 48px; border-color: #58616a; border-radius: 6px; font-size: 17px; }
+.is-offline .search-tools select { padding-left: 16px; }
+.is-offline .search-field input { padding: 0 52px 0 16px; }
+.is-offline .search-field input::placeholder { color: #8a949e; opacity: 1; }
+.is-offline .search-field input:focus-visible { outline: 2px solid #256ef4; outline-offset: -2px; }
+.is-offline .search-field button { top: 4px; right: 6px; }
+.is-offline .search-tools select.is-placeholder,
+.is-offline .count-select.is-placeholder,
+.is-offline .krds-dropdown.is-placeholder > .krds-dropdown__trigger { color: #8a949e; }
+.is-offline .table-toolbar { align-items: flex-end; gap: 16px; margin-bottom: 16px; }
+.is-offline .table-toolbar strong { color: #131416; font-size: 15px; line-height: 23px; }
+.is-offline .action-button { min-width: 64px; min-height: 40px; padding: 0 12px; border: 1px solid #58616a; border-radius: 6px; color: #1e2124; background: #f8f8f8; font-size: 15px; font-weight: 400; }
+.is-offline .count-select { width: 130px; min-height: 40px; }
+.is-offline .data-table { min-width: 680px; }
+.is-offline .data-table th,
+.is-offline .data-table td { text-align: left; }
+.is-offline .data-table th { height: 39px; padding: 8px 16px; border-top: 0; border-bottom: 1px solid #c6c6c6; color: #131416; background: var(--classroom-bg); font-size: 15px; line-height: 22px; white-space: nowrap; }
+.is-offline .data-table td { height: 50px; padding: 12px 16px; border-bottom-color: #cdd1d5; color: #464c53; font-size: 17px; line-height: 26px; overflow-wrap: anywhere; }
+.is-offline .data-table .title-cell { font-weight: 400; }
+.is-offline .data-table .attachment-icon { width: 24px; height: 24px; margin: 0; }
+.is-offline .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (min-width: 760px) and (max-width: 987px) {
+  .is-offline .classroom-content { padding: 24px; }
+  .is-offline .detail-row { grid-template-columns: 100px minmax(0, 1fr); gap: 16px; }
+}
+
+@media (width < 760px) {
+  .is-offline .classroom-app,
+  .is-offline.offline-home .classroom-app { min-height: 100vh; }
+  .is-offline .classroom-layout,
+  .is-offline.offline-home .classroom-layout { min-height: 0; }
+  .is-offline .offline-brand { gap: 6px; }
+  .is-offline .offline-brand img { width: 25px; height: 25px; }
+  .is-offline .offline-brand span { font-size: 10px; }
+  .is-offline .classroom-sidebar { padding: 18px 24px; }
+  .is-offline .sidebar-heading { margin: 0; padding: 0; border: 0; font-size: 21px; line-height: 28px; }
+  .is-offline .classroom-sidebar.is-open { height: auto; min-height: 0; padding-bottom: 24px; }
+  .is-offline .classroom-sidebar.is-open .classroom-nav a { padding: 8px; }
+  .is-offline .classroom-content { padding: 32px 16px 48px; }
+  .is-offline .offline-detail { padding: 20px 16px; }
+  .is-offline .detail-row { grid-template-columns: 88px minmax(0, 1fr); gap: 12px; }
+  .is-offline .search-tools { grid-template-columns: 112px minmax(0, 1fr); gap: 8px; }
+  .is-offline .search-tools select,
+  .is-offline .search-tools .krds-dropdown > .krds-dropdown__trigger { padding-right: 40px; }
+  .is-offline .table-scroll:focus-visible { outline: 2px solid #256ef4; outline-offset: 2px; }
+}
+
+@media (max-width: 380px) {
+  .is-offline .classroom-sidebar { padding-right: 18px; padding-left: 18px; }
+  .is-offline .sidebar-heading { font-size: 18px; }
+  .is-offline .search-tools { grid-template-columns: 1fr; }
+  .is-offline .detail-row { grid-template-columns: 1fr; gap: 4px; }
+}

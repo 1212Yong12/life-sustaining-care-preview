@@ -1,0 +1,89 @@
+/* Figma 627:11477 — professional pages only.
+   Reuse the exported 620 solid connectors; do not alter the public diagram's 15px type. */
+.professional-revised-page .professional-step-copy p:first-child { font-weight: 500; }
+.professional-revised-page .professional-icon--blood,
+.professional-revised-page .professional-icon--assignments { width: 40px; height: 40px; overflow: hidden; }
+.professional-revised-page .professional-icon--blood > img { display: block; width: 28.667px; height: 35.333px; transform: scaleX(-1); }
+.professional-revised-page .professional-icon--assignments > img { display: block; width: 35.334px; height: 32px; }
+.professional-revised-page .professional-flow__node--patient-confirm .professional-flow__heading > img { width: 65px; }
+.professional-revised-page .professional-flow__node--doctors-confirm .professional-flow__heading > img,
+.professional-revised-page .professional-flow__node--family-statement .professional-flow__heading > img { width: 48px; }
+.professional-revised-page .professional-flow__node--family-agreement .professional-flow__heading > img { width: 72px; }
+
+.professional-page.professional-revised-page .professional-flow {
+  --flow-line: #58616a;
+  --flow-text: #2d2d2d;
+  --flow-subtle: #464c53;
+  --flow-teal: #006072;
+  --flow-mint: #e6f5f4;
+  --flow-gray: #f0f0f0;
+}
+
+
+.professional-page.professional-revised-page .professional-flow-scroll {
+  width: calc(100% + 1px);
+  margin-inline: -0.5px;
+}
+
+.professional-page.professional-revised-page .professional-flow { width: 895px; height: 764px; }
+.professional-page.professional-revised-page .professional-flow__node { background: var(--flow-gray); color: var(--flow-text); }
+.professional-page.professional-revised-page .professional-flow__node--teal { background: var(--flow-teal); color: #fff; }
+.professional-page.professional-revised-page .professional-flow__node--mint { background: var(--flow-mint); }
+.professional-page.professional-revised-page .professional-flow__node--outline { padding: 16px; background: #fff; border-color: var(--flow-line); }
+.professional-page.professional-revised-page .professional-flow__download-button { border-color: var(--flow-line); }
+.professional-page.professional-revised-page .professional-flow__node strong { font-size: 17px; line-height: 25.5px; }
+.professional-page.professional-revised-page .professional-flow__node--large strong { font-size: 21px; font-weight: 700; line-height: 31.5px; }
+.professional-page.professional-revised-page .professional-flow__node small { font-size: 15px; line-height: 22.5px; }
+.professional-page.professional-revised-page .professional-flow__node--patient .professional-flow__form,
+.professional-page.professional-revised-page .professional-flow__node .professional-flow__description { font-size: 17px; line-height: 25.5px; }
+.professional-page.professional-revised-page .professional-flow__condition { color: var(--flow-subtle); font-size: 13px; line-height: 19.5px; }
+.professional-page.professional-revised-page .professional-flow__note { color: var(--flow-subtle); }
+
+.professional-page.professional-revised-page .professional-flow__node--patient { left: 267px; top: 0; width: 363px; height: 146px; }
+.professional-page.professional-revised-page .professional-flow__node--preference { left: 267px; top: 170px; width: 363px; height: 142px; }
+.professional-page.professional-revised-page .professional-flow__node--plan-check { left: 1px; top: 352px; width: 200px; height: 90px; }
+.professional-page.professional-revised-page .professional-flow__node--directive-check { left: 217px; top: 352px; width: 200px; height: 90px; }
+.professional-page.professional-revised-page .professional-flow__node--capacity-no-form { left: 587px; top: 352px; width: 200px; height: 90px; }
+.professional-page.professional-revised-page .professional-flow__node--capacity-directive { left: 217px; top: 480px; width: 200px; height: 109px; }
+.professional-page.professional-revised-page .professional-flow__node--plan-write { left: 479px; top: 480px; width: 200px; height: 109px; }
+.professional-page.professional-revised-page .professional-flow__node--inference { left: 695px; top: 480px; width: 200px; height: 109px; }
+.professional-page.professional-revised-page .professional-flow__node--patient-confirm { left: 1px; top: 625px; width: 200px; height: 139px; }
+.professional-page.professional-revised-page .professional-flow__node--doctors-confirm { left: 217px; top: 625px; width: 200px; height: 139px; }
+.professional-page.professional-revised-page .professional-flow__node--family-statement { left: 479px; top: 625px; width: 200px; height: 139px; }
+.professional-page.professional-revised-page .professional-flow__node--family-agreement { left: 695px; top: 625px; width: 200px; height: 139px; }
+
+.professional-page.professional-revised-page .professional-flow__condition--has-form { left: 176px; top: 299px; }
+.professional-page.professional-revised-page .professional-flow__condition--no-form { left: 702px; top: 299px; }
+.professional-page.professional-revised-page .professional-flow__condition--capacity-yes { left: 547px; top: 457px; }
+.professional-page.professional-revised-page .professional-flow__condition--capacity-no { left: 804px; top: 457px; }
+.professional-page.professional-revised-page .professional-flow__condition--directive-yes { left: 69px; top: 602px; }
+.professional-page.professional-revised-page .professional-flow__condition--directive-no { left: 326px; top: 602px; }
+.professional-page.professional-revised-page .professional-flow__condition--inference-yes { left: 547px; top: 602px; }
+.professional-page.professional-revised-page .professional-flow__condition--inference-no { left: 804px; top: 602px; }
+
+.professional-page.professional-revised-page .professional-flow__connector {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.professional-page.professional-revised-page .professional-flow__connector img { display: block; flex: 0 0 auto; max-width: none; }
+.professional-page.professional-revised-page .professional-flow__connector--start { left: 444.5px; top: 146.5px; width: 10px; height: 23px; }
+.professional-page.professional-revised-page .professional-flow__connector--capacity { left: 312.5px; top: 443.5px; width: 10px; height: 36px; }
+.professional-page.professional-revised-page .professional-flow__connector--has-form { left: 209px; top: 241px; width: 58px; height: 88px; }
+.professional-page.professional-revised-page .professional-flow__connector--has-form img { transform: translate(-0.25px, -0.25px) rotate(-90deg); }
+.professional-page.professional-revised-page .professional-flow__connector--no-form { left: 630px; top: 240.5px; width: 58px; height: 1px; }
+.professional-page.professional-revised-page .professional-flow__connector--no-form img { transform: rotate(-90deg); }
+.professional-page.professional-revised-page .professional-flow__connector--no-form-arrow { left: 682.5px; top: 240.5px; width: 10px; height: 111px; }
+.professional-page.professional-revised-page .professional-flow__connector--documents { left: 96.5px; top: 328.5px; width: 225px; height: 23px; }
+.professional-page.professional-revised-page .professional-flow__connector--no-form-capacity { left: 574.5px; top: 440px; width: 225px; height: 39.5px; }
+.professional-page.professional-revised-page .professional-flow__connector--directive-result { left: 97px; top: 585px; width: 225px; height: 39.5px; }
+.professional-page.professional-revised-page .professional-flow__connector--family-result { left: 575px; top: 585px; width: 225px; height: 39.5px; }
+.professional-page.professional-revised-page .professional-flow__connector-line { position: absolute; left: 111.5px; top: -91px; width: 1px; height: 216px; transform: rotate(90deg); }
+.professional-page.professional-revised-page .professional-flow__connector-stem { position: absolute; left: 159.5px; top: 0; width: 1px; height: 17px; }
+.professional-page.professional-revised-page .professional-flow__connector-arrow { position: absolute; top: 16.5px; width: 10px; height: 23px; }
+.professional-page.professional-revised-page .professional-flow__connector-arrow--left { left: -0.5px; }
+.professional-page.professional-revised-page .professional-flow__connector-arrow--right { left: 214.5px; }
+

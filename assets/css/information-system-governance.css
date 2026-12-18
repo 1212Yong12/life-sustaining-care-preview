@@ -1,0 +1,254 @@
+/* Figma 438:2982 / 438:2991. The shared portal shell and navigation are unchanged. */
+.system-governance-page .info-page-title {
+  letter-spacing: 1px;
+}
+
+.system-governance-page .system-governance-viewport {
+  width: 100%;
+  margin-bottom: 40px;
+  overflow-x: auto;
+  border-radius: 12px;
+  background: #f8f8f8;
+}
+
+.system-governance-page .system-governance-viewport:focus-visible {
+  outline: 2px solid var(--info-primary);
+  outline-offset: 4px;
+}
+
+/* Preserve the diagram's relationships at narrow widths instead of stacking unrelated boxes. */
+.system-governance-page .system-governance-diagram {
+  position: relative;
+  min-width: 894px;
+  height: 368px;
+  padding: 40px;
+}
+
+.system-governance-page .system-governance-box {
+  position: absolute;
+  z-index: 2;
+  width: 284px;
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--info-primary);
+  border-radius: 6px;
+  background: #fff;
+  color: #2d2d2d;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 29px;
+  white-space: nowrap;
+}
+
+.system-governance-page .system-governance-box--ministry {
+  top: 40px;
+  left: 50%;
+  height: 80px;
+  transform: translateX(-50%);
+}
+
+.system-governance-page .system-governance-box--ministry img {
+  display: block;
+  width: 143px;
+  height: 42px;
+  object-fit: cover;
+  transform: translateX(.5px);
+}
+
+.system-governance-page .system-governance-box--manager {
+  top: 160px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.system-governance-page .system-governance-box--committee {
+  top: 114px;
+  left: calc(50% + 172px);
+  width: 218px;
+  height: 52px;
+  padding: 12px;
+  border-style: dashed;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.system-governance-page .system-governance-box--registry {
+  top: 264px;
+  left: calc(50% - 321px);
+}
+
+.system-governance-page .system-governance-box--medical {
+  top: 264px;
+  left: calc(50% + 37px);
+}
+
+.system-governance-page .system-governance-line {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+
+.system-governance-page .system-governance-line--vertical {
+  top: 120px;
+  left: calc(50% - .5px);
+  width: 1px;
+  height: 124px;
+}
+
+.system-governance-page .system-governance-line--committee {
+  top: 141px;
+  left: calc(50% + 86.5px);
+  width: 1px;
+  height: 173px;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+/* The exported SVG is vertical: rotating its original bytes gives the 358px-wide branch. */
+.system-governance-page .system-governance-line--branches {
+  top: 254px;
+  left: 50%;
+  width: 21px;
+  height: 359px;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.system-governance-page .system-governance-copy {
+  display: grid;
+  gap: 40px;
+}
+
+.system-governance-page .system-governance-copy h2 {
+  margin: 0 0 24px;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+  overflow-wrap: break-word;
+}
+
+.system-governance-page .system-bullets {
+  margin: 0;
+  padding: 0;
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  list-style: none;
+}
+
+.system-governance-page .system-bullets li {
+  position: relative;
+  padding-left: 32px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.system-governance-page .system-bullets li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 4px;
+  background: var(--info-subtle);
+}
+
+/* Figma 600:14947 — compact mobile diagram; desktop geometry stays unchanged. */
+@media (width < 760px) {
+  body.information-page.system-governance-page .info-content > .info-breadcrumb > span:not([aria-current]) {
+    display: none;
+  }
+
+  body.information-page.system-governance-page .info-content > .info-breadcrumb > [aria-current="page"] {
+    display: inline-flex;
+  }
+
+  body.information-page.system-governance-page .info-page-title {
+    margin-bottom: 16px;
+  }
+
+  .system-governance-page .system-governance-viewport {
+    overflow: hidden;
+  }
+
+  .system-governance-page .system-governance-diagram {
+    min-width: 0;
+    height: 188px;
+    padding: 0;
+  }
+
+  .system-governance-page .system-governance-box {
+    width: 130px;
+    height: 28px;
+    padding: 6px 8px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 400;
+    line-height: 14px;
+    transform: none;
+  }
+
+  .system-governance-page .system-governance-box--ministry {
+    top: 32px;
+    left: calc(50% - 132px);
+    height: 33px;
+  }
+
+  .system-governance-page .system-governance-box--ministry img {
+    width: 56px;
+    height: 17px;
+    object-fit: contain;
+    transform: none;
+  }
+
+  .system-governance-page .system-governance-box--manager {
+    top: 81px;
+    left: calc(50% - 132px);
+    height: 31px;
+    padding-inline: 16px;
+    font-size: 11px;
+    line-height: 17px;
+  }
+
+  .system-governance-page .system-governance-box--committee {
+    top: 59px;
+    left: calc(50% + 6px);
+    width: 120px;
+  }
+
+  .system-governance-page .system-governance-box--registry {
+    top: 128px;
+    left: calc(50% - 132px);
+  }
+
+  .system-governance-page .system-governance-box--medical {
+    top: 128px;
+    left: calc(50% + 2px);
+  }
+
+  .system-governance-page .system-governance-line--vertical {
+    top: 60px;
+    left: calc(50% - 67.5px);
+    height: 60px;
+  }
+
+  .system-governance-page .system-governance-line--committee {
+    top: 73px;
+    left: calc(50% - 30.5px);
+    height: 73px;
+  }
+
+  .system-governance-page .system-governance-line--branches {
+    top: 124px;
+    left: calc(50% - 15px);
+    width: 8.5px;
+    height: 167px;
+  }
+}

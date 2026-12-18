@@ -1,0 +1,47 @@
+/* Notices, media trends and resources retain four-column boards on phones.
+   Scope this exception to those pages; other lists keep their policy. */
+/* Keep Home > Community > Notices visible, including compact portal layouts. */
+body.information-page.notice-list-page .info-content > .info-breadcrumb > [aria-current="page"] {
+  display: inline-flex;
+}
+
+/* Keep desktop control widths when dropdowns were first created in the mobile grid. */
+body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-filter > .krds-dropdown {
+  width: 120px;
+  flex: 0 1 auto;
+}
+
+@media (width < 760px) {
+  /* Both filters fill one row; the search field fills the row below. */
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-filter > :is(select:not(.krds-native-select), .krds-dropdown) {
+    /* Enhanced dropdowns copy the original select width into an inline style. */
+    width: 100% !important;
+    min-width: 0;
+  }
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-search-field {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-table :is(th, td) { padding: 12px 4px; }
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-table th:first-child { width: 52px !important; }
+  /* These boards inherit 15px headers and 17px body type in every column.
+     Reserve the same space for full-size dates and counts without splitting digits. */
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-table th:nth-child(3) { width: 100px !important; }
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-table th:nth-child(4) { width: 56px !important; }
+  body.information-page:is(.notice-list-page, [data-info-page='information-media-trends.html'], [data-info-page='information-resources.html']) .community-table :is(th, td):nth-child(n+3) { white-space: nowrap !important; }
+  /* Media titles must reveal the weekly date, so only notices are clamped. */
+  body.information-page.notice-list-page .community-table td:nth-child(2) a {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+}

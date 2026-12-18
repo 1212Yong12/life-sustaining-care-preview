@@ -1,0 +1,60 @@
+/* FAQ and consultation table revisions from Figma page 594:5603. */
+body.admin-table-layout :is(.admin-table--faq, .admin-table--consult) thead th {
+  color: #131416;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--soft);
+}
+
+body.admin-table-layout :is(.admin-table--faq, .admin-table--consult) tbody td {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+body.admin-table-layout .admin-table--faq .faq-attachment-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.admin-table-layout .admin-table--consult thead tr:first-child th + th,
+body.admin-table-layout .admin-table--consult thead tr:nth-child(2) th:is(:first-child, :nth-child(4)) {
+  border-left: 1px solid #d6e0eb;
+}
+
+@media (min-width: 760px) {
+  body.admin-table-layout .admin-table--faq tbody td {
+    height: 76px;
+    padding: 12px 16px;
+  }
+
+  body.admin-table-layout .admin-table--consult tbody td {
+    height: 50px;
+    padding: 12px 16px;
+  }
+}
+
+@media (min-width: 760px) and (max-width: 1599px) {
+  body.admin-table-layout :is(.admin-table--faq, .admin-table--consult) :is(th, td) {
+    padding-inline: 6px;
+  }
+
+  body.admin-table-layout .admin-table--faq col:nth-child(1) { width: 44px !important; }
+  body.admin-table-layout .admin-table--faq col:nth-child(2) { width: 88px !important; }
+  body.admin-table-layout .admin-table--faq col:nth-child(3) { width: auto !important; }
+  body.admin-table-layout .admin-table--faq col:nth-child(4) { width: 104px !important; }
+  body.admin-table-layout .admin-table--faq col:nth-child(5) { width: 80px !important; }
+  body.admin-table-layout .admin-table--faq col:nth-child(6) { width: 108px !important; }
+  body.admin-table-layout .admin-table--faq col:nth-child(7) { width: 68px !important; }
+}
+
+@media (max-width: 759px) {
+  body.admin-table-layout .admin-table--faq .faq-attachment-name {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+  }
+}
+

@@ -1,0 +1,63 @@
+/* Figma 454:38634 — 사전연명의료의향서 등록기관 맞춤정보.
+   기존 포털, 의료인 및 윤리위원회 스타일은 변경하지 않는다. */
+.registrar-page .professional-lnb-category > span { flex: 1 1 0; min-width: 0; word-break: normal; }
+.registrar-page .registrar-body,
+.registrar-page .registrar-section,
+.registrar-page .registrar-stack-40,
+.registrar-page .registrar-stack-16,
+.registrar-page .registrar-note,
+.registrar-page .registrar-plan { display: flex; flex-direction: column; align-items: stretch; min-width: 0; width: 100%; }
+.registrar-page .registrar-body { gap: 80px; }
+.registrar-page .registrar-section { gap: 24px; }
+.registrar-page .registrar-section--sub,
+.registrar-page .registrar-stack-16 { gap: 16px; }
+.registrar-page .registrar-body--roles .registrar-section--sub { gap: 12px; }
+.registrar-page .registrar-section--sub > h3 { color: #1d1d1d; font-size: 19px; font-weight: 700; line-height: 1.5; letter-spacing: 0; }
+.registrar-page .registrar-stack-40 { gap: 40px; }
+.registrar-page .registrar-note { gap: 8px; }
+.registrar-page .registrar-secondary { gap: 8px; margin-top: 4px; padding-block: 8px; }
+.registrar-page .registrar-step-icon { display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 40px; }
+.registrar-page .registrar-step-icon img { display: block; object-fit: contain; }
+.registrar-page .registrar-process .professional-step-copy { display: flex; flex-direction: column; gap: 4px; }
+.registrar-page .registrar-process .professional-step-copy > p:first-child { font-weight: 500; }
+.registrar-page .registrar-table-scroll { width: 100%; overflow-x: auto; }
+.registrar-page .registrar-table { width: 100%; min-width: 894px; border-collapse: collapse; table-layout: fixed; }
+.registrar-page .registrar-table th,
+.registrar-page .registrar-table td { white-space: nowrap; }
+.registrar-page .registrar-plan { gap: 24px; }
+.registrar-page .registrar-plan h4 { margin: 0 0 4px; color: #2d2d2d; font-size: 15px; font-weight: 600; line-height: 1.5; }
+.registrar-page .registrar-plan-copy { padding-left: 16px; }
+.registrar-page .registrar-guide-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.registrar-page .registrar-guide-heading .professional-action { max-width: 100%; }
+/* Figma 1702:15594 — 2025년 개정판 표준운영지침 미리보기. */
+.registrar-page .registrar-body--guidelines > .registrar-section { gap: 40px; }
+.registrar-page .registrar-body--guidelines .registrar-guide-heading { flex-wrap: wrap; }
+.registrar-page .registrar-body--guidelines .registrar-standard-preview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+  aspect-ratio: 1587 / 719.660400390625;
+}
+.registrar-page .registrar-body--guidelines .registrar-standard-preview img {
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* Figma 1701:15205 — 지정 기준의 고시 링크와 긴 제목만 조정한다. */
+.registrar-page .registrar-body--criteria .registrar-notice-link { max-width: 100%; margin-top: 12px; }
+.registrar-page .registrar-body--criteria .registrar-notice-link:focus-visible { outline: 2px solid var(--info-primary); outline-offset: 3px; }
+@media (width < 1280px) {
+  .registrar-page .registrar-body--criteria .registrar-desktop-break { display: none; }
+}
+@media (max-width: 1000px) {
+  .registrar-page .registrar-guide-heading { flex-wrap: wrap; }
+}
+@media (width < 760px) {
+  .registrar-page .registrar-body--guidelines .registrar-standard-preview { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; aspect-ratio: auto; }
+  .registrar-page .registrar-body--guidelines .registrar-standard-preview img { height: auto; object-fit: contain; }
+  .registrar-page .registrar-body { gap: 48px; }
+  .registrar-page .registrar-stack-40 { gap: 32px; }
+  .registrar-page .registrar-guide-heading { align-items: flex-start; flex-direction: column; }
+}

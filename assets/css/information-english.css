@@ -1,0 +1,133 @@
+/* Figma 523:9949 — English homepage. Isolated from the Korean portal styles. */
+.english-page { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; margin: 0; color: #1e2124; background: #fff; font-family: PretendardGOV, Arial, sans-serif; font-size: 17px; line-height: 1.5; }
+.english-page > :is(.en-header, .en-partners, .en-footer) { flex-shrink: 0; }
+.english-page > #main-content { display: flex; flex: 1 0 auto; flex-direction: column; }
+.english-page button { cursor: pointer; }
+.english-page img { display: block; object-fit: contain; }
+.english-page :is(a, button, summary):focus-visible { outline: 2px solid #256ef4; outline-offset: 3px; }
+.en-container { width: min(1200px, calc(100% - 64px)); margin-inline: auto; }
+.english-page .info-container { width: min(1200px, calc(100% - 64px)); margin-inline: auto; }
+.en-header { position: relative; z-index: 1000; background: #fff; }
+.en-skip { position: fixed; top: -100px; left: 16px; z-index: 1100; padding: 12px 16px; background: #fff; }
+.en-skip:focus { top: 8px; }
+.en-official { height: 32px; background: #eef2f7; font-size: 15px; }
+.en-official > div { display: flex; align-items: center; gap: 8px; height: 100%; }
+.en-official img { flex-shrink: 0; }
+.en-identity { padding-top: 12px; padding-bottom: 16px; }
+.en-utility { display: flex; justify-content: flex-end; align-items: center; gap: 12px; height: 32px; margin-bottom: 4px; font-size: 15px; }
+.en-utility > :is(a, button) { padding: 0 2px; border: 0; background: transparent; }
+.en-utility i { width: 1px; height: 16px; background: #cdd1d5; }
+.en-language { position: relative; }
+.en-language summary { display: flex; align-items: center; gap: 2px; cursor: pointer; list-style: none; }
+.en-language summary::-webkit-details-marker { display: none; }
+.en-language > div { position: absolute; top: calc(100% + 8px); right: 0; z-index: 4; width: 160px; padding: 8px; border: 1px solid #b1b8be; border-radius: 8px; background: #fff; box-shadow: 0 4px 12px rgb(0 0 0 / 12%); }
+.en-language a { display: block; padding: 8px; border-radius: 4px; }
+.en-language a:hover { background: #eef2f7; }
+.en-brand-row { display: flex; align-items: center; justify-content: space-between; gap: 40px; min-height: 42.805px; }
+.en-brand img { width: 258.933px; height: 42.805px; }
+.en-header-actions { display: flex; align-items: center; gap: 12px; }
+.en-korean { display: none; }
+.en-menu-button { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 12px; border: 0; border-radius: 6px; background: transparent; font-weight: 700; }
+.en-menu-button:hover { background: #eef2f7; }
+/* Only English label sizing differs; GNB states, arrows, bullets and motion are shared. */
+.en-nav > ul > li > button { font-size: 15px; }
+.en-hero { overflow: hidden; background: #f0f0f0; }
+.en-hero > div { position: relative; display: flex; align-items: center; min-height: 307px; }
+.en-hero-copy { position: relative; z-index: 1; width: 588px; max-width: 100%; }
+.en-hero-copy p { margin: 0 0 16px; font-size: 19px; line-height: 29px; }
+.en-hero h1 { margin: 0; font-size: 40px; font-weight: 700; line-height: 60px; letter-spacing: 1px; }
+.en-hero h1 em { color: #006072; font-style: normal; }
+.en-hero-image { position: absolute; left: 653px; top: 0; width: 443px; height: 315.917px; opacity: .9; }
+.en-shortcuts { display: grid; flex: 1 0 auto; align-content: center; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 64px 0; }
+.en-shortcuts a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-width: 0; min-height: 148px; padding: 23px 12px; border: 1px solid #b1b8be; border-radius: 12px; background: #fff; font-size: 15px; font-weight: 700; line-height: 23px; text-align: center; }
+.en-shortcuts a:hover { border-color: #006072; background: #f1f9f9; }
+.en-shortcuts img { width: 42px; height: 42px; }
+.en-shortcuts .en-doctor-icon { padding: 2px 5.5px; transform: scaleY(-1); }
+.en-shortcuts .en-committee-icon { padding: 2px 3.5px; transform: scaleY(-1); }
+.en-shortcuts .en-institution-icon { padding: 2px 3.75px; }
+.en-shortcuts .en-service-icon { padding: 4.5px; }
+.en-partners { border-top: 1px solid #d8d8d8; }
+.en-partners > div { display: flex; align-items: center; gap: 40px; min-height: 94px; padding-block: 23px; }
+.en-partner-controls { display: flex; flex: 0 0 auto; gap: 8px; }
+.en-partner-controls button { display: grid; place-items: center; width: 24px; height: 24px; padding: 3px; border: 1px solid #d8d8d8; background: #fff; }
+.en-partner-controls button[aria-pressed='true'] { background: #eef2f7; }
+.en-partner-viewport { flex: 1; min-width: 0; overflow: hidden; }
+.en-partner-list { display: flex; align-items: center; gap: 40px; width: max-content; margin: 0; padding: 0; list-style: none; }
+.en-partner-list li { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; font-size: 15px; line-height: 23px; font-weight: 700; }
+.en-partner-list img { flex: 0 0 44px; width: 44px; height: 44px; }
+.en-partner-court { position: relative; flex: 0 0 44px; width: 44px; height: 44px; overflow: hidden; }
+.en-partner-court img { position: absolute; top: -5px; left: 2px; width: 116.4px; max-width: none; height: 55.425px; object-fit: fill; }
+.en-footer { padding: 40px 0 24px; background: #33363d; color: #fff; }
+.en-footer-logo { width: 156px; height: 42.476px; }
+.en-footer-middle { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-top: 40px; }
+.en-footer address { font-style: normal; font-size: 17px; line-height: 26px; }
+.en-footer-middle nav { display: flex; flex-direction: column; flex: 0 0 140px; gap: 4px; }
+.en-footer-middle :is(a, button) { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 32px; padding: 0 2px; border: 0; background: transparent; color: inherit; }
+.en-copyright { margin: 24px 0 0; padding-top: 16px; border-top: 1px solid #464c53; font-size: 15px; line-height: 24px; }
+.en-all-menu, .en-guide { width: min(1200px, calc(100% - 48px)); max-width: none; max-height: calc(100dvh - 48px); padding: 0; border: 0; background: #fff; color: #1e2124; }
+.english-page dialog::backdrop { background: rgb(0 0 0 / 55%); }
+.english-page dialog > header { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 24px; border-bottom: 1px solid #cdd1d5; background: #fff; }
+.english-page dialog h2 { margin: 0; font-size: 25px; }
+.english-page [data-en-close] { display: grid; place-items: center; width: 44px; height: 44px; padding: 10px; border: 0; background: #fff; }
+.en-menu-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding: 24px; }
+.en-menu-groups h3 { margin: 0 0 8px; padding-bottom: 12px; border-bottom: 1px solid #8a949e; font-size: 19px; }
+.en-menu-groups ul { margin: 0; padding: 0; list-style: none; }
+.en-menu-groups a { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 10px 0; font-size: 17px; }
+.en-menu-groups a:hover { color: #006072; }
+.en-guide { max-width: 640px; }
+.en-guide > div { padding: 8px 24px 24px; }
+.en-guide a { text-decoration: underline; }
+@media (max-width: 1240px) and (min-width: 1024px) {
+  .en-nav > ul { gap: 0; }
+  .en-nav > ul > li > button { padding-inline: 8px; font-size: 14px; }
+  .en-hero-image { left: auto; right: 0; opacity: .6; }
+}
+@media (width < 1024px) {
+  .en-identity { padding-block: 16px; }
+  .en-utility, .en-nav { display: none; }
+  .en-brand-row { min-height: 40px; gap: 16px; }
+  .en-brand img { width: 242px; height: 40px; }
+  .en-korean { display: block; font-size: 15px; }
+  .en-hero-image { left: auto; right: -32px; opacity: .35; }
+  .en-hero-copy { width: 100%; }
+  .en-shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-block: 40px; }
+  .en-partners > div { gap: 24px; }
+  .en-menu-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (width < 760px) {
+  .en-container { width: calc(100% - 32px); }
+  .en-official { height: auto; min-height: 32px; font-size: 12px; }
+  .en-official > div { min-height: 32px; padding-block: 4px; }
+  .en-brand img { width: 180px; height: 30px; }
+  .en-brand-row { gap: 8px; }
+  .en-header-actions { gap: 4px; }
+  .en-menu-button { width: 44px; height: 40px; padding: 12px; }
+  .en-menu-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  .en-hero > div { min-height: 330px; padding-block: 40px 130px; }
+  .en-hero-copy p { font-size: 15px; line-height: 23px; }
+  .en-hero h1 { font-size: 30px; line-height: 42px; letter-spacing: 0; }
+  .en-hero-image { top: auto; bottom: -16px; right: -16px; width: 240px; height: 172px; opacity: .8; }
+  .en-shortcuts { padding-block: 32px; gap: 8px; }
+  .en-shortcuts a { padding-inline: 8px; font-size: 13px; line-height: 20px; }
+  .en-footer { padding-top: 24px; }
+  .en-footer-middle { flex-direction: column; margin-top: 24px; }
+  .en-footer-middle nav { flex-basis: auto; width: 140px; }
+  .en-footer-logo { width: 119px; height: 32px; }
+  .en-footer address { font-size: 15px; line-height: 24px; }
+  .en-copyright { font-size: 13px; line-height: 20px; }
+  .en-all-menu { inset: 0; width: 100%; height: 100dvh; max-height: none; margin: 0; }
+  .en-menu-groups { grid-template-columns: minmax(0, 1fr); }
+}
+/* The tablet all-menu reuses the Korean portal's compact menu component. */
+.en-all-menu .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (min-width: 760px) and (width < 1024px) {
+  .en-menu-button { width: 56px; height: 56px; min-height: 56px; padding: 0; border-radius: 0; }
+  .en-menu-button img { width: 32px; height: 32px; }
+  .en-menu-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .en-header { box-shadow: inset 0 -1px #cdd1d5; }
+  .en-identity { height: 72px; padding-block: 8px; }
+  .en-brand-row { min-height: 56px; }
+  .english-page.en-compact-menu .en-all-menu h3 { margin: 0; }
+  .english-page.en-compact-menu .info-all-menu-mobile__categories button { white-space: pre-line; }
+  .english-page.en-compact-menu .info-all-menu-dialog__groups section:last-of-type { min-height: 100%; }
+}

@@ -1,0 +1,73 @@
+/* Education agency introduction — Figma 1699:11290.
+   Reuses the introduction-banner layout, with the education portal artwork. */
+.page-agency .subpage-content > h1 {
+  margin-bottom: 40px;
+}
+
+.page-agency .subpage-content .info-intro-hero {
+  margin-bottom: 40px;
+  background-color: #ff8300;
+  background-image: url('../images/education/agency-wave-1699.svg'), url('../images/education/agency-orbit-inner-1699.svg'), url('../images/education/agency-orbit-middle-1699.svg'), url('../images/education/agency-orbit-outer-1699.svg');
+  background-size: 279px 123.5px, 226px 226px, 386px 386px, 520px 520px;
+  background-position: right -12px top 39.5px, right -70px top -107px, right -150px top -187px, right -217px top -254px;
+}
+
+.page-agency .subpage-content .info-intro-hero p {
+  max-width: 458px;
+}
+
+.page-agency .info-intro-hero__icon img {
+  width: 43px;
+  height: 43px;
+  transform: scaleX(-1);
+}
+
+.page-agency .prose p {
+  color: #464c53;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.page-agency .agency-intro-mobile-break { display: none; }
+
+@media (width < 1248px) {
+  .page-agency .prose br { display: none; }
+}
+
+@media (width < 760px) {
+  /* Figma 1723:102: compact introduction with three title lines. */
+  .page-agency .subpage-content .info-intro-hero {
+    min-height: 0;
+    padding: 24px 16px;
+    background-image: url('../images/education/agency-decoration-mobile-1723.svg');
+    background-size: 232px 232px;
+    background-position: right -124px top -92px;
+  }
+
+  .page-agency .info-intro-hero__icon { display: none; }
+  .page-agency .info-intro-hero__copy { gap: 8px; }
+  .page-agency .agency-intro-mobile-break { display: initial; }
+
+  .page-agency .subpage-content .info-intro-hero h2 {
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  .page-agency .subpage-content .info-intro-hero p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .page-agency .info-intro-hero p br {
+    display: none;
+  }
+}

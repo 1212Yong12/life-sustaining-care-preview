@@ -1,0 +1,23 @@
+/* 원형 아이콘 링크 */
+.round-more {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+}
+.round-more img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* 키보드 접근성을 위한 공통 포커스 */
+a:focus-visible,
+button:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}

@@ -1,0 +1,122 @@
+/* Monthly statistics keep their row/column board layout on phones. */
+body.information-page.community-statistics-page .stat-table-scroll-hint {
+  display: none;
+}
+@media (width < 760px) {
+  body.information-page[data-info-page='information-monthly-statistics.html'] .stat-table:not(.stat-table--scroll) :is(th, td) {
+    padding: 12px 4px;
+    line-height: 1.5;
+  }
+
+  body.information-page[data-info-page='information-monthly-statistics.html'] .stat-table:not(.stat-table--scroll) th:first-child {
+    width: 100px !important;
+  }
+
+  body.information-page[data-info-page='information-monthly-statistics.html'] .stat-table:not(.stat-table--scroll) thead th:last-child {
+    width: 68px !important;
+  }
+
+  body.information-page[data-info-page='information-monthly-statistics.html'] .stat-table:not(.stat-table--scroll) thead th {
+    font-size: 13px;
+  }
+
+  body.information-page[data-info-page='information-monthly-statistics.html'] .stat-table:not(.stat-table--scroll) tbody th {
+    font-size: 15px;
+  }
+
+  body.information-page[data-info-page='information-monthly-statistics.html'] .stat-table:not(.stat-table--scroll) td {
+    white-space: nowrap !important;
+  }
+}
+
+/* Wide statistical matrices retain every column and merged cell. Scroll only
+   inside the table region; never squeeze numbers into a phone-width card. */
+@media (width < 760px) {
+  body.information-page.community-statistics-page .stat-table-scroll-hint {
+    display: block;
+    margin: 0 0 8px;
+    color: #58616a;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  body.information-page.community-statistics-page .stat-table-scroll {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    overscroll-behavior-x: contain;
+  }
+
+  body.information-page.community-statistics-page .stat-table-scroll:focus-visible {
+    outline: 2px solid #006072;
+    outline-offset: 2px;
+  }
+
+  body.information-page.community-statistics-page .stat-table.stat-table--scroll {
+    width: 100% !important;
+    min-width: 760px !important;
+    max-width: none !important;
+    table-layout: fixed !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll :is(th, td) {
+    padding: 12px 8px;
+    line-height: 1.5;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll thead th {
+    font-size: 15px;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll thead th:first-child {
+    width: 160px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll td {
+    white-space: nowrap !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-monthly-table--paired {
+    min-width: 1320px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-monthly-table--paired thead th:first-child {
+    width: 96px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-region-table {
+    min-width: 1088px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-region-table thead th:first-child {
+    width: auto !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-age-table {
+    min-width: 1100px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-age-table thead th:first-child {
+    width: 88px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-age-table thead th:nth-child(2):empty {
+    width: 56px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-age-table thead th[colspan="2"] {
+    width: 144px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-implementation-table {
+    min-width: 920px !important;
+  }
+
+  body.information-page.community-statistics-page .stat-table--scroll.stat-implementation-table thead th:first-child {
+    width: 260px !important;
+  }
+}

@@ -1,0 +1,54 @@
+/* Figma vmRiIvSEMZPGOjPhNLi1vf / 1720:87: advance-decision notice.
+   Both tabs share its mobile icon and top alignment. */
+.information-page.system-key-content-page :is(.system-callout--advance, .system-callout--withdrawal) .key-callout-icon--mobile {
+  display: none;
+}
+
+@media (width < 760px) {
+  .information-page.system-key-content-page .system-callout--withdrawal {
+    align-items: flex-start;
+  }
+
+  .information-page.system-key-content-page .system-callout--advance {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #f0f0f0;
+  }
+
+  .information-page.system-key-content-page :is(.system-callout--advance, .system-callout--withdrawal) .system-callout__icon {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .information-page.system-key-content-page :is(.system-callout--advance, .system-callout--withdrawal) .key-callout-icon--desktop {
+    display: none;
+  }
+
+  .information-page.system-key-content-page :is(.system-callout--advance, .system-callout--withdrawal) .key-callout-icon--mobile {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  .information-page.system-key-content-page .system-callout--advance p {
+    flex: 1 0 0;
+    min-width: 1px;
+    margin: 0;
+    color: #1e2124;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+}

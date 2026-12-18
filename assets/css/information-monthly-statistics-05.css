@@ -1,0 +1,53 @@
+/* Figma 453:34330 — fifth statistics tab. Shared statistics UI stays unchanged. */
+.information-page.statistics-implementation-page .stat-note em {
+  color: #e71825;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table {
+  min-width: 894px;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table tbody th {
+  white-space: normal !important;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table tbody th,
+.information-page.statistics-implementation-page .stat-implementation-table tbody td {
+  padding: 11px 16px;
+  vertical-align: middle;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table .stat-implementation-row--1 > * {
+  height: 76px;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table .stat-implementation-row--2 > *,
+.information-page.statistics-implementation-page .stat-implementation-table .stat-implementation-row--3 > * {
+  height: 128px;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table .stat-implementation-row--4 > * {
+  height: 102px;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-table .stat-implementation-row--5 > * {
+  height: 50px;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-status {
+  margin: 0 0 24px;
+  color: #464c53;
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.information-page.statistics-implementation-page .stat-implementation-status[hidden] {
+  display: none;
+}
+
+.information-page.statistics-implementation-page .community-table-wrap:focus-visible {
+  outline: 2px solid var(--portal-focus-color);
+  outline-offset: 4px;
+}

@@ -1,0 +1,197 @@
+/* Figma Page 12: current five medical-institution courses. Legacy pages stay untouched. */
+body.medical-course-revised .medical-course-tabs {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-bottom: 0;
+}
+
+body.medical-course-revised .medical-course-tabs a {
+  min-width: 0;
+  padding: 8px 4px;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+  word-break: keep-all;
+}
+
+body.medical-course-revised .course-section {
+  margin-top: 80px;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+body.medical-course-revised .medical-course-tabs + .course-section {
+  margin-top: 40px;
+}
+
+body.medical-course-revised .course-section > h2 {
+  color: #1d1d1d;
+}
+
+body.medical-course-revised .medical-course-target > ul {
+  padding-left: 32px;
+}
+
+body.medical-course-revised .goal-flow {
+  margin: 0;
+  align-items: stretch;
+}
+
+body.medical-course-revised .goal-flow > span {
+  min-width: 0;
+  padding: 24px 40px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+body.medical-course-revised .goal-flow > span + span {
+  margin-left: -32px;
+}
+
+body.medical-course-revised .medical-goal-content {
+  position: relative;
+  z-index: 1;
+  text-align: left;
+}
+
+body.medical-course-revised .medical-goal-content ul {
+  display: grid;
+  gap: 2px;
+  margin-top: 4px;
+  padding-left: 12px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+body.medical-course-revised .steps {
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr);
+  gap: 0;
+  padding: 40px 32px;
+  align-items: stretch;
+}
+
+body.medical-course-revised .step {
+  color: #2d2d2d;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+body.medical-course-revised .step img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-inline: auto;
+}
+
+body.medical-course-revised .step :is(b, span) {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+body.medical-course-revised .step b {
+  margin-top: 24px;
+}
+
+body.medical-course-revised .step span {
+  margin-top: 4px;
+}
+
+body.medical-course-revised .step .step-role {
+  font-weight: 700;
+}
+
+body.medical-course-revised .medical-course-step-details {
+  display: grid;
+  gap: 4px;
+  margin-top: 4px;
+  padding-left: 24px;
+  padding-right: 8px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+body.medical-course-revised .note {
+  margin-top: 24px;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+body.medical-course-revised .course-table {
+  margin: 0;
+}
+
+@media (width < 1240px) {
+  body.medical-course-revised .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+    padding: 32px 24px;
+  }
+
+  body.medical-course-revised .step-arrow {
+    display: none;
+  }
+}
+
+@media (width < 1200px) {
+  body.medical-course-revised .goal-flow {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  body.medical-course-revised .goal-flow > span,
+  body.medical-course-revised .goal-flow > span + span {
+    flex: none;
+    margin-left: 0;
+    border-radius: 14px;
+  }
+
+  body.medical-course-revised .goal-flow > span::before {
+    mix-blend-mode: normal;
+  }
+}
+
+@media (width < 760px) {
+  body.medical-course-revised .goal-flow {
+    gap: 16px;
+  }
+
+  body.medical-course-revised .medical-course-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: hidden;
+  }
+
+  body.medical-course-revised .medical-course-tabs a:nth-child(n) {
+    height: 56px;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  body.medical-course-revised .medical-course-tabs a:nth-child(even) {
+    border-left: 1px solid var(--course-tab-line);
+  }
+
+  body.medical-course-revised .medical-course-tabs a:nth-child(n + 3) {
+    border-top: 1px solid var(--course-tab-line);
+  }
+
+  body.medical-course-revised .medical-course-tabs a:last-child {
+    grid-column: 1 / -1;
+  }
+
+  body.medical-course-revised .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.medical-course-revised .medical-course-step-details {
+    max-width: 240px;
+    margin-inline: auto;
+  }
+}

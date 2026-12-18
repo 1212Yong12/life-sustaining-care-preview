@@ -1,0 +1,99 @@
+/* Figma 459:3093: shared PC/tablet full-menu dialog. Mobile owners are unchanged. */
+html.has-edu-all-menu-open,
+body.has-edu-all-menu-open { overflow: hidden; }
+.edu-all-menu-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(1200px, calc(100% - 40px));
+  max-width: none;
+  max-height: calc(100vh - 48px);
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background: #fff;
+  color: #464c53;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0;
+}
+.edu-all-menu-dialog:not([open]) { display: none; }
+.edu-all-menu-dialog[open] { display: flex; flex-direction: column; }
+.edu-all-menu-dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+.edu-all-menu-dialog__header {
+  display: flex;
+  flex: 0 0 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 68px;
+  padding: 12px 24px;
+  background: #FF8300;
+  color: #fff;
+}
+.edu-all-menu-dialog__header h2 { margin: 0; font-size: 21px; font-weight: 700; line-height: 32px; }
+.edu-all-menu-dialog__close {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  margin-right: -6px;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.edu-all-menu-dialog__close img { display: block; width: 32px; height: 32px; }
+.edu-all-menu-dialog__close:hover { background: rgba(255,255,255,.12); }
+.edu-all-menu-dialog__close:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+.edu-all-menu-dialog__groups {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+  min-height: 0;
+  padding: 60px 40px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.edu-all-menu-dialog__groups section,
+.edu-all-menu-dialog__groups ul { display: flex; flex-direction: column; min-width: 0; gap: 16px; }
+.edu-all-menu-dialog__groups h3 {
+  margin: 0;
+  padding: 0 0 16px;
+  border-bottom: 1px solid #d8d8d8;
+  color: #1d1d1d;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 29px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.edu-all-menu-dialog__groups ul { margin: 0; padding: 0; list-style: none; }
+.edu-all-menu-dialog__groups a {
+  display: block;
+  min-height: 26px;
+  color: #464c53;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.edu-all-menu-dialog__groups a[href]:hover { color: #1d1d1d; text-decoration: underline; text-underline-offset: 4px; }
+.edu-all-menu-dialog__groups a:focus-visible { outline: 2px solid #256ef4; outline-offset: 4px; }
+.edu-all-menu-dialog__groups a[aria-disabled="true"] { cursor: default; }
+.edu-all-menu-dialog__status { margin: 0; padding: 12px 40px; border-top: 1px solid #d8d8d8; background: #f4f5f6; font-size: 15px; line-height: 23px; }
+.edu-all-menu-dialog__status[hidden] { display: none; }
+@media (max-width: 1100px) {
+  .edu-all-menu-dialog__groups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; padding: 32px; }
+}
+@media (width < 1024px) {
+  /* JS closes this modal and leaves the existing mobile menu in charge. */
+  .edu-all-menu-dialog[open] { display: none; }
+}

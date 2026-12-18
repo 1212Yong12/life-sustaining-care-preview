@@ -1,0 +1,231 @@
+/* 조회·열람 및 활용 — Figma 1709:5535. */
+.advance-access-page .document-page {
+  padding-bottom: 0;
+}
+
+.advance-access-page .document-page .info-page-title {
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.advance-access-page .document-access-list {
+  gap: var(--info-section-gap, 80px);
+}
+
+.advance-access-page .document-access-item {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.advance-access-page .document-access-item h2 {
+  margin: 0 0 24px;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+}
+
+.advance-access-page .document-access-bullets {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.advance-access-page .document-access-bullets li {
+  position: relative;
+  min-width: 0;
+  padding-left: 32px;
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.advance-access-page .document-access-bullets li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--info-subtle);
+}
+
+.advance-access-page .document-access-item .document-inline-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  min-width: 64px;
+  min-height: 40px;
+  margin: 12px 0 0 32px;
+  padding: 7px 12px;
+  gap: 4px;
+  border: 1px solid #58616a;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--info-text);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-align: center;
+  text-decoration: none;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.advance-access-page .document-inline-button img {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+.advance-access-page .document-access-item .document-inline-button:hover {
+  background: #f4f5f6;
+}
+
+.advance-access-page .document-access-item .document-inline-button:focus-visible {
+  outline: 2px solid #006072;
+  outline-offset: 3px;
+}
+
+.advance-access-page .document-process.advance-access-process {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 40px 16px;
+  border: 1px solid #d8d8d8;
+  border-radius: 12px;
+  overflow: visible;
+  list-style: none;
+}
+
+.advance-access-page .document-process.advance-access-process > li {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  justify-content: flex-start;
+  gap: 24px;
+}
+
+.advance-access-page .advance-access-step-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+}
+
+.advance-access-page .advance-access-step-icon img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.advance-access-page .advance-access-step-icon--blood img {
+  width: 28.667px;
+  height: 35.333px;
+  transform: scaleX(-1);
+}
+
+.advance-access-page .advance-access-step-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 4px;
+  color: #2d2d2d;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.advance-access-page .advance-access-process .advance-access-step-number {
+  font-weight: 500;
+}
+
+.advance-access-page .advance-access-process .advance-access-step-title {
+  color: #2d2d2d;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.advance-access-page .advance-access-process .advance-access-step-form {
+  color: #717171;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.advance-access-page .advance-access-step-connector {
+  position: absolute;
+  top: 50%;
+  right: -20px;
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+}
+
+.advance-access-page .advance-access-step-connector img {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.advance-access-page .advance-access-process + .document-access-bullets {
+  margin-top: 24px;
+}
+
+.advance-access-page .advance-access-registration-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 16px;
+  margin-top: 24px;
+  padding-inline: 16px;
+}
+
+.advance-access-page .advance-access-registration-cards img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (width < 760px) {
+  .advance-access-page .document-process.advance-access-process {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 24px 16px;
+  }
+
+  .advance-access-page .advance-access-step-connector {
+    top: auto;
+    right: 50%;
+    bottom: -30px;
+    transform: translateX(50%);
+  }
+
+  .advance-access-page .advance-access-registration-cards {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: 0;
+  }
+}
+
+@media (width < 1280px) {
+  .advance-access-page .advance-access-desktop-break {
+    display: none;
+  }
+}

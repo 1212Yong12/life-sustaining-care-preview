@@ -1,0 +1,48 @@
+/* Education portal table guide, including online/offline classroom popups.
+ * Mobile <760px: portal-table-mobile.css/js owns the responsive layout.
+ * Guide: education-elearning-registered / education-schedule (48px, 15px, 8px 16px).
+ * Loaded only on education pages. Calendars and input-form tables are excluded.
+ * Alignment: course-name headings/values left; every other cell centered.
+ * See the 2026-09-23 education policy in PORTAL_TABLE_GUIDE_KO.md.
+ */
+body :is(.subpage-content, .account-main, .account-modal, .classroom-content)
+table:is(.data-table, .user-table, .elearning-table, .inline-table, .agency-table, .signup-policy-table) > thead > tr > th {
+  height: 48px;
+  padding: 8px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--portal-table-line, #cdd1d5);
+  background: var(--portal-table-header-bg, #f0f0f0);
+  box-shadow: none;
+  color: var(--portal-table-header-text, #1d1d1d);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  vertical-align: middle;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* One policy at every viewport, including mobile card labels and empty results.
+ * The semantic course marker comes from the shared table enhancer's header grid,
+ * so the exception does not depend on a page-specific nth-child position.
+ */
+body[data-portal-table-policy] table.portal-responsive-table:not(.calendar-table, [data-mobile-table="calendar"], [data-table-layout="form"])
+  > :is(thead, tbody, tfoot) > tr > :is(th, td) {
+  text-align: center !important;
+}
+
+body[data-portal-table-policy] table.portal-responsive-table:not(.calendar-table, [data-mobile-table="calendar"], [data-table-layout="form"])
+  > :is(thead, tbody, tfoot) > tr > .portal-table-course-name {
+  text-align: left !important;
+}
+
+/* Registered and current medical courses: mobile program descriptions align left.
+   Keep the headers, time column and other lookup tables on the shared policy. */
+@media (width < 760px) {
+  body[data-portal-table-policy].page-medical-course.medical-course-revised .course-section .course-table > tbody > tr > td:first-child,
+  body[data-portal-table-policy].page-course-program[data-primary="registered"] .course-section .course-table > tbody > tr > td:first-child {
+    text-align: left !important;
+  }
+}

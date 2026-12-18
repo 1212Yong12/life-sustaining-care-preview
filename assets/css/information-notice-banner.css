@@ -1,0 +1,17 @@
+/* Shared icon-and-copy notice banners — Figma 554:21882.
+   Legacy classes keep each page's layout, spacing and responsive behavior.
+   Matching the existing variant specificity prevents page CSS from restoring
+   the superseded mint background or enlarging the exported 40px icon. */
+:is(.information-page, .english-page)
+.info-notice-banner:is(.professional-callout, .system-callout, .document-callout, .institution-intro, .en-policy-callout) {
+  background: #f0f0f0;
+  border-radius: 12px;
+}
+
+:is(.information-page, .english-page)
+.info-notice-banner:is(.professional-callout, .system-callout, .document-callout, .institution-intro, .en-policy-callout) > span > img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}

@@ -1,0 +1,93 @@
+/* Education support guide — Figma 1682:17192.
+ * Reuse the shared overview cards; keep these refinements on this page. */
+.page-support-guide .support-guide-intro {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 32px;
+  border-radius: 12px;
+  background: #f8f8f8;
+}
+
+.page-support-guide .support-guide-intro__icon {
+  display: grid;
+  flex: 0 0 80px;
+  width: 80px;
+  height: 80px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.page-support-guide .support-guide-intro__icon img {
+  width: 40px;
+  height: 40px;
+}
+
+.page-support-guide .support-guide-intro p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: #2d2d2d;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.page-support-guide .support-guide-section > p + .overview-program-list {
+  margin-top: 24px;
+}
+
+.page-support-guide .overview-program-list--medical {
+  gap: 24px;
+}
+
+.page-support-guide .overview-program__row {
+  gap: 49px;
+}
+
+.page-support-guide .overview-program-list--two-fields .overview-program__row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.page-support-guide .overview-program__field + .overview-program__field::before {
+  left: -25px;
+}
+
+@container (max-width: 860px) {
+  .page-support-guide .overview-program__row {
+    gap: 32px;
+  }
+
+  .page-support-guide .overview-program__field + .overview-program__field::before {
+    left: -16px;
+  }
+}
+
+@container (max-width: 540px) {
+  .page-support-guide .overview-program__row,
+  .page-support-guide .overview-program-list--two-fields .overview-program__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (width < 760px) {
+  .page-support-guide .support-guide-intro {
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .page-support-guide .support-guide-stack {
+    gap: 48px;
+    margin-top: 48px;
+  }
+}
+
+@media (width < 480px) {
+  .page-support-guide .support-guide-intro {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,87 @@
+/* Figma 1712:6863 / 1725:734. Shared by education-portal boards only.
+   Keep original links, disabled controls and desktop page ranges intact. */
+body.subpage-body [data-education-board-pagination] .board-pagination__mobile-icon {
+  display: none;
+}
+
+@media (width < 760px) {
+  body.subpage-body [data-education-board-pagination]:not([hidden]) {
+    display: grid;
+    width: min(100%, 328px);
+    margin-inline: auto;
+    padding: 0;
+    grid-template-columns: repeat(7, minmax(0, 40px));
+    grid-template-rows: 40px 40px;
+    column-gap: clamp(0px, calc((100% - 280px) / 6), 8px);
+    row-gap: 24px;
+    justify-content: center;
+    overflow: visible;
+  }
+
+  body.subpage-body [data-education-board-pagination]:not([hidden]) > * {
+    display: flex;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+    max-width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #464c53;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+
+  body.subpage-body [data-education-board-pagination] > [aria-current='page'] {
+    background: #ff8300;
+    color: #fff;
+    font-weight: 700;
+  }
+
+  body.subpage-body [data-education-board-pagination] > [data-pagination-direction] {
+    grid-row: 1;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: max-content;
+    max-width: none;
+    gap: 0;
+  }
+
+  body.subpage-body [data-education-board-pagination] > [data-pagination-direction='previous'] {
+    padding: 0 8px 0 4px;
+    transform: translateX(calc(-50% - 4px));
+  }
+
+  body.subpage-body [data-education-board-pagination] > [data-pagination-direction='next'] {
+    padding: 0 4px 0 8px;
+    transform: translateX(calc(50% + 4px));
+  }
+
+  body.subpage-body [data-education-board-pagination] > :is(.is-muted, :disabled, [data-pagination-direction='previous']) {
+    color: #8a949e;
+    cursor: default;
+  }
+
+  body.subpage-body [data-education-board-pagination] > .board-pagination__desktop-page,
+  body.subpage-body [data-education-board-pagination] .board-pagination__desktop-icon {
+    display: none;
+  }
+
+  body.subpage-body [data-education-board-pagination] .board-pagination__mobile-icon {
+    display: block;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  body.subpage-body [data-education-board-pagination] > span .board-pagination__mobile-icon {
+    width: 24px;
+    height: 24px;
+  }
+}

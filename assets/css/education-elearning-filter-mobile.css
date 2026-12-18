@@ -1,0 +1,55 @@
+/* Opt-in e-learning pages: keep the three mobile filter fields on one row. */
+@media (width < 760px) {
+  body.elearning-list-page .elearning-filter__fields {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  body.elearning-list-page .elearning-field {
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  body.elearning-list-page .elearning-field select {
+    min-width: 0;
+    width: 100%;
+    padding: 0 28px 0 8px;
+    background-position: right 4px center;
+    font-size: 15px;
+  }
+
+  body.elearning-list-page .elearning-filter[action="education-elearning-registered.html"] .elearning-filter__actions,
+  body.elearning-list-page .elearning-filter[action="education-elearning-medical.html"] .elearning-filter__actions,
+  body.elearning-list-page .elearning-filter[action="education-elearning-public.html"] .elearning-filter__actions {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  body.elearning-list-page .elearning-filter[action="education-elearning-registered.html"] .elearning-filter__actions > button,
+  body.elearning-list-page .elearning-filter[action="education-elearning-medical.html"] .elearning-filter__actions > button,
+  body.elearning-list-page .elearning-filter[action="education-elearning-public.html"] .elearning-filter__actions > button {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (width < 380px) {
+  /* Leave room for the four-character application choices and their arrow. */
+  body.elearning-list-page .elearning-filter__fields {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.2fr);
+  }
+
+  body.elearning-list-page .elearning-filter[action="education-elearning-medical.html"] .elearning-filter__fields,
+  body.elearning-list-page .elearning-filter[action="education-elearning-registered.html"] .elearning-filter__fields {
+    grid-template-columns: minmax(0, 1fr) repeat(2, minmax(0, 1.2fr));
+  }
+
+  body.elearning-list-page .elearning-field select {
+    padding-right: 24px;
+    padding-left: 4px;
+    background-position: right 2px center;
+  }
+}

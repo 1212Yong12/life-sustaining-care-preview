@@ -1,0 +1,110 @@
+/* Compact search filters shared by notice, consultation, and material pages.
+ * Table alignment remains scoped to each list. */
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .subpage-content > h1 {
+  margin-bottom: 24px;
+}
+
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 0;
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search__fields {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  grid-template-columns: repeat(2, 120px) minmax(0, 1fr);
+  align-items: end;
+  gap: 8px;
+}
+
+:is(.page-support-consult, .page-support-material) .support-search__fields {
+  grid-template-columns: 120px minmax(0, 1fr);
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .user-filter__field {
+  line-height: 1.5;
+}
+
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search :is(.user-filter__field--notice-keyword, .support-search__keyword) {
+  grid-column: auto;
+  width: auto;
+  height: 48px;
+  margin: 0;
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search :is(input, select) {
+  min-width: 0;
+  font-size: 17px;
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search select {
+  appearance: none;
+  padding-right: 52px;
+  background: #fff url("../images/common/select-arrow-filled.svg") no-repeat right 16px center / 20px 20px;
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search .krds-dropdown {
+  --krds-dropdown-arrow: url("../images/common/select-arrow-filled.svg");
+  --krds-dropdown-arrow-size: 20px;
+}
+
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search select:has(option:first-child:checked),
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .user-filter__field:has(select option:first-child:checked) .krds-dropdown__trigger {
+  color: #8a949e;
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search input::placeholder {
+  color: #8a949e;
+  opacity: 1;
+}
+
+:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search input:focus-visible {
+  outline: 2px solid #256ef4;
+  outline-offset: 2px;
+}
+
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search .user-filter__actions {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search .user-filter__actions .button {
+  width: 78px;
+  min-width: 78px;
+  height: 48px;
+  padding: 0 16px;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+/* The 760px query also follows the portal's mobile-device override. */
+@media (width < 1240px), (width < 760px) {
+  body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  :is(.page-support-notice, .page-support-consult, .page-support-material) .support-search__fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 8px;
+  }
+
+  body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search :is(.user-filter__field--notice-keyword, .support-search__keyword) {
+    grid-column: 1 / -1;
+  }
+
+  body:is(.page-support-notice, .page-support-consult, .page-support-material) .support-search .user-filter__actions {
+    justify-content: flex-end;
+  }
+}
+
+@media (width < 480px) {
+  :is(.page-support-notice, .page-support-consult, .page-support-material) .support-search__fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

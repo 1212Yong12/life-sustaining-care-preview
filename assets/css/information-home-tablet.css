@@ -1,0 +1,82 @@
+/* Figma 519:4648, main_태블릿 (800px). Scoped to the information portal home.
+ * Mobile <760px and desktop >=1024px retain their existing presentation. */
+@media (min-width: 760px) and (width < 1024px) {
+  /* Header and footer: portal-tablet.css. */
+  .information-home .info-container { width: calc(100% - 64px); }
+
+  .information-home .home-mobile-alert { padding: 16px 32px; }
+  .information-home .home-mobile-alert > a { min-height: 63px; }
+  .information-home .home-mobile-search { padding-right: 14px; }
+  .information-home .home-mobile-search img { width: 24px; height: 24px; }
+  .information-home .home-board__tabs,
+  .information-home .home-board__tabs button { height: 48px; }
+  .information-home .home-board__tabs button { font-size: 19px; line-height: 29px; padding: 8px 0; }
+  .information-home .home-board__more { display: none; }
+  .information-home .home-board__panel { min-height: 168px; }
+  .information-home .home-board__panel ul { gap: 16px; }
+  .information-home .home-board__panel li { font-size: 17px; }
+  .information-home .home-board__panel time { flex-basis: 83px; font-size: 15px; line-height: 23px; }
+
+  .information-home .home-shortcuts h2,
+  .information-home .home-shortcuts section + section h2,
+  .information-home .home-finder__heading h2,
+  .information-home .home-section-heading h2,
+  .information-home .info-home-promotion h2,
+  .information-home .home-sns > h2 { font-size: 25px; line-height: 38px; }
+  .information-home .home-shortcuts__items a { min-height: 66px; padding: 20px 16px; font-size: 17px; line-height: 26px; }
+  .information-home .home-section-heading,
+  .information-home .info-home-promotion .home-section-heading,
+  .information-home .home-sns > h2 { min-height: 38px; }
+
+  .information-home .home-banner { padding-top: 56px; }
+  .information-home .home-banner__controls {
+    top: 0;
+    width: 152px;
+    height: 40px;
+    padding: 0 16px;
+    gap: 4px;
+    border: 1px solid #cdd1d5;
+    background: #fff;
+  }
+  .information-home .home-banner__controls span { display: block; }
+  .information-home .home-banner__controls button { position: static; top: auto; left: auto; width: 16px; height: 16px; }
+  .information-home .home-banner__controls button:first-of-type { margin-left: 12px; }
+  .information-home .home-banner__head { top: 0; }
+  .information-home .home-banner__head button { width: 40px; height: 40px; background-size: 24px; background-position: center; border: 1px solid #cdd1d5; }
+  .information-home .home-banner__head button + button { background-position: center; }
+  .information-home .home-banner > a { height: 352px; aspect-ratio: auto; background: #fbf8f3; }
+  .information-home .home-banner > a img { top: -41.7px; left: 50%; width: 416px; height: 624px; transform: translateX(-50%); }
+
+  .information-home .home-finder__heading { display: block; margin-bottom: 16px; }
+  .information-home .home-finder__tabs button { font-size: 17px; }
+  .information-home .home-finder__box { min-height: 385px; padding: 23px; }
+  .information-home .home-finder__location { gap: 8px; margin-bottom: 16px; font-size: 17px; line-height: 26px; }
+  .information-home .home-finder__location img { width: 24px; height: 24px; }
+  .information-home .home-finder__location strong { font-weight: 400; }
+  .information-home .home-finder__form { grid-template-columns: 160px minmax(0, 1fr); }
+  .information-home .home-finder__form select:not(.krds-calendar__select),
+  .information-home .home-finder__form input,
+  .information-home .home-finder__form .krds-dropdown > .krds-dropdown__trigger { font-size: 15px; }
+  .information-home .home-finder table { min-width: 0; }
+  .information-home .home-finder th,
+  .information-home .home-finder td { padding: 0 16px; }
+  .information-home .home-finder :is(th, td):first-child,
+  .information-home .home-finder :is(th, td).home-finder__distance,
+  .information-home .home-finder :is(th, td):last-child { width: 80px; }
+  .information-home .home-finder :is(th, td):nth-child(3) { width: auto; }
+  .information-home .home-finder :is(th, td):last-child { text-align: left; }
+  .information-home .home-finder td:last-child :is(a, img) { margin: 0; }
+
+  .information-home .home-media__card { min-height: 128px; padding: 15px; }
+  .information-home .home-media__card strong { line-height: 26px; }
+  .information-home .home-media__card span { line-height: 23px; }
+  .information-home .home-media__card time { font-size: 15px; line-height: 23px; }
+  .information-home .home-sns__card { min-height: 140px; padding: 16px; }
+  .information-home .home-media .home-section-heading > a,
+  .information-home .info-home-statistics .home-section-heading > a { font-size: 17px; line-height: 26px; }
+  .information-home .home-statistics__cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .information-home .home-statistics__cards a { min-width: 0; min-height: 97px; padding: 16px 24px; }
+  .information-home .home-statistics__cards span { font-size: 15px; line-height: 23px; }
+  .information-home .home-statistics__cards strong { font-size: 25px; line-height: 38px; }
+  .information-home .home-statistics__cards small { font-size: 17px; line-height: 26px; }
+}

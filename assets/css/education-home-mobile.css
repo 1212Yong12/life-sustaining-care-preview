@@ -1,0 +1,128 @@
+/* Figma 458:2029 + 458:1986. Mobile-only additions; shared/PC styles stay intact. */
+.education-home .edu-home-mobile-only { display: none; }
+
+
+@media (width < 760px) {
+  .education-home .edu-home-mobile-only { display: block; }
+  .education-home .edu-home-desktop-only { display: none; }
+  .education-home .edu-container { width: calc(100% - 32px); }
+  .education-home .edu-header { position: relative; }
+  .education-home .official-bar { height: 32px; font-size: 15px; }
+  .education-home .official-bar__inner { gap: 8px; white-space: nowrap; }
+  .education-home .brand-area { height: 72px; }
+  .education-home .brand-row { height: 72px; align-items: center; padding: 0; }
+  .education-home .edu-brand img { content: url("../images/common/education-brand-mobile.svg"); width: 134px; height: 32px; object-fit: contain; }
+  .education-home .portal-switch { position: absolute; z-index: 1; top: 32px; right: 60px; height: 72px; background: transparent; }
+  .education-home .portal-switch__inner { width: auto; align-items: center; gap: 9px; }
+  .education-home .portal-switch a { position: relative; width: 60px; height: 56px; padding: 0 4px; background: transparent; color: #1e2124; font-size: 15px; font-weight: 700; white-space: nowrap; }
+  .education-home .portal-switch a + a::before { content: ""; position: absolute; left: -5px; width: 1px; height: 14px; background: #cdd1d5; }
+  .education-home .all-menu-button { width: 44px; height: 56px; margin: 0 0 0 auto; padding: 0; display: grid; place-items: center; }
+  .education-home .all-menu-button img { content: url("../images/information/menu.svg"); width: 20px; height: 20px; }
+  .education-home .all-menu-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+  .education-home .edu-header .utility,
+  .education-home .edu-primary-nav,
+  .education-home .education-top-alert,
+  .education-home .education-top-alert__close { display: none; }
+  .education-home .edu-home-alert { padding: 16px; background: #e6e8ea; }
+  .education-home .edu-home-alert > a { display: flex; align-items: center; gap: 16px; min-height: 102px; padding: 11px; border: 1px solid #cdd1d5; border-radius: 8px; background: #fff; box-shadow: 0 4px 4px rgb(0 0 0 / 8%); }
+  .education-home .edu-home-alert__badge { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 4px; padding: 8px; border-radius: 6px; background: #0b78cb; color: #fff; font-size: 15px; font-weight: 700; line-height: 23px; }
+  .education-home .edu-home-alert__badge img { width: 20px; height: 20px; padding: 1.667px; }
+  .education-home .edu-home-alert strong { min-width: 0; font-size: 17px; line-height: 26px; word-break: normal; overflow-wrap: break-word; }
+  .education-home .main-board__grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 40px; padding: 24px 0 40px; }
+  .education-home .news-tabs { height: 32px; gap: 16px; }
+  .education-home .news-tab,
+  .education-home .news-tab.is-active { height: 32px; font-size: 21px; font-weight: 700; line-height: 32px; }
+  .education-home .news-panel { height: auto; margin-top: 16px; padding-bottom: 24px; border-bottom: 1px solid #d8d8d8; }
+  .education-home .news-panel[hidden] { display: none; }
+  .education-home .featured-news { min-height: 196px; height: auto; padding: 19px; }
+  .education-home .featured-news h2 { display: block; min-width: 0; margin: 0 0 8px; font-size: 15px; line-height: 23px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; -webkit-line-clamp: unset; }
+  .education-home .featured-news h2 .edu-home-mobile-only { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .education-home .featured-news p { display: -webkit-box; height: 69px; margin-bottom: 16px; font-size: 15px; line-height: 23px; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+  .education-home .featured-news__button { width: 100%; min-width: 0; height: 40px; justify-content: center; padding: 0 10px; font-size: 15px; line-height: 23px; white-space: nowrap; }
+  .education-home .featured-news__button img { display: none; }
+  .education-home .news-list { height: auto; margin-top: 24px; }
+  .education-home .news-list li { min-width: 0; }
+  .education-home .news-list li:nth-child(n + 6) { display: none; }
+  .education-home .news-list a { min-width: 0; height: 26px; grid-template-columns: 9px minmax(0, 1fr) 72px; column-gap: 4px; align-items: center; font-size: 15px; line-height: 23px; }
+  .education-home .news-list a::before { width: 3.231px; height: 3.231px; margin-left: 2px; }
+  .education-home .news-list a > span { padding-right: 12px; }
+  .education-home .news-list span { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .education-home .news-list .edu-home-desktop-only { display: none; }
+  .education-home .news-list time { width: 72px; margin: 0; font-size: 13px; line-height: 20px; text-align: right; white-space: nowrap; }
+  /* Figma 1717:8323: compact, left-aligned contact details centered in the banner. */
+  .education-home .education-contact { width: max-content; max-width: 100%; height: auto; min-height: 0; margin: 0; padding: 0; border: 0; gap: 4px; }
+  .education-home .education-contact__title { height: 38px; }
+  .education-home .education-contact__icon img { content: url("../images/education/mobile/contact-inquiry-1717.png"); }
+  .education-home .education-contact h2 { font-size: 21px; line-height: 32px; }
+  .education-home .education-contact__details { width: 100%; }
+  .education-home .education-contact strong { flex-wrap: wrap; font-size: 21px; line-height: 32px; gap: 8px; }
+  .education-home .education-contact p { font-size: 13px; line-height: 20px; }
+  .education-home .education-contact__hours-separator { display: none; }
+  .education-home .education-contact__holidays { display: block; }
+  .education-home .schedule-area { display: flex; gap: 16px; }
+  .education-home .schedule-area__title { height: 32px; font-size: 21px; line-height: 32px; }
+  .education-home .calendar-card { height: auto; padding-top: 16px; display: flex; flex-direction: column; }
+  .education-home .calendar-head { height: 56px; flex: 0 0 56px; padding: 8px 24px; }
+  .education-home .btn-cal-switch { font-size: 17px; }
+  .education-home .calendar-switch-wrap { min-width: 0; gap: 0; }
+  .education-home .calendar-body { height: auto; min-height: 0; flex: 0 0 auto; }
+  .education-home .calendar-weekdays { height: 24px; padding-inline: 16px; font-size: 15px; }
+  .education-home .calendar-table-wrap { height: auto; padding: 0 16px; }
+  .education-home .calendar-month { padding: 0; }
+  .education-home .calendar-table button { width: min(44px, 100%); height: 44px; font-size: 17px; }
+  .education-home .schedule-list { height: 136px; margin: 0; padding: 16px; }
+  .education-home .schedule-list a { height: 24px; min-width: 0; gap: 12px; font-size: 15px; line-height: 23px; }
+  .education-home .schedule-list b { width: 31px; height: 24px; flex: 0 0 31px; font-size: 13px; font-weight: 500; }
+  .education-home .schedule-list span { flex: 1; min-width: 0; padding-right: 8px; }
+  .education-home .quick-links { display: flex; flex-direction: column; align-items: center; height: auto; min-height: 348px; padding: 32px 24px; gap: 24px; background: #FF8300; }
+  .education-home .quick-links h2 { width: 100%; margin: 0; font-size: 25px; line-height: 38px; letter-spacing: 0; text-align: left; white-space: normal; }
+  .education-home .quick-links__items { width: 100%; height: auto; display: flex; flex-direction: column; align-items: stretch; flex: 0 0 auto; gap: 0; }
+  .education-home .quick-links__items a,
+  .education-home .quick-links__items a + a { min-height: 49px; padding: 12px 0; border: 0; border-top: 1px solid rgb(255 255 255 / 20%); border-radius: 0; background: transparent; font-size: 15px; font-weight: 700; line-height: 18px; gap: 8px; }
+  .education-home .quick-links__items a:first-child { min-height: 36px; padding-top: 0; border-top: 0; }
+  .education-home .quick-links__items a:last-child { min-height: 37px; padding-bottom: 0; }
+  .education-home .quick-links__icon { width: 24px; height: 24px; flex: 0 0 24px; }
+  .education-home .quick-links__items a .quick-links__icon img { inset: 0; width: 24px; height: 24px; }
+  .education-home .edu-home-link-status { margin: 0; font-size: 13px; line-height: 20px; }
+  .education-home .edu-home-link-status[hidden] { display: none; }
+
+  /* Reflow the existing common footer, without changing other pages. */
+  .education-home .portal-footer { font-weight: 400; }
+  .education-home .portal-footer__partners { display: none; }
+  .education-home .portal-footer__content { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; padding: 24px 0; }
+  .education-home .portal-footer .portal-footer__logo { order: 0; width: 190.3px; height: 43px; }
+  .education-home .portal-footer__middle,
+  .education-home .portal-footer__information { display: contents; }
+  .education-home .portal-footer__information address { order: 1; font-size: 17px; line-height: 26px; word-break: normal; overflow-wrap: break-word; }
+  .education-home .portal-footer__phone { order: 2; width: 100%; margin: -8px 0 0; gap: 2px 8px; font-size: 17px; line-height: 26px; }
+  .education-home .portal-footer__phone > span:first-child { flex-basis: 100%; font-weight: 700; }
+  .education-home .portal-footer__side { order: 3; padding: 0; }
+  .education-home .portal-footer__guide-links { gap: 4px; }
+  .education-home .portal-footer__guide-links a { min-height: 32px; padding: 0 2px; gap: 4px; font-size: 17px; line-height: 26px; }
+  .education-home .portal-footer__social { margin-top: 24px; }
+  .education-home .portal-footer__bottom { order: 4; width: 100%; flex-direction: column; gap: 20px; margin: 0; padding-top: 16px; font-size: 15px; line-height: 24px; }
+  .education-home .portal-footer__bottom nav { gap: 4px 8px; }
+  .education-home .portal-footer__bottom nav a { padding: 0 2px; }
+  .education-home .portal-footer__bottom p { font-size: 13px; line-height: 20px; }
+  .education-home .portal-footer__certifications { order: 5; margin: 0; gap: 16px; }
+  .education-home .portal-footer__certifications img:first-child { width: 61px; height: 40px; }
+  .education-home .portal-footer__certifications img + img { width: 40px; height: 40px; }
+  .education-home .edu-home-identifier { padding: 8px 16px; background: #1e2124; color: #fff; }
+  .education-home .edu-home-identifier__logo { position: relative; display: block; width: 64.167px; height: 20px; }
+  .education-home .edu-home-identifier__logo img { position: absolute; display: block; }
+  .education-home .edu-home-identifier__symbol { top: 0; left: 0; width: 20.228px; height: 20px; }
+  .education-home .edu-home-identifier__wordmark { top: 2.59px; left: 24.92px; width: 33.411px; height: 9.714px; }
+  .education-home .edu-home-identifier__caption { top: 14.58px; left: 25px; width: 36.819px; height: 3.567px; }
+  .education-home .edu-home-identifier p { margin: 4px 0 0; font-size: 13px; line-height: 20px; }
+
+
+}
+
+@media (max-width: 359px) {
+  .education-home .official-bar { font-size: 13px; }
+  .education-home .edu-brand img { width: 108px; }
+  .education-home .portal-switch a { width: 52px; padding: 0 2px; font-size: 13px; }
+  .education-home .featured-news__button { font-size: 13px; }
+  .education-home .calendar-head { padding-inline: 16px; gap: 8px; }
+
+}

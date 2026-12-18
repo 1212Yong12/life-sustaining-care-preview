@@ -1,0 +1,360 @@
+/* Admin table guide: fit the container; center every header and data cell.
+   This sheet is loaded only on administrator pages, after their page styles. */
+body.admin-table-layout :is(.admin-table-wrap, .dashboard .table-wrap) {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow: visible;
+}
+
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  table-layout: fixed;
+}
+
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) :is(th, td) {
+  /* Guide policy takes precedence over legacy alignment classes/column rules. */
+  text-align: center !important;
+  width: auto;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  vertical-align: middle;
+}
+
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) thead th {
+  text-align: center;
+}
+
+body.admin-table-layout .admin-table--elearn-session .check-heading .table-check {
+  margin-inline: 0;
+}
+
+body.admin-table-layout .admin-table--elearn-session .session-date-range {
+  display: inline-flex;
+  flex-direction: column;
+  white-space: nowrap;
+}
+
+/* Thirteen session columns need labeled records earlier than simpler lists. */
+@media (min-width: 760px) and (max-width: 1199px) {
+  body.admin-table-layout .admin-table--elearn-session,
+  body.admin-table-layout .admin-table--elearn-session tbody {
+    display: block;
+  }
+
+  body.admin-table-layout .admin-table--elearn-session colgroup {
+    display: none;
+  }
+
+  body.admin-table-layout .admin-table--elearn-session thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  body.admin-table-layout .admin-table--elearn-session tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    border: 1px solid #cdd1d5;
+    border-radius: 6px;
+  }
+
+  body.admin-table-layout .admin-table--elearn-session tbody td {
+    display: grid;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    gap: 8px;
+    align-items: center;
+    justify-items: center;
+    width: 100% !important;
+    min-height: 40px;
+    height: auto;
+    padding: 10px 12px;
+  }
+
+  body.admin-table-layout .admin-table--elearn-session tbody td::before {
+    content: attr(data-label);
+    color: #2d2d2d;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  body.admin-table-layout .admin-table--elearn-session tbody td:last-child {
+    border-bottom: 0;
+  }
+}
+
+/* Reflow must not override rows hidden by the existing search filters. */
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) [hidden] {
+  display: none !important;
+}
+
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) tbody :is(th, td) {
+  overflow: visible;
+  text-overflow: clip;
+}
+
+/* Preserve numeric formatting, but not the legacy right-alignment behavior. */
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) tbody .table-align-right {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) :is(button, a) {
+  margin-inline: auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: inherit;
+}
+
+body.admin-table-layout :is(.admin-table, .dashboard-table, .notice-modal__file-table) :is(.process-button, .detail-button, .nlmp-modal__button) {
+  width: auto;
+  height: auto;
+  min-height: 24px;
+  padding: 0 6px;
+  line-height: 1.5;
+}
+
+body.admin-table-layout :is(.admin-table, .notice-modal__file-table) :is(.process-button, .nlmp-modal__button) {
+  min-height: 32px;
+}
+
+/* Figma 595:6776: small secondary actions; narrow cells may wrap, never scroll. */
+body.admin-table-layout :is(.admin-table, .notice-modal__file-table) .process-button {
+  min-width: min(60px, 100%);
+  padding-inline: 10px;
+  gap: 2px;
+  text-align: center;
+}
+
+/* Session notice actions keep their full label on one line. */
+body.admin-table-layout .admin-table--elearn-session .process-button {
+  width: max-content;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+
+@media (min-width: 1200px) {
+  body.admin-table-layout .admin-table--elearn-session col:nth-child(11) {
+    width: 144px !important;
+  }
+
+}
+
+/* Reserve the small action width; the title takes the remaining space. */
+body.admin-table-layout .admin-table--extra col:nth-child(2) {
+  width: 92px !important;
+}
+
+body.admin-table-layout .admin-table--extra col:nth-child(3) {
+  width: auto !important;
+}
+
+body.admin-table-layout .notice-modal__file-table th:nth-child(2) {
+  width: 22%;
+}
+
+body.admin-table-layout .notice-modal__file-table th:last-child {
+  width: 16%;
+}
+
+/* Keep dates readable while the title absorbs the remaining list width. */
+body.admin-table-layout .admin-table--notice col:nth-child(1) {
+  width: 80px !important;
+}
+
+body.admin-table-layout .admin-table--notice col:nth-child(2) {
+  width: 120px !important;
+}
+
+body.admin-table-layout .admin-table--notice col:nth-child(3) {
+  width: auto !important;
+}
+
+body.admin-table-layout .admin-table--notice col:nth-child(4) {
+  width: 120px !important;
+}
+
+body.admin-table-layout .admin-table--notice col:nth-child(5) {
+  width: 140px !important;
+}
+
+body.admin-table-layout .admin-table--notice col:nth-child(6) {
+  width: 120px !important;
+}
+
+/* Course classroom notice/material and enrollment lists share metadata/date widths.
+ * Give spare space to the course title instead of the two short trailing fields. */
+@media (min-width: 760px) {
+  body.admin-table-layout :is(.admin-table--elearn-notice, .admin-table--elearn-class-material, .admin-table--elearn-enrollment) col:nth-child(4) { width: auto !important; }
+  body.admin-table-layout :is(.admin-table--elearn-notice, .admin-table--elearn-class-material, .admin-table--elearn-enrollment) col:nth-last-child(2) { width: 120px !important; }
+  body.admin-table-layout :is(.admin-table--elearn-notice, .admin-table--elearn-class-material, .admin-table--elearn-enrollment) col:last-child { width: 140px !important; }
+
+  body.admin-table-layout :is(.admin-table--elearn-notice, .admin-table--elearn-class-material, .admin-table--elearn-enrollment) :is(th, td):nth-last-child(-n+2) {
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+}
+
+@media (min-width: 760px) and (max-width: 1599px) {
+  body.admin-table-layout :is(.admin-table--elearn-notice, .admin-table--elearn-class-material, .admin-table--elearn-enrollment) col:nth-last-child(2) { width: 80px !important; }
+  body.admin-table-layout :is(.admin-table--elearn-notice, .admin-table--elearn-class-material, .admin-table--elearn-enrollment) col:last-child { width: 108px !important; }
+}
+
+/* Q&A: give the question title priority over short author/status fields.
+ * The twelve tracks total 100%, including both grouped question/answer headers.
+ * Existing mobile cards below 760px keep their own layout.
+ */
+@media (min-width: 760px) {
+  body.admin-table-layout .admin-table--elearn-qa col:is(:nth-child(1), :nth-child(2), :nth-child(5)) { width: 5% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(3) { width: 9% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(4) { width: 14% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(6) { width: 15% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:is(:nth-child(7), :nth-child(10), :nth-child(11)) { width: 6% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(8) { width: 10% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:is(:nth-child(9), :nth-child(12)) { width: 9.5% !important; }
+}
+
+@media (min-width: 1600px) {
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(3) { width: 10% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(4) { width: 15% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(6) { width: 20% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:is(:nth-child(7), :nth-child(10), :nth-child(11)) { width: 5% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:nth-child(8) { width: 9% !important; }
+  body.admin-table-layout .admin-table--elearn-qa col:is(:nth-child(9), :nth-child(12)) { width: 8% !important; }
+  body.admin-table-layout .admin-table--elearn-qa :is(th, td) { padding-inline: 8px; }
+}
+
+/* Popup periods may wrap between dates, but a date remains one readable unit. */
+body.admin-table-layout .admin-table--popup .popup-period-date {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Reserve enough room for short metadata on compact eight-column tables. */
+@media (min-width: 760px) and (max-width: 1399px) {
+  body.admin-table-layout .admin-table--popup col:nth-child(1) { width: 6% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(2) { width: 23% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(3) { width: 18% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(4) { width: 8% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(5) { width: 13% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(6) { width: 18% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(7) { width: 8% !important; }
+  body.admin-table-layout .admin-table--popup col:nth-child(8) { width: 6% !important; }
+}
+
+body.admin-table-layout .schedule-table {
+  min-width: 0;
+  overflow: visible;
+}
+
+body.admin-table-layout .role-menu-workspace {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+}
+
+body.admin-table-layout :is(.schedule-head, .schedule-table article) {
+  min-width: 0;
+  grid-template-columns: 0.8fr 1.6fr 1.3fr 0.8fr;
+}
+
+body.admin-table-layout :is(.schedule-head, .schedule-table article) > * {
+  min-width: 0;
+  padding-inline: 8px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1599px) {
+  body.admin-table-layout .admin-table--extra col:nth-child(2) { width: 80px !important; }
+  body.admin-table-layout .admin-table--notice col:nth-child(1) { width: 56px !important; }
+  body.admin-table-layout .admin-table--notice col:nth-child(2) { width: 72px !important; }
+  body.admin-table-layout .admin-table--notice col:nth-child(4) { width: 80px !important; }
+  body.admin-table-layout .admin-table--notice col:nth-child(5) { width: 108px !important; }
+  body.admin-table-layout .admin-table--notice col:nth-child(6) { width: 64px !important; }
+
+  body.admin-table-layout .admin-table :is(th, td) {
+    padding-inline: 6px;
+  }
+
+  body.admin-table-layout .completion-table :is(th, td) {
+    padding-inline: 4px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 1200px) {
+  body.admin-table-layout .role-menu-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Narrow screens reflow the same cells into labeled records, without hiding data. */
+@media (max-width: 759px) {
+  body.admin-table-layout :is(.admin-table, .dashboard-table) {
+    display: block;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) colgroup {
+    display: none;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody {
+    display: block;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody tr {
+    display: block;
+    margin-bottom: 12px;
+    border: 1px solid #cdd1d5;
+    border-radius: 6px;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody :is(th, td) {
+    display: grid;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    gap: 8px;
+    align-items: center;
+    justify-items: center;
+    width: 100% !important;
+    min-height: 40px;
+    height: auto;
+    padding: 10px 12px;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody :is(th, td)::before {
+    content: attr(data-label);
+    color: #2d2d2d;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody :is(th, td):last-child {
+    border-bottom: 0;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody [colspan] {
+    display: block;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) tbody [colspan]::before {
+    content: none;
+  }
+
+  body.admin-table-layout :is(.admin-table, .dashboard-table) .table-cell-clamp {
+    display: block;
+    overflow: visible;
+  }
+}

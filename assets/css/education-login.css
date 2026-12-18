@@ -1,0 +1,71 @@
+/* Login only · Figma 463:8085. Keep signup/recovery and the portal shell unchanged. */
+.education-login-page .account-main { padding-top: 40px; }
+body.education-login-page .account-main > .account-breadcrumb { margin-bottom: 16px; }
+.education-login-page .account-title-row > div { min-width: 0; }
+.education-login-page .account-title-row h1 { color: #1d1d1d; letter-spacing: 1px; word-break: keep-all; }
+.education-login-page .account-intro { margin-top: 16px; color: #464c53; line-height: 26px; word-break: keep-all; overflow-wrap: anywhere; }
+
+.education-login-page .login-layout {
+  width: 100%;
+  max-width: none;
+  grid-template-columns: minmax(0, calc((100% - 81px) / 2)) minmax(0, 1fr);
+  gap: 40px;
+  padding: 60px 0;
+  border-top: 1px solid #8a949e;
+  border-bottom: 1px solid #8a949e;
+}
+
+.education-login-page .login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.education-login-page .login-fields { display: grid; gap: 32px; min-width: 0; }
+.education-login-page .login-fields .account-field { min-width: 0; margin: 0; }
+.education-login-page .account-field label { color: #464c53; font-size: 19px; line-height: 29px; }
+.education-login-page .account-input { min-width: 0; border-radius: 8px; font-size: 19px; text-overflow: ellipsis; }
+.education-login-page .password-wrap { min-width: 0; }
+.education-login-page .password-wrap .account-input { padding-right: 56px; }
+.education-login-page .password-toggle { right: 6px; width: 44px; height: 44px; padding: 0; border-radius: 6px; }
+.education-login-page .password-toggle img { display: block; width: 24px; height: 24px; min-width: 24px; flex-shrink: 0; object-fit: contain; }
+.education-login-page .login-options { display: flex; align-items: center; min-height: 30px; margin: 0; }
+.education-login-page .check-control { min-height: 30px; font-size: 19px; line-height: 30px; }
+.education-login-page .check-control input { flex: 0 0 24px; width: 24px; height: 24px; }
+.education-login-page .login-submit { min-height: 64px; padding: 12px 24px; border-radius: 8px; border-color: #1d1d1d; background: #1d1d1d; font-size: 19px; font-weight: 400; line-height: 29px; }
+.education-login-page .login-links { min-width: 0; margin-top: 0; align-items: center; }
+.education-login-page .login-links a { display: inline-flex; flex: 0 0 auto; align-items: center; padding: 0; border: 0; color: #131416; font-size: 19px; line-height: 29px; white-space: nowrap; }
+.education-login-page .login-links a + a::before { content: ""; width: 1px; height: 19px; margin-inline: 16px; background: #c6c6c6; }
+.education-login-page .account-help:empty { display: none; }
+
+.education-login-page .login-notice { min-width: 0; padding: 40px 0 40px 40px; border-left: 1px solid #d8d8d8; }
+.education-login-page .login-notice ul { gap: 40px; padding: 0; list-style: none; color: #2d2d2d; font-size: 17px; line-height: 26px; }
+.education-login-page .login-notice li { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.education-login-page .login-notice li > img { display: block; flex: 0 0 5px; width: 5px; height: 26px; object-fit: contain; }
+.education-login-page .login-notice li > span { min-width: 0; }
+.education-login-page .login-notice__line { display: block; word-break: keep-all; overflow-wrap: anywhere; }
+
+@media (max-width: 900px) {
+  .education-login-page .login-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 32px 0; }
+  .education-login-page .login-notice { padding: 32px 0 0; border-left: 0; border-top: 1px solid #d8d8d8; }
+  .education-login-page .login-notice ul { gap: 24px; }
+}
+
+@media (max-width: 620px) {
+  .education-login-page .account-main { padding-top: 24px; padding-bottom: 48px; }
+  .education-login-page .account-title-row { margin-bottom: 28px; }
+  .education-login-page .account-intro { font-size: 15px; line-height: 24px; }
+  .education-login-page .login-form { gap: 28px; }
+  .education-login-page .login-fields { gap: 24px; }
+  .education-login-page .account-field label,
+  .education-login-page .account-input,
+  .education-login-page .check-control,
+  .education-login-page .login-submit { font-size: 17px; }
+  .education-login-page .login-links a { font-size: 17px; }
+  .education-login-page .login-links a + a::before { margin-inline: 8px; }
+  .education-login-page .login-notice ul { font-size: 15px; line-height: 24px; }
+  .education-login-page .login-notice li > img { height: 24px; }
+}

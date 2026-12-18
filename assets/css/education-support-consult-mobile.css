@@ -1,0 +1,88 @@
+/* Consultation only: compact search and the original seven-column board. */
+.page-support-consult .consult-board-hint { display: none; }
+
+@media (width < 760px) {
+  body.page-support-consult .support-search__fields {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: end;
+    gap: 8px;
+  }
+
+  body.page-support-consult .support-search .support-search__keyword {
+    grid-column: auto;
+  }
+
+  body.page-support-consult .support-search select,
+  body.page-support-consult .support-search .krds-dropdown__trigger {
+    padding: 0 24px 0 8px;
+    background-position: right 2px center;
+    font-size: 15px;
+  }
+
+  body.page-support-consult .support-search .krds-dropdown {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.page-support-consult .support-search .user-filter__actions {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  body.page-support-consult .support-search .user-filter__actions .button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.page-support-consult .consult-board-hint {
+    display: block;
+    margin: 0 0 12px;
+    color: #464c53;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  body.page-support-consult .consult-board-scroll {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+  }
+
+  body.page-support-consult .consult-board-scroll:focus-visible {
+    outline: 2px solid #256ef4;
+    outline-offset: 2px;
+  }
+
+  body.page-support-consult .consult-board-scroll .user-table {
+    min-width: 894px !important;
+    max-width: none !important;
+  }
+
+  body.page-support-consult .consult-board-scroll .user-table > thead > tr > th {
+    height: 48px !important;
+    padding: 8px;
+    background: #f0f0f0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap !important;
+  }
+
+  body.page-support-consult .consult-board-scroll .user-table th:nth-child(1) { width: 56px !important; }
+  body.page-support-consult .consult-board-scroll .user-table th:nth-child(3) { width: 88px !important; }
+  body.page-support-consult .consult-board-scroll .user-table th:nth-child(4),
+  body.page-support-consult .consult-board-scroll .user-table th:nth-child(6) { width: 120px !important; }
+  body.page-support-consult .consult-board-scroll .user-table th:nth-child(5) { width: 88px !important; }
+  body.page-support-consult .consult-board-scroll .user-table th:nth-child(7) { width: 64px !important; }
+
+  body.page-support-consult .consult-board-scroll .user-table > tbody > tr > td {
+    padding: 16px 8px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+}

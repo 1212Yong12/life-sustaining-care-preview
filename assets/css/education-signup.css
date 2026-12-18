@@ -1,0 +1,118 @@
+/* Signup agreement/profile · Figma 463:8983 / 463:9200. Other account pages stay unchanged. */
+.education-signup-page .signup-main {
+  display: grid;
+  grid-template-columns: 142px minmax(0, 1fr);
+  column-gap: 160px;
+  row-gap: 16px;
+  padding-top: 40px;
+}
+body.education-signup-page .signup-main > .account-breadcrumb { grid-column: 1; grid-row: 1; margin: 0; }
+.education-signup-page .account-title-row { display: contents; }
+.education-signup-page .account-title-row h1 { grid-column: 1; grid-row: 2; color: #1d1d1d; letter-spacing: 1px; white-space: nowrap; }
+.education-signup-page .signup-steps { grid-column: 2; grid-row: 1 / span 2; align-self: center; width: 100%; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; }
+.education-signup-page .signup-step { display: block; min-width: 0; }
+.education-signup-page .signup-step::before { display: none; }
+.education-signup-page .signup-step__track { display: flex; align-items: center; height: 20px; }
+.education-signup-page .signup-step__dot { display: block; flex: 0 0 20px; width: 20px; height: 20px; border: 1px solid #cdd1d5; background: #e6e8ea; border-radius: 50%; }
+.education-signup-page .signup-step.is-current .signup-step__dot { position: relative; border: 0; background: #ff8300; }
+.education-signup-page .signup-step.is-current .signup-step__dot::after { content: ""; position: absolute; inset: 3px; border: 1.6px solid #fff; border-radius: 50%; }
+.education-signup-page .signup-step.is-complete .signup-step__dot { border: 0; background: transparent; }
+.education-signup-page .signup-step__line { display: block; flex: 1 1 0; min-width: 0; width: calc(100% - 19px); height: 16px; margin-left: -1px; }
+.education-signup-page .signup-step.is-current .signup-step__line { height: 20px; }
+.education-signup-page .signup-step small { display: block; margin: 8px 0 2px; color: #464c53; font-size: 13px; line-height: 20px; }
+.education-signup-page .signup-step strong { display: block; padding-right: 8px; font-size: 15px; line-height: 23px; word-break: keep-all; }
+.education-signup-page .signup-main > form { grid-column: 1 / -1; min-width: 0; margin: 24px 0 0; }
+.education-signup-page .agreement-list { gap: 40px; }
+/* Keep each heading/checkbox outside the body-only scroll area, including on mobile. */
+.education-signup-page .agreement-card { display: flex; flex-direction: column; min-width: 0; height: 440px; padding: 24px; border: 1px solid #d8d8d8; border-radius: 6px; background: #fff; }
+.education-signup-page .agreement-scroll { flex: 1 1 0; min-height: 0; height: auto; max-height: none; padding: 0 24px 0 0; border: 0; background: #fff; color: #464c53; font-size: 17px; line-height: 26px; overflow-y: auto; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: #d6e0eb #eef2f7; }
+.education-signup-page .agreement-scroll::-webkit-scrollbar { width: 8px; }
+.education-signup-page .agreement-scroll::-webkit-scrollbar-track { background: #eef2f7; }
+.education-signup-page .agreement-scroll::-webkit-scrollbar-thumb { background: #d6e0eb; border-radius: 2px; }
+.education-signup-page .agreement-card__head { display: block; flex: 0 0 auto; min-width: 0; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid #d8d8d8; }
+.education-signup-page .agreement-card__head h2 { margin: 0; color: #131416; font-size: 19px; font-weight: 600; line-height: 30px; word-break: keep-all; }
+.education-signup-page .check-control { display: flex; align-items: flex-start; gap: 8px; font-weight: 400; }
+.education-signup-page .check-control input { -webkit-appearance: none; appearance: none; box-sizing: border-box; flex: 0 0 24px; width: 24px; height: 24px; margin: 3px 0; padding: 0; border: 1px solid #58616a; border-radius: 4px; background: #fff; cursor: pointer; }
+.education-signup-page .check-control input:checked { border-color: #ff8300; background: #ff8300 url('../images/common/signup-checkbox-checked.svg') center / 16px 16px no-repeat; }
+.education-signup-page .signup-policy { display: flex; flex-direction: column; gap: 16px; word-break: keep-all; overflow-wrap: anywhere; }
+.education-signup-page .signup-policy :is(h3, h4) { margin: 0; color: #1e2124; font-size: 17px; font-weight: 500; line-height: 26px; }
+.education-signup-page .signup-policy .signup-policy-chapter { font-size: 19px; font-weight: 700; line-height: 29px; }
+.education-signup-page .signup-policy .signup-policy-section-title { font-weight: 700; }
+.education-signup-page .signup-policy .signup-policy-section-subtitle { font-weight: 600; }
+/* Preserve AS-IS legal emphasis; use the requested portal orange (2026-09-22). */
+.education-signup-page .agreement-list .signup-policy-emphasis { color: #ff8300; font-weight: 700; }
+.education-signup-page .agreement-list .signup-policy-optional { font-size: 18px; }
+.education-signup-page .signup-policy .signup-policy-link { text-decoration: underline; }
+.education-signup-page .signup-policy-indent { display: block; margin-left: 10px; }
+.education-signup-page .signup-policy-section { display: flex; flex-direction: column; gap: 8px; }
+.education-signup-page .signup-policy p { margin: 0; }
+.education-signup-page .signup-policy a { color: #246beb; text-decoration: underline; text-underline-offset: 3px; }
+.education-signup-page .signup-policy a[aria-disabled='true'] { cursor: not-allowed; }
+.education-signup-page .signup-policy-table-wrap { overflow-x: auto; }
+.education-signup-page .signup-policy-table { width: 100%; min-width: 580px; table-layout: fixed; border-collapse: collapse; }
+.education-signup-page .signup-policy-table caption.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.education-signup-page .signup-policy-table th { padding: 8px 16px; border-bottom: 1px solid #c6c6c6; background: #f0f0f0; color: #131416; font-size: 15px; line-height: 23px; text-align: left; }
+.education-signup-page .signup-policy-table td { padding: 12px 16px; border-bottom: 1px solid #cdd1d5; font-size: 17px; line-height: 26px; text-align: left; vertical-align: middle; }
+.education-signup-page .signup-certification { display: flex; align-items: center; gap: 24px; margin-top: 40px; padding: 24px; border: 1px solid #d8d8d8; border-radius: 6px; background: #f8f8f8; }
+.education-signup-page .signup-certification__copy { flex: 1 1 0; min-width: 0; }
+.education-signup-page .signup-certification__button { flex: 0 0 auto; min-width: 78px; min-height: 48px; padding: 8px 16px; border-radius: 6px; font-size: 17px; font-weight: 400; line-height: 1.5; }
+.education-signup-page .signup-certification h2 { display: flex; align-items: center; gap: 8px; margin: 0; color: #1d1d1d; font-size: 21px; line-height: 32px; }
+.education-signup-page .signup-certification img { display: block; flex: 0 0 32px; width: 32px; height: 32px; object-fit: contain; }
+.education-signup-page .signup-certification p { margin: 8px 0 0; color: #000; font-size: 19px; line-height: 29px; word-break: keep-all; }
+.education-signup-page .account-actions { margin-top: 40px; }
+.education-signup-page .account-actions .account-button { min-width: 98px; min-height: 64px; padding: 12px 24px; border-color: #58616a; border-radius: 8px; font-size: 19px; font-weight: 400; line-height: 29px; }
+.education-signup-page .account-actions .account-button--primary { border-color: #2d2d2d; }
+.education-signup-page .account-button:disabled { border-color: #cdd1d5; background: #cdd1d5; color: #6d7882; cursor: not-allowed; outline: none; }
+.education-signup-page .signup-demo-note { margin: 20px 0 0; color: #6d747c; font-size: 13px; line-height: 20px; text-align: center; word-break: keep-all; }
+.education-signup-page [data-account-message]:empty { display: none; }
+.education-signup-page [data-account-message]:not(:empty) { margin: 16px 0 0; color: #bd2c0f; text-align: center; }
+.education-signup-page [data-account-message][data-message-state="success"] { color: #1e2124; }
+
+.education-signup-page .profile-form { width: 100%; max-width: none; }
+.education-signup-page .signup-profile-panel { display: grid; grid-template-columns: minmax(0, 640px); justify-content: center; gap: 24px; padding: 40px 0; border-top: 1px solid #8a949e; border-bottom: 1px solid #8a949e; }
+.education-signup-page .signup-profile-panel > .account-field { min-width: 0; margin: 0; }
+.education-signup-page .signup-profile-panel .account-field label,
+.education-signup-page .signup-profile-panel .account-label { color: #464c53; font-size: 15px; font-weight: 400; line-height: 23px; }
+.education-signup-page .signup-profile-panel .account-help { margin: 0; color: #464c53; font-size: 13px; line-height: 20px; }
+.education-signup-page .signup-profile-panel .account-input,
+.education-signup-page .signup-profile-panel .account-select { min-width: 0; width: 100%; height: 56px; border-radius: 8px; font-size: 19px; text-overflow: ellipsis; }
+.education-signup-page .signup-profile-panel .input-with-button { grid-template-columns: minmax(0, 1fr) 106px; gap: 8px; }
+.education-signup-page .signup-profile-panel .account-button--small { min-width: 0; height: 56px; padding: 0 20px; border-color: #58616a; border-radius: 8px; font-size: 17px; font-weight: 400; white-space: nowrap; }
+.education-signup-page .email-fields { grid-template-columns: minmax(0, 1fr) 14px minmax(0, 1fr) minmax(0, 1fr); gap: 4px; }
+.education-signup-page .email-fields .account-select { grid-column: auto; appearance: none; padding-right: 48px; background: #fff url('../images/common/signup-select-arrow.svg') right 16px center / 24px 24px no-repeat; }
+.education-signup-page .email-fields .account-select:has(option[value=""]:checked) { color: #8a949e; }
+.education-signup-page .email-fields .account-select option { color: #1e2124; }
+.education-signup-page .account-modal__close { flex: 0 0 32px; padding: 0; display: grid; place-items: center; }
+.education-signup-page .account-modal__close img { display: block; width: 20px; height: 20px; object-fit: contain; }
+.education-signup-page :is(input, select, .agreement-scroll, .signup-policy-table-wrap):focus-visible { outline: 3px solid #246beb; outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .education-signup-page .signup-main { column-gap: 40px; }
+}
+@media (max-width: 620px) {
+  .education-signup-page .signup-main { grid-template-columns: minmax(0, 1fr); padding-top: 24px; padding-bottom: 48px; }
+  .education-signup-page .signup-steps { grid-column: 1; grid-row: 3; margin-top: 12px; }
+  .education-signup-page .signup-main > form { margin-top: 12px; }
+  .education-signup-page .agreement-list { gap: 28px; }
+  .education-signup-page .agreement-card { padding: 20px 16px; }
+  .education-signup-page .agreement-scroll { padding-right: 12px; font-size: 15px; line-height: 24px; }
+  .education-signup-page .agreement-card__head h2 { font-size: 17px; line-height: 26px; }
+  .education-signup-page .signup-policy :is(h3, h4) { font-size: 15px; line-height: 24px; }
+  .education-signup-page .signup-policy .signup-policy-chapter { font-size: 17px; line-height: 26px; }
+  .education-signup-page .signup-certification { flex-direction: column; align-items: stretch; gap: 16px; margin-top: 28px; padding: 20px; }
+  .education-signup-page .signup-certification__button { align-self: flex-end; }
+  .education-signup-page .signup-certification p { font-size: 17px; line-height: 26px; }
+  .education-signup-page .signup-profile-panel { padding: 28px 0; }
+  .education-signup-page .signup-profile-panel .account-input,
+  .education-signup-page .signup-profile-panel .account-select { font-size: 17px; }
+  .education-signup-page .signup-profile-panel .input-with-button { grid-template-columns: minmax(0, 1fr) 96px; }
+  .education-signup-page .signup-profile-panel .account-button--small { padding-inline: 12px; }
+  .education-signup-page .email-fields { grid-template-columns: minmax(0, 1fr) 14px minmax(0, 1fr); gap: 8px 4px; }
+  .education-signup-page .email-fields .account-select { grid-column: 1 / -1; }
+  .education-signup-page .account-actions { margin-top: 28px; }
+  .education-signup-page .account-actions .account-button { min-height: 56px; font-size: 17px; }
+}
+@media (forced-colors: active) {
+  .education-signup-page .check-control input { -webkit-appearance: auto; appearance: auto; }
+  .education-signup-page .check-control input:checked { background-image: none; }
+}

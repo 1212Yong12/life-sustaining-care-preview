@@ -1,0 +1,114 @@
+/* Course-status tabs share the education board guide; desktop stays unchanged. */
+.page-my-courses .my-courses-board-hint { display: none; }
+
+@media (width < 760px) {
+  /* Three equal tabs fit a 320px viewport without shrinking the guide type. */
+  body.page-my-courses .course-tabs.user-tabs {
+    grid-template-columns: repeat(3, minmax(94px, 1fr));
+    overflow-x: auto;
+  }
+
+  body.page-my-courses .course-tabs.user-tabs > a {
+    min-width: 0;
+    height: 56px;
+    margin: 0;
+    padding: 0 2px;
+    border-top: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  body.page-my-courses .course-tabs.user-tabs > a + a {
+    border-left: 1px solid var(--course-tab-line);
+  }
+
+  body.page-my-courses .course-tabs.user-tabs > a.is-active,
+  body.page-my-courses .course-tabs.user-tabs > a.is-active + a {
+    border-left: 0;
+  }
+
+  body.page-my-courses .course-tabs.user-tabs > a.is-active:first-child {
+    border-radius: 7px 0 0 7px;
+  }
+
+  body.page-my-courses .course-tabs.user-tabs > a.is-active:last-child {
+    border-radius: 0 7px 7px 0;
+  }
+
+  body.page-my-courses .course-tabs.user-tabs > a:focus-visible {
+    outline: 2px solid #256ef4;
+    outline-offset: -3px;
+  }
+
+  body.page-my-courses .my-courses-board-hint {
+    display: block;
+    margin: 0 0 12px;
+    color: #464c53;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  body.page-my-courses .my-courses-board-scroll {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    container-type: inline-size;
+  }
+
+  body.page-my-courses .my-courses-board-scroll:focus-visible {
+    outline: 2px solid #256ef4;
+    outline-offset: 2px;
+  }
+
+  body.page-my-courses .my-courses-board-scroll .user-table {
+    min-width: 1120px !important;
+    max-width: none !important;
+  }
+
+  body.page-my-courses .my-courses-board-scroll .user-table > thead > tr > th {
+    width: 128px !important;
+    height: 48px !important;
+    padding: 8px;
+    border-bottom: 1px solid #cdd1d5;
+    box-shadow: none;
+    background: #f0f0f0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap !important;
+  }
+
+  body.page-my-courses .my-courses-board-scroll .user-table th:nth-child(1) { width: 56px !important; }
+  body.page-my-courses .my-courses-board-scroll .user-table th:nth-child(2),
+  body.page-my-courses .my-courses-board-scroll .user-table th:nth-child(3) { width: 96px !important; }
+  body.page-my-courses .my-courses-board-scroll .user-table th:nth-child(4) { width: auto !important; }
+
+  body.page-my-courses .my-courses-board-scroll .user-table > tbody > tr > td {
+    padding: 16px 8px;
+    border-bottom: 1px solid #cdd1d5;
+    box-shadow: none;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  body.page-my-courses .my-courses-board-scroll .user-table > tbody > tr > .empty-cell {
+    padding: 0;
+  }
+
+  /* Keep the merged empty-state message readable within the scroll viewport. */
+  body.page-my-courses .my-courses-empty-message {
+    display: block;
+    position: sticky;
+    left: 0;
+    width: calc(100vw - 32px);
+    width: 100cqw;
+    max-width: 100%;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}

@@ -1,0 +1,44 @@
+/* Preserve desktop widths when dropdowns are initialized in the mobile grid. */
+body.information-page[data-info-page='information-newsletter.html'] .community-filter > .krds-dropdown {
+  width: 120px;
+  flex: 0 1 auto;
+}
+
+/* Full-width mobile filters and equal cover areas; keep desktop layout intact. */
+@media (width < 760px) {
+  body.information-page[data-info-page='information-newsletter.html'] .community-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+  }
+  body.information-page[data-info-page='information-newsletter.html'] .community-filter > :is(select:not(.krds-native-select), .krds-dropdown) {
+    /* Override widths captured by the dropdown enhancer before resizing. */
+    width: 100% !important;
+    min-width: 0;
+  }
+  body.information-page[data-info-page='information-newsletter.html'] .community-search-field {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.information-page[data-info-page='information-newsletter.html'] .newsletter-grid .community-media-card__image {
+    position: relative;
+  }
+  body.information-page[data-info-page='information-newsletter.html'] .newsletter-grid .community-media-card__image img {
+    object-fit: cover;
+  }
+  /* The spring source is a 2896x4096 print page. Its cover occupies
+     x109..2787, y109..3661; exclude the outer mat/footer in the thumbnail.
+     Uniform scaling fills the existing 3:4 frame without stretching. */
+  body.information-page[data-info-page='information-newsletter.html'] .newsletter-grid .newsletter-cover--inset img {
+    position: absolute;
+    width: 108.72%;
+    max-width: none;
+    height: auto;
+    left: -4.36%;
+    top: -3.07%;
+  }
+}

@@ -1,0 +1,22 @@
+/* Figma 634:20285 / 20394 / 20501 / 20599 / 21655.
+   Reuse the shared introduction banner and compact icon cards. */
+.english-page .en-policy-content .info-intro-hero h2 span { display: block; }
+.english-page .en-policy-content .en-overview-hero h2 { font-size: 40px; line-height: 60px; }
+.english-page .en-policy-tabs { overflow: hidden; border: 1px solid #b1b8be; border-radius: 8px; }
+.english-page .en-policy-tabs a { min-height: 72px; padding: 8px 16px; border: 0; }
+.english-page .en-policy-tabs a + a { border-left: 1px solid #b1b8be; }
+.english-page .en-policy-tabs a.is-active { padding-bottom: 8px; color: #fff; background: #006072; }
+.english-page .en-policy-tabs a:focus-visible { outline: 2px solid #006072; outline-offset: -4px; }
+.english-page .en-policy-tabs a.is-active:focus-visible { outline-color: #fff; }
+/* This comparison is an explicit left-aligned exception to lookup tables. */
+body.english-page[data-portal-table-policy] table.en-policy-comparison > :is(thead, tbody) > tr > :is(th, td) { text-align: left !important; }
+body.english-page[data-portal-table-policy] .en-policy-comparison tr[data-mobile-context]::before { text-align: left; }
+
+@media (width < 1240px) {
+  .english-page .en-policy-content .info-intro-hero h2 span { display: inline; }
+  .english-page .en-policy-content .en-overview-hero h2 { font-size: 32px; line-height: 48px; }
+}
+@media (width < 760px) {
+  .english-page .en-policy-content .info-intro-hero h2 { font-size: 25px; line-height: 37.5px; letter-spacing: 0; }
+  .english-page .en-policy-tabs a { padding-inline: 8px; }
+}

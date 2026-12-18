@@ -1,0 +1,128 @@
+/* Online classroom popup: Figma 406:425 / desktop frames 988 × 622.
+ * Scoped separately so the offline classroom keeps its own layout.
+ */
+.classroom-online-document { scrollbar-gutter: auto; }
+.is-online .classroom-app { width: min(988px, 100%); }
+.is-online .classroom-header { border-bottom-color: var(--classroom-line); }
+.is-online .classroom-sidebar { padding: 24px 24px 80px; }
+.is-online .sidebar-heading {
+  margin: 0 0 24px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, .5);
+  font-size: 25px;
+  line-height: 38px;
+}
+.is-online .classroom-nav a {
+  min-height: 45px;
+  padding: 8px;
+  gap: 8px;
+  border-radius: 6px;
+  font-size: 19px;
+  line-height: 29px;
+}
+.is-online .classroom-nav a.is-active {
+  color: var(--classroom-text);
+  box-shadow: 0 4px 2px rgba(0, 0, 0, .25);
+}
+/* Reuse the original monochrome Figma icons in both navigation states. */
+.is-online .classroom-nav img,
+.is-online .mobile-current img { filter: brightness(0) invert(1); }
+.is-online .classroom-nav a.is-active img { filter: brightness(0) invert(.18); }
+.is-online .classroom-nav a:focus-visible { outline: 2px solid var(--classroom-orange); outline-offset: 2px; }
+.is-online .classroom-content { padding: 24px 40px; }
+.is-online:not(.online-home) .classroom-content { background: #ffffff; }
+.is-online .content-title { margin: 0 0 10px; color: #1d1d1d; line-height: 38px; }
+
+.is-online .progress-card { display: flex; min-height: 163px; gap: 40px; }
+.is-online .progress-summary { display: flex; flex: 1; min-width: 0; align-items: center; gap: 24px; }
+.is-online .dday-box {
+  flex: 0 0 167px;
+  padding-right: 24px;
+  border-right: 1px solid var(--classroom-line);
+  text-align: left;
+}
+.is-online .dday-label {
+  min-width: 60px;
+  height: 24px;
+  margin: 0;
+  padding: 0 8px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 400;
+}
+.is-online .dday-value { font-size: 40px; line-height: 60px; letter-spacing: 1px; }
+.is-online .dday-date { margin-top: 8px; color: var(--classroom-text); font-size: 14px; line-height: 21px; letter-spacing: 1px; white-space: nowrap; }
+.is-online .progress-list { flex: 0 1 265px; min-width: 0; gap: 8px; }
+.is-online .progress-item { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 8px 29px; gap: 4px 8px; }
+.is-online .progress-track { grid-column: 1 / -1; background: var(--classroom-line); border-radius: 999px; }
+.is-online .progress-item strong { font-size: 15px; font-weight: 400; }
+.is-online .progress-percent { color: var(--classroom-text); font-size: 19px; line-height: 29px; }
+.is-online .continue-button { flex: 0 0 121px; height: 113px; border-radius: 6px; font-size: 21px; line-height: 1.5; }
+
+.is-online .score-grid { margin-top: 24px; }
+.is-online .score-card { display: block; min-height: 157px; padding: 12px 16px; }
+.is-online .score-card h3 { margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--classroom-line); font-size: 17px; line-height: 26px; }
+.is-online .score-details { display: grid; gap: 4px; margin: 16px 0 0; font-size: 15px; font-weight: 500; line-height: 23px; }
+.is-online .score-details > div { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.is-online .score-details dd { margin: 0; }
+.is-online .score-details .score-total { color: var(--classroom-orange); font-size: 17px; font-weight: 600; line-height: 26px; }
+.is-online .score-details .score-emphasis { font-weight: 700; }
+.is-online .shortcut-grid { margin-top: 24px; }
+.is-online .shortcut-grid a { min-height: 52px; padding: 12px 16px; font-size: 17px; line-height: 26px; }
+
+.is-online .search-tools { gap: 16px; margin-bottom: 24px; }
+.is-online .search-tools select,
+.is-online .search-field input { height: 48px; border-color: #58616a; border-radius: 6px; font-size: 17px; }
+.is-online .search-tools select { padding-left: 16px; }
+.is-online .search-field input { padding: 0 52px 0 16px; }
+.is-online .search-field input::placeholder { color: #8a949e; opacity: 1; }
+.is-online .search-field input:focus-visible { outline: 2px solid #256ef4; outline-offset: -2px; }
+.is-online .search-field button { top: 4px; right: 6px; }
+.is-online .search-tools select.is-placeholder,
+.is-online .krds-dropdown.is-placeholder > .krds-dropdown__trigger { color: #8a949e; }
+.is-online .table-toolbar { justify-content: flex-end; margin-bottom: 16px; }
+.is-online .action-button { min-height: 40px; padding: 0 8px; border: 1px solid #58616a; border-radius: 6px; color: #131416; background: #f8f8f8; font-size: 15px; font-weight: 400; }
+.is-online .count-select { width: 130px; min-height: 40px; }
+.is-online .table-scroll { overflow-x: auto; }
+.is-online .data-table { min-width: 680px; }
+.is-online .data-table th,
+.is-online .data-table td { text-align: left; }
+.is-online .data-table th { height: 39px; padding: 8px 16px; border-top: 0; border-bottom: 1px solid #c6c6c6; color: #131416; background: var(--classroom-bg); font-size: 15px; line-height: 22px; white-space: nowrap; }
+.is-online .data-table td { height: 50px; padding: 12px 16px; border-bottom-color: #cdd1d5; color: #464c53; font-size: 17px; line-height: 26px; overflow-wrap: anywhere; }
+.is-online .data-table .title-cell { font-weight: 400; }
+.is-online .attachment-icon { width: 24px; height: 24px; margin: 0; }
+.is-online .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* Keep the popup usable when it is opened in a narrower browser window. */
+@media (min-width: 760px) and (max-width: 987px) {
+  .is-online .classroom-content { padding: 24px; }
+  .is-online .progress-card { flex-wrap: wrap; gap: 24px; }
+  .is-online .progress-summary { flex-basis: 100%; }
+  .is-online .progress-list { flex: 1; }
+  .is-online .continue-button { flex-basis: 100%; height: 56px; flex-direction: row; gap: 5px; }
+  .is-online .score-grid { grid-template-columns: 1fr; }
+}
+
+@media (width < 760px) {
+  .is-online .classroom-sidebar { padding: 18px 24px; }
+  .is-online .sidebar-heading { margin: 0; padding: 0; border: 0; font-size: 21px; line-height: 28px; }
+  .is-online .classroom-content { padding: 32px 16px 48px; }
+  .is-online .classroom-sidebar.is-open { height: auto; min-height: 479px; padding-bottom: 24px; }
+  .is-online .classroom-sidebar.is-open .classroom-nav a { padding: 8px; }
+  .is-online .progress-card { min-height: 0; gap: 24px; }
+  .is-online .progress-summary { flex: auto; flex-direction: column; align-items: stretch; gap: 24px; }
+  .is-online .dday-box { flex: auto; padding: 0 0 24px; border-right: 0; text-align: center; }
+  .is-online .progress-list { flex: auto; }
+  .is-online .continue-button { flex: auto; height: 56px; }
+  .is-online .score-card { min-height: 0; }
+  .is-online .search-tools { grid-template-columns: 112px minmax(0, 1fr); gap: 8px; }
+  .is-online .search-tools select { padding-right: 40px; }
+  .is-online .search-tools .krds-dropdown > .krds-dropdown__trigger { padding-right: 40px; }
+  .is-online .table-scroll:focus-visible { outline: 2px solid #256ef4; outline-offset: 2px; }
+}
+
+@media (max-width: 380px) {
+  .is-online .classroom-sidebar { padding-right: 18px; padding-left: 18px; }
+  .is-online .sidebar-heading { font-size: 18px; }
+  .is-online .search-tools { grid-template-columns: 1fr; }
+}

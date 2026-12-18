@@ -1,0 +1,68 @@
+/* Figma 453:32522 — 이용자 바로가기 / 의료기관윤리위원회 5개 화면.
+   공통 포털 및 의료인 페이지의 스타일은 변경하지 않는다. */
+.committee-page .professional-lnb-category > span { flex: 1 1 0; min-width: 0; word-break: normal; }
+.committee-page .committee-body,
+.committee-page .committee-section,
+.committee-page .committee-role-sections,
+.committee-page .committee-role-section,
+.committee-page .committee-public-results,
+.committee-page .committee-agreement,
+.committee-page .committee-legal,
+.committee-page .committee-legal-section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  width: 100%;
+}
+.committee-page .committee-body--compact,
+.committee-page .committee-section,
+.committee-page .committee-agreement,
+.committee-page .committee-legal { gap: 24px; }
+.committee-page .committee-body--spaced,
+.committee-page .committee-role-sections { gap: 80px; }
+.committee-page .committee-body--public { gap: 40px; }
+.committee-page .committee-callout > p { font-size: 19px; font-weight: 700; line-height: 1.5; }
+.committee-page .committee-step-icon { display: grid; place-items: center; width: 40px; height: 40px; flex: 0 0 40px; }
+.committee-page .committee-step-icon img { display: block; object-fit: contain; }
+.committee-page .committee-process .professional-step-copy { display: flex; flex-direction: column; gap: 4px; }
+.committee-page .committee-step-number { font-weight: 500; }
+.committee-page .committee-nested-list .professional-list--secondary { margin-top: 4px; padding-block: 8px; }
+/* Figma 1699:14228 — separate the two operation methods without changing other committee pages. */
+.committee-page[data-info-page="information-ethics-committee-requirements.html"] .committee-nested-list .professional-list--secondary { gap: 8px; }
+.committee-page .committee-nested-list > li > .professional-action { margin-bottom: 12px; max-width: 100%; }
+.committee-page .committee-text-link { color: #246beb; text-decoration: underline; text-underline-offset: 3px; }
+.committee-page .committee-role-section { gap: 12px; }
+.committee-page .committee-role-section h2 { font-size: 19px; line-height: 1.5; letter-spacing: 0; }
+.committee-page .committee-legal-section { gap: 8px; }
+.committee-page .committee-legal-title { color: #2d2d2d; font-size: 15px; font-weight: 600; }
+.committee-page .committee-legal ol { margin: 4px 0 0; padding-left: 24px; list-style: decimal; }
+/* Roles legal reference, Figma 555:23267. The independent block uses the
+   existing 80px section guide and neutral note-box colors. */
+.committee-page .committee-legal--roles ol { padding-left: 16px; list-style-position: inside; }
+.committee-page .committee-public-results { gap: 16px; }
+.committee-page .committee-table-scroll { width: 100%; overflow-x: auto; }
+.committee-page .committee-table { width: 100%; min-width: 894px; border-collapse: collapse; table-layout: fixed; }
+.committee-page .committee-table th,
+.committee-page .committee-table td { letter-spacing: 0; }
+.committee-page .committee-table thead th:last-child { white-space: nowrap; }
+/* Page-specific exception to the portal's centered lookup-table cells. */
+body[data-portal-table-policy] .committee-body--public .committee-table > tbody > tr > th[scope="row"] {
+  text-align: left !important;
+}
+.committee-page .committee-download { min-height: 32px; height: 32px; padding: 3px 10px; gap: 2px; border-radius: 4px; line-height: 23px; white-space: nowrap; }
+.committee-page .committee-table-notes { font-size: 17px; line-height: 1.5; }
+.committee-page .committee-preview-action { display: flex; justify-content: flex-end; }
+.committee-page .committee-agreement-image { display: block; width: 100%; height: auto; aspect-ratio: 1056 / 1489; }
+
+@media (max-width: 1000px) {
+  .committee-page .committee-desktop-break { display: none; }
+}
+@media (width < 760px) {
+  .committee-page .committee-body--spaced,
+  .committee-page .committee-role-sections { gap: 48px; }
+  .committee-page .committee-body--public { gap: 32px; }
+  .committee-page .committee-callout { flex-direction: column; }
+  .committee-page .committee-callout > p { flex: 0 1 auto; font-size: 17px; }
+  .committee-page .committee-role-section h2 { font-size: 19px; }
+}

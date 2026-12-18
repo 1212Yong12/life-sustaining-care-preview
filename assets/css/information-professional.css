@@ -1,0 +1,235 @@
+/* Figma 449:24422 — 의료인 맞춤정보. 공통 정보포털 헤더·푸터·타이포는 유지한다. */
+.professional-page .info-subpage-shell { min-height: 0; }
+.professional-page .info-page-title { font-weight: 700; letter-spacing: 1px; }
+/* 이용자 바로가기: 모든 화면에서 현재 페이지까지 네 단계 경로를 표시한다. */
+body.information-page.professional-page .info-content > .info-breadcrumb > [aria-current="page"] {
+  display: inline-flex;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.professional-page .professional-lnb h2 { font-weight: 700; }
+.professional-page .professional-body { color: var(--info-subtle); font-size: 17px; line-height: 1.5; }
+.professional-page .professional-body p,
+.professional-page .professional-body h2,
+.professional-page .professional-body h3,
+.professional-page .professional-body figure { margin: 0; }
+.professional-page .professional-body h2 { color: #1d1d1d; font-size: 25px; font-weight: 700; line-height: 1.5; letter-spacing: 1px; }
+.professional-page .professional-body h3 { font-size: 17px; font-weight: 700; line-height: 1.5; }
+.professional-page .professional-stack,
+.professional-page .professional-row { --professional-gap: 0px; display: flex; gap: var(--professional-gap); min-width: 0; width: 100%; }
+.professional-page .professional-stack { flex-direction: column; align-items: stretch; }
+.professional-page .professional-row { align-items: flex-start; }
+.professional-page .professional-spread { justify-content: space-between; gap: 24px; }
+.professional-page .professional-align-center { align-items: center; }
+.professional-page .professional-align-end { align-items: flex-end; }
+.professional-page .professional-grow { flex: 1 1 0; min-width: 0; }
+.professional-page .professional-text-12 { font-size: 12px; }
+.professional-page .professional-text-13 { font-size: 13px; }
+.professional-page .professional-text-15 { font-size: 15px; }
+.professional-page .professional-text-19 { font-size: 19px; }
+.professional-page .professional-bold { font-weight: 700; }
+.professional-page .professional-center { text-align: center; }
+.professional-page .professional-subtle { color: #717171; }
+.professional-page .professional-dark { color: #2d2d2d; }
+.professional-page .professional-white { color: #fff; }
+.professional-page .professional-section { width: 100%; min-width: 0; }
+.professional-page .professional-indent { padding-left: 32px; }
+.professional-page .professional-list { --professional-gap: 0px; display: flex; flex-direction: column; gap: var(--professional-gap); margin: 0; padding: 0; list-style: none; width: 100%; }
+.professional-page .professional-list > li { position: relative; padding-left: 32px; min-width: 0; }
+.professional-page .professional-list > li::before { content: ""; position: absolute; left: 8px; top: 10px; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.professional-page .professional-list--secondary > li { padding-left: 24px; }
+.professional-page .professional-list--secondary > li::before { top: 12px; left: 0; width: 6px; height: 1px; border-radius: 0; }
+.professional-page .professional-list.professional-indent { padding-left: 32px; }
+.professional-page .professional-note-box { padding: 24px; border-radius: 12px; background: #f8f8f8; font-size: 15px; }
+.professional-page .professional-note-box--neutral { background: #f0f0f0; color: #2d2d2d; }
+
+/* 공통 문서 프로세스를 사용하되, 의료인 시안의 40px 패딩과 단계 간 연산 아이콘을 적용한다. */
+.professional-page .professional-process { grid-template-columns: repeat(var(--process-columns), minmax(0, 1fr)); gap: 20px; width: 100%; margin: 0; padding: 40px 16px; border: 1px solid #d8d8d8; border-radius: 12px; overflow: visible; list-style: none; background: #fff; }
+.professional-page .professional-process > li { position: relative; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 24px; padding: 0; border: 0; }
+.professional-page .professional-icon { display: block; flex-shrink: 0; object-fit: contain; }
+.professional-page span.professional-icon { display: grid; place-items: center; width: var(--icon-size, 40px); height: var(--icon-size, 40px); }
+.professional-page .professional-clipboard { display: block; width: 32px; height: 35px; }
+.professional-page .professional-step-copy { width: 100%; text-align: center; font-size: 15px; color: #2d2d2d; }
+.professional-page .professional-step-connector { position: absolute; top: 50%; right: -20px; width: 20px; height: 20px; transform: translateY(-50%); }
+.professional-page .professional-table-wrap { width: 100%; }
+.professional-page .professional-table { min-width: 640px; table-layout: fixed; }
+.professional-page .professional-table th,
+.professional-page .professional-table td { padding: 12px 16px; text-align: left; vertical-align: middle; border-bottom: 1px solid #cdd1d5; font-size: 17px; line-height: 1.5; }
+.professional-page .professional-table thead th { padding: 8px 16px; border-color: #c6c6c6; background: #f0f0f0; color: #131416; font-size: 15px; font-weight: 700; }
+.professional-page .professional-table tbody th { background: #fff; font-weight: 400; }
+
+/* 562px 설명 + 300px 원본 서식 미리보기, 좁은 화면에서는 한 열로 내려간다. */
+.professional-page .professional-form-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: start; gap: 32px; width: 100%; }
+.professional-page .professional-form-notes { display: flex; flex-direction: column; gap: 16px; list-style: none; padding: 0; margin: 0; }
+.professional-page .professional-form-notes h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.professional-page .professional-number { display: grid; place-items: center; width: 24px; height: 24px; flex: 0 0 24px; border-radius: 3.6px; background: var(--info-primary); color: #fff; font-size: 12px; font-weight: 400; }
+.professional-page .professional-note-copy { padding-left: 32px; font-size: 15px; }
+.professional-page .professional-form-preview { width: 300px; padding: 16px; border: 1px solid #d8d8d8; border-radius: 12px; background: #fff; }
+.professional-page .professional-preview { position: relative; display: block; width: 100%; aspect-ratio: var(--preview-ratio); overflow: hidden; }
+.professional-page .professional-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.professional-page .professional-preview--consensus img { position: absolute; top: 0; left: -10.44%; width: 121%; height: 100%; object-fit: fill; }
+.professional-page .professional-action { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 4px; min-height: 40px; height: auto; padding: 7px 12px; border: 1px solid #58616a; border-radius: 6px; background: #fff; color: var(--info-text); font-size: 15px; font-weight: 400; line-height: 24px; text-align: center; text-decoration: none; }
+.professional-page .professional-action img { width: 16px; height: 16px; flex: 0 0 16px; }
+.professional-page .professional-action:disabled { cursor: not-allowed; opacity: 1; }
+.professional-page .professional-action:not(:disabled):hover { background: #eef2f7; }
+.professional-page .professional-callout { display: flex; align-items: center; gap: 24px; width: 100%; padding: 24px 32px; border-radius: 12px; background: #e6f5f4; }
+.professional-page .professional-callout > p { flex: 1 1 0; min-width: 0; color: var(--info-text); }
+.professional-page .professional-callout-icon { display: grid; place-items: center; flex: 0 0 80px; width: 80px; height: 80px; border-radius: 50%; overflow: hidden; background: #fff; }
+.professional-page .professional-callout-icon img { width: 60px; height: 60px; }
+.professional-page .professional-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; border: 1px solid #b1b8be; border-radius: 8px; overflow: hidden; scroll-margin-top: 24px; }
+.professional-page .professional-tabs a { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 16px; border-right: 1px solid #b1b8be; font-size: 17px; font-weight: 700; text-align: center; color: #464c53; }
+.professional-page .professional-tabs a:last-child { border-right: 0; }
+.professional-page .professional-tabs a[aria-current="page"] { background: var(--info-primary); color: #fff; }
+.professional-page .professional-tabs a:not([aria-current]):hover { background: #eef2f7; }
+
+/* 첨부 Frame 1321319863.svg: 원본 804 × 740 좌표를 한 캔버스에 유지한다.
+   연결선은 원본 path 10개를 그대로 추출하며, 카드 텍스트와 서식 버튼은 HTML이다. */
+.professional-page .professional-flow-scroll { width: 100%; overflow-x: auto; }
+.professional-page .professional-flow-scroll:focus-visible { outline: 2px solid #006072; outline-offset: 4px; }
+.professional-page .professional-flow { position: relative; width: 804px; height: 740px; margin: 0 auto; color: #2d2d2d; font-size: 15px; }
+.professional-page .professional-flow__connectors { position: absolute; inset: 0; display: block; width: 804px; height: 740px; max-width: none; pointer-events: none; }
+.professional-page .professional-flow__node {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #f0f0f0;
+  color: #2d2d2d;
+  text-align: center;
+  word-break: normal;
+  letter-spacing: 0;
+  z-index: 1;
+}
+.professional-page .professional-flow__heading { display: flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 8px; }
+.professional-page .professional-flow__heading > img { display: block; flex: 0 0 24px; width: 24px; height: 24px; max-width: none; }
+.professional-page .professional-flow__node strong { color: inherit; font-size: 15px; font-weight: 500; line-height: 23px; white-space: nowrap; }
+.professional-page .professional-flow__node--teal { background: #006072; color: #fff; }
+.professional-page .professional-flow__node--mint { background: #e6f5f4; }
+.professional-page .professional-flow__node--outline { padding: 15px; background: #fff; border: 1px dashed #58616a; }
+.professional-page .professional-flow__node--large { padding: 24px; }
+.professional-page .professional-flow__node--large strong { font-size: 19px; line-height: 29px; }
+.professional-page .professional-flow__node small { margin: 0; color: inherit; font-size: 13px; font-weight: 400; line-height: 20px; }
+.professional-page .professional-flow__form { display: flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; }
+.professional-page .professional-flow__form-end { font-size: 15px; line-height: 23px; }
+.professional-page .professional-flow__node .professional-flow__description { font-size: 15px; line-height: 23px; white-space: nowrap; }
+.professional-page .professional-flow__node--preference,
+.professional-page .professional-flow__node--plan-write { gap: 4px; }
+.professional-page .professional-flow__download-button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  padding: 2px;
+  border: 1px solid #58616a;
+  border-radius: 4px;
+  background: #fff;
+  opacity: 1;
+  cursor: not-allowed;
+}
+.professional-page .professional-flow__download-button img { display: block; width: 16px; height: 16px; max-width: none; }
+.professional-page .professional-flow__condition { position: absolute; margin: 0; color: #555; font-size: 13px; font-weight: 500; line-height: 20px; white-space: nowrap; }
+.professional-page .professional-flow__note { color: var(--info-subtle, #464c53); font-size: 17px; line-height: 26px; letter-spacing: 0; word-break: normal; overflow-wrap: break-word; }
+
+.professional-page .professional-flow__node--patient { left: 239px; top: 0px; width: 333px; height: 139px; }
+.professional-page .professional-flow__node--preference { left: 239px; top: 171px; width: 333px; height: 136px; }
+.professional-page .professional-flow__node--plan-check { left: 0px; top: 347px; width: 183px; height: 87px; }
+.professional-page .professional-flow__node--directive-check { left: 199px; top: 347px; width: 183px; height: 87px; }
+.professional-page .professional-flow__node--capacity-no-form { left: 522px; top: 347px; width: 183px; height: 79px; }
+.professional-page .professional-flow__node--capacity-directive { left: 199px; top: 481px; width: 183px; height: 79px; }
+.professional-page .professional-flow__node--plan-write { left: 426px; top: 466px; width: 176px; height: 105px; }
+.professional-page .professional-flow__node--inference { left: 618px; top: 466px; width: 183px; height: 105px; }
+.professional-page .professional-flow__node--patient-confirm { left: 0px; top: 607px; width: 183px; height: 133px; }
+.professional-page .professional-flow__node--doctors-confirm { left: 199px; top: 607px; width: 183px; height: 132px; }
+.professional-page .professional-flow__node--family-statement { left: 422px; top: 607px; width: 183px; height: 132px; }
+.professional-page .professional-flow__node--family-agreement { left: 621px; top: 607px; width: 183px; height: 132px; }
+.professional-page .professional-flow__condition--has-form { left: 158px; top: 296px; }
+.professional-page .professional-flow__condition--no-form { left: 624px; top: 317px; }
+.professional-page .professional-flow__condition--capacity-yes { left: 481px; top: 436px; }
+.professional-page .professional-flow__condition--capacity-no { left: 724px; top: 436px; }
+.professional-page .professional-flow__condition--directive-yes { left: 58px; top: 581px; }
+.professional-page .professional-flow__condition--directive-no { left: 301px; top: 581px; }
+.professional-page .professional-flow__condition--inference-yes { left: 481px; top: 576px; }
+.professional-page .professional-flow__condition--inference-no { left: 724px; top: 576px; }
+
+.professional-page .professional-guidelines-preview { width: 100%; overflow: hidden; border: 1px solid #d8d8d8; border-radius: 12px; aspect-ratio: 894 / 422; }
+.professional-page .professional-guidelines-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.professional-page .professional-pending { color: #717171; font-size: 14px; }
+.professional-page .professional-video-placeholder { position: relative; display: grid; place-content: center; width: 100%; height: 450px; background: #cdd1d5; text-align: center; }
+.professional-page .professional-video-placeholder > span { opacity: .1; color: #000; font-size: 66px; line-height: 1.5; }
+.professional-page .professional-video-placeholder > p { margin-top: 16px; font-size: 15px; }
+.professional-page .professional-transcript { display: flex; flex-direction: column; gap: 24px; height: 450px; overflow-y: auto; padding: 24px; border: 1px solid #d8d8d8; border-radius: 12px; scrollbar-color: #d6e0eb #eef2f7; scrollbar-width: thin; }
+.professional-page .professional-transcript > * { flex: 0 0 auto; }
+.professional-page .professional-transcript::-webkit-scrollbar { width: 8px; }
+.professional-page .professional-transcript::-webkit-scrollbar-track { background: #eef2f7; }
+.professional-page .professional-transcript::-webkit-scrollbar-thumb { border-radius: 2px; background: #d6e0eb; }
+
+/* 선택 전후의 글자 너비를 함께 확보하여 LNB 행 높이가 바뀌지 않게 한다. */
+.professional-page .professional-lnb nav { display: block; }
+.professional-page .professional-lnb .professional-lnb-category { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 64px; padding: 16px 12px; border-bottom: 0; box-shadow: inset 0 -1px #d8d8d8; font-size: 21px; line-height: 32px; color: #464c53; }
+.professional-page .professional-lnb .professional-lnb-category--current { position: relative; color: #2d2d2d; font-weight: 700; }
+.professional-page .professional-lnb-category--current::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 3px; background: #2d2d2d; }
+.professional-page .professional-lnb-category > img { display: block; width: 20px; height: 20px; flex: 0 0 20px; }
+.professional-page .professional-lnb-submenu { list-style: none; margin: 0; padding: 16px 0; border-bottom: 1px solid #d8d8d8; }
+.professional-page .professional-lnb .professional-lnb-submenu a { min-height: 42px; padding: 8px 8px 8px 12px; display: flex; align-items: flex-start; justify-content: flex-start; gap: 8px; border: 0; color: #717171; font-size: 17px; line-height: 1.5; }
+/* The SVG contains a 4px circle within a 21px-high box. Keep its native ratio,
+ * then align that box to the 25.5px first text line without stretching the dot. */
+.professional-page .professional-lnb-submenu a > img { display: block; width: 4px; height: 21px; flex: 0 0 4px; margin-top: 2.25px; }
+/* 하위 메뉴의 마지막 span은 화살표가 아니다. 공통 LNB의 20px 크기/모바일 숨김 규칙보다 우선한다. */
+.professional-page .professional-lnb .professional-lnb-submenu a > .professional-lnb-label {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  justify-content: stretch;
+  flex: 1 1 0;
+  min-width: 0;
+  width: auto;
+  height: auto;
+  white-space: normal;
+  word-break: keep-all;
+}
+.professional-page .professional-lnb-label > span { grid-area: 1 / 1; min-width: 0; }
+.professional-page .professional-lnb-sizer { visibility: hidden; pointer-events: none; font-weight: 700; user-select: none; }
+.professional-page .professional-lnb .professional-lnb-submenu a.is-current { font-weight: 700; color: #2d2d2d; }
+.professional-page .professional-lnb-submenu a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.professional-page .professional-body a:focus-visible,
+.professional-page .professional-body button:focus-visible,
+.professional-page .professional-body [tabindex="0"]:focus-visible,
+.professional-page .professional-lnb a:focus-visible { outline: 2px solid var(--info-primary); outline-offset: 3px; }
+
+@media (max-width: 1000px) {
+  .professional-page .professional-lnb { display: block; }
+  .professional-page .professional-lnb h2 { display: flex; }
+  .professional-page .professional-lnb nav { overflow: visible; }
+  .professional-page .professional-lnb-submenu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .professional-page .professional-form-layout { grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; }
+  .professional-page .professional-form-preview { width: 280px; }
+}
+@media (width < 760px) {
+  .professional-page .professional-body > .professional-stack { gap: 48px; }
+  .professional-page .professional-form-layout { grid-template-columns: minmax(0, 1fr); }
+  .professional-page .professional-form-preview { width: min(300px, 100%); }
+  .professional-page .professional-process { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 24px 16px; }
+  .professional-page .professional-process > li { border: 0; }
+  .professional-page .professional-step-connector { top: auto; right: 50%; bottom: -30px; transform: translateX(50%) rotate(90deg); }
+  .professional-page .professional-spread { flex-wrap: wrap; }
+  .professional-page .professional-callout { padding: 24px; align-items: flex-start; gap: 16px; }
+  .professional-page .professional-callout-icon { width: 64px; height: 64px; flex-basis: 64px; }
+  .professional-page .professional-callout-icon img { width: 48px; height: 48px; }
+  .professional-page .professional-tabs { grid-template-columns: 1fr; }
+  .professional-page .professional-tabs a { border-right: 0; border-bottom: 1px solid #b1b8be; }
+  .professional-page .professional-tabs a:last-child { border-bottom: 0; }
+  .professional-page .professional-video-placeholder { height: auto; aspect-ratio: 894 / 450; min-height: 220px; }
+  .professional-page .professional-body h2 { font-size: 23px; }
+}

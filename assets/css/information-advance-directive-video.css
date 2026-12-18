@@ -1,0 +1,51 @@
+/* Figma 540:4679: long-form transcript, scoped to this video only. */
+.advance-video-page .document-transcript {
+  height: 450px;
+  max-height: none;
+  margin-top: 40px;
+  padding: 24px;
+  overflow: hidden;
+  border-color: #d8d8d8;
+  border-radius: 12px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.advance-video-page .advance-transcript-scroll {
+  height: 100%;
+  padding-right: 8px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #d6e0eb #eef2f7;
+  scrollbar-gutter: stable;
+  overflow-wrap: anywhere;
+}
+
+.advance-video-page .advance-transcript-scroll::-webkit-scrollbar { width: 8px; }
+.advance-video-page .advance-transcript-scroll::-webkit-scrollbar-track { background: #eef2f7; }
+.advance-video-page .advance-transcript-scroll::-webkit-scrollbar-thumb { border-radius: 2px; background: #d6e0eb; }
+.advance-video-page .advance-transcript-scroll:focus-visible { outline: 2px solid #006072; outline-offset: 3px; }
+
+.advance-video-page .advance-transcript-scroll > section {
+  display: grid;
+  gap: 16px;
+}
+
+.advance-video-page .advance-transcript-scroll > section + section {
+  margin-top: 24px;
+}
+
+.advance-video-page .document-transcript :is(h2, h3, h4, p) {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.advance-video-page .document-transcript :is(h2, h3, h4) {
+  color: #1d1d1d;
+  font-weight: 700;
+}
+
+@media (width < 760px) {
+  .advance-video-page .document-transcript { padding: 20px 16px; }
+}

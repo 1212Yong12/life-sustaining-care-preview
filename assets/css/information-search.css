@@ -1,0 +1,87 @@
+/* Figma 535:5730 — breadcrumb-free search heading, scoped to the search page. */
+.information-search-page .search-hero {
+  display: block;
+  height: auto;
+  min-height: 160px;
+  padding: 40px 0;
+  background: var(--soft);
+}
+
+.information-search-page .search-hero__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.information-search-page .search-hero h1 {
+  flex: 0 0 auto;
+  margin: 0;
+  color: #1d1d1d;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+.information-search-page .search-hero__controls {
+  display: flex;
+  flex: 0 1 963px;
+  align-items: center;
+  gap: 24px;
+  min-width: 0;
+}
+
+.information-search-page .main-search {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
+
+.information-search-page .main-search button {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+}
+
+.information-search-page .main-search button img {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+
+.information-search-page .research {
+  flex: 0 0 147px;
+  white-space: nowrap;
+}
+
+.information-search-page .research input {
+  flex: 0 0 24px;
+  margin: 0;
+}
+
+/* Reuse the result highlight color while emphasizing matching menu text. */
+.information-search-page .menu-results mark {
+  background: rgba(0, 96, 114, .1);
+  color: var(--teal);
+  font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+  .information-search-page .result-layout { margin-top: 64px; }
+}
+
+@media (width < 1024px) {
+  .information-search-page .search-hero { min-height: 0; padding: 24px 0; }
+  .information-search-page .search-hero__inner { flex-direction: column; align-items: stretch; gap: 24px; }
+  .information-search-page .search-hero h1 { font-size: 32px; }
+  .information-search-page .search-hero__controls { flex: 0 1 auto; width: 100%; }
+}
+
+@media (width < 760px) {
+  .information-search-page .search-hero__controls { flex-direction: column; align-items: stretch; gap: 16px; }
+  .information-search-page .main-search { flex: none; width: 100%; }
+  .information-search-page .research { flex: none; align-self: flex-start; font-size: 17px; }
+}

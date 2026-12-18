@@ -1,0 +1,65 @@
+/* Education terms — Figma 1699:11604. Keep account and signup pages unchanged. */
+body.education-terms-page .account-main {
+  padding-top: 40px;
+}
+
+body.education-terms-page .account-main > .account-breadcrumb {
+  margin-bottom: 16px;
+}
+
+.education-terms-page .account-main > h1 {
+  letter-spacing: 1px;
+}
+
+.education-terms-page .terms-content {
+  margin-top: 40px;
+  font-size: 17px;
+  line-height: 26px;
+  overflow-wrap: break-word;
+}
+
+.education-terms-page .terms-content > section {
+  margin-top: 40px;
+}
+
+.education-terms-page .terms-content > section:first-child {
+  margin-top: 0;
+}
+
+.education-terms-page .terms-content h2 {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  color: #ff8300;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 29px;
+}
+
+.education-terms-page .terms-article + .terms-article {
+  margin-top: 16px;
+}
+
+.education-terms-page .terms-article h3 {
+  margin: 0 0 8px;
+  color: #1e2124;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 26px;
+}
+
+.education-terms-page .terms-content p {
+  margin: 0;
+  color: #464c53;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.education-terms-page .terms-article__body p {
+  white-space: normal;
+}
+
+.education-terms-page .terms-article__body .terms-subitem {
+  padding-left: 17px;
+}

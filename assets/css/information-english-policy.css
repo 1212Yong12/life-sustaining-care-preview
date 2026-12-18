@@ -1,0 +1,95 @@
+/* Figma 528:13193: English Policy & Legislations, using the shared portal components. */
+.english-policy-page { --info-text: #1d1d1d; --info-subtle: #464c53; --info-primary: #006072; }
+.en-policy-shell { display: grid; flex: 1 0 auto; grid-template-columns: 226px minmax(0, 1fr); align-items: start; gap: 80px; padding-block: 40px 80px; }
+.en-policy-lnb h2 { display: flex; align-items: center; min-height: 80px; margin: 0 0 24px; padding: 24px 18px; border-radius: 4px; background: #2d2d2d; color: #fff; font-size: 19px; line-height: 29px; }
+.en-policy-lnb ul { margin: 0; padding: 0; list-style: none; }
+.en-policy-lnb a { position: relative; display: flex; align-items: center; min-height: 61px; padding: 16px 40px 16px 12px; border-bottom: 1px solid #d8d8d8; color: #464c53; font-size: 19px; line-height: 29px; }
+.en-policy-lnb a::after { content: ''; position: absolute; right: 12px; top: calc(50% - 8px); width: 16px; height: 16px; background: url('../images/common/lnb-chevron-right.svg') center / contain no-repeat; }
+.en-policy-lnb a[aria-current='page'] { border-bottom: 3px solid #2d2d2d; color: #1d1d1d; font-weight: 700; padding-bottom: 14px; }
+.en-policy-lnb a:hover { background: var(--portal-gnb-hover-surface); }
+.en-policy-content { min-width: 0; color: #464c53; font-size: 17px; line-height: 26px; overflow-wrap: break-word; }
+.en-policy-content p { margin: 0; }
+.en-policy-breadcrumb { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-height: 24px; margin-bottom: 24px; color: #33363d; font-size: 15px; line-height: 24px; }
+.en-policy-breadcrumb a, .en-policy-breadcrumb > span { text-decoration: underline; text-underline-offset: 3px; }
+.en-policy-breadcrumb img { flex-shrink: 0; width: 16px; height: 16px; }
+.en-policy-content > h1 { margin: 0 0 40px; color: #1d1d1d; font-size: 40px; line-height: 60px; letter-spacing: 1px; }
+.en-policy-stack { display: grid; gap: 40px; }
+.en-policy-stack[hidden] { display: none; }
+.en-policy-section { display: grid; gap: 24px; }
+.en-policy-section > h2 { margin: 0; color: #1d1d1d; font-size: 25px; line-height: 38px; letter-spacing: 1px; }
+.en-policy-paragraphs { display: grid; gap: 16px; }
+.en-policy-conclusion { color: #2d2d2d; font-size: 19px; line-height: 29px; font-weight: 700; }
+.english-policy-page .system-background-hero { margin: 0; padding-inline: 40px; }
+.english-policy-page .system-background-hero h2 { width: 441px; }
+.english-policy-page .system-background-hero__text { width: 441px; }
+.en-policy-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 40px; }
+.en-policy-tabs a { display: flex; align-items: center; justify-content: center; min-height: 80px; padding: 8px 40px; border-bottom: 2px solid #b1b8be; text-align: center; color: #464c53; font-size: 19px; line-height: 29px; font-weight: 700; }
+.en-policy-tabs a.is-active { padding-bottom: 6px; border-bottom: 4px solid #006072; color: #006072; }
+.en-policy-callout { display: flex; align-items: center; gap: 24px; padding: 24px 32px; border-radius: 12px; background: #e6f5f4; color: #1e2124; font-size: 19px; line-height: 29px; font-weight: 700; }
+.en-policy-callout > span { display: grid; place-items: center; flex: 0 0 80px; width: 80px; height: 80px; border-radius: 50%; background: #fff; }
+.en-policy-callout > p { min-width: 0; }
+.en-policy-bullets { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.en-policy-bullets li { position: relative; padding-left: 32px; }
+.en-policy-bullets li::before { content: ''; position: absolute; top: 10px; left: 8px; width: 6px; height: 6px; border-radius: 50%; background: #464c53; }
+.en-policy-comparison { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.en-policy-comparison :is(th, td) { padding: 12px 16px; border-bottom: 1px solid #cdd1d5; text-align: left; font-weight: 400; line-height: 26px; }
+.en-policy-comparison thead th { padding: 8px 16px; background: #f0f0f0; color: #1d1d1d; font-size: 15px; line-height: 23px; font-weight: 700; }
+.en-policy-law-link { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; max-width: 100%; padding: 8px 12px; border: 1px solid #58616a; border-radius: 6px; color: #1e2124; font-size: 15px; line-height: 23px; }
+.en-policy-law-link:hover { background: #f8f8f8; }
+.en-policy-law-link img { flex-shrink: 0; }
+.en-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.english-policy-page .system-governance-viewport { overflow: visible; }
+.english-policy-page .system-governance-diagram { min-width: 0; }
+.english-policy-page .system-governance-box { font-size: 15px; line-height: 23px; white-space: normal; text-align: center; }
+.english-policy-page .system-governance-box--ministry { gap: 8px; text-align: left; }
+.english-policy-page .system-governance-box--ministry img { width: 44px; height: 44px; object-fit: contain; }
+.english-policy-page .system-governance-box--committee { top: 105px; width: 205px; height: 72px; }
+.english-policy-page .system-governance-box--registry { left: calc(50% - 325.5px); }
+.english-policy-page .system-governance-box--medical { left: calc(50% - 1.5px); width: 327px; }
+@media (min-width: 1024px) and (max-width: 1240px) {
+  .en-policy-shell { grid-template-columns: 210px minmax(0, 1fr); gap: 40px; }
+  .en-policy-lnb h2 { font-size: 17px; }
+  .english-policy-page .system-background-hero h2 { font-size: 32px; width: 340px; }
+}
+@media (max-width: 1240px) {
+  .english-policy-page .system-governance-diagram { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; height: auto; padding: 24px; }
+  .english-policy-page .system-governance-box { position: relative; inset: auto; transform: none; width: 100%; height: auto; min-height: 80px; padding: 16px; }
+  .english-policy-page .system-governance-box--ministry { grid-column: 1 / -1; order: 0; }
+  .english-policy-page .system-governance-box--committee { grid-column: 1 / -1; order: 1; width: calc(100% - 32px); margin-left: 32px; }
+  .english-policy-page .system-governance-box--manager { grid-column: 1 / -1; order: 2; }
+  .english-policy-page .system-governance-box--registry { order: 3; }
+  .english-policy-page .system-governance-box--medical { order: 4; }
+  .english-policy-page .system-governance-box--committee::before { content: ''; position: absolute; top: -25px; left: -17px; width: 16px; height: calc(50% + 25px); border-left: 1px dashed #006072; border-bottom: 1px dashed #006072; }
+  .english-policy-page .system-governance-box--committee::after { content: ''; position: absolute; top: 50%; left: -17px; height: calc(50% + 25px); border-left: 1px solid #006072; }
+  .english-policy-page .system-governance-box--manager::before { content: ''; position: absolute; left: 15px; top: -25px; height: 24px; border-left: 1px solid #006072; }
+  .english-policy-page .system-governance-box--registry::before, .english-policy-page .system-governance-box--medical::before { content: ''; position: absolute; top: -25px; left: 50%; height: 24px; border-left: 1px solid #006072; }
+  .english-policy-page .system-governance-line { display: none; }
+}
+@media (width < 1024px) {
+  .en-policy-shell { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 24px 64px; }
+  .en-policy-lnb { display: none; }
+  .en-policy-breadcrumb { margin-bottom: 40px; }
+  .en-policy-content > h1 { font-size: 32px; line-height: 48px; margin-bottom: 24px; }
+}
+@media (min-width: 760px) and (width < 1024px) {
+  .english-policy-page .system-background-hero h2 { width: 400px; font-size: 36px; }
+  .english-policy-page .system-background-hero__photo { opacity: .6; }
+}
+@media (width < 760px) {
+  .en-policy-content > h1 { margin-bottom: 24px; }
+  .en-policy-breadcrumb { column-gap: 4px; font-size: 13px; margin-bottom: 32px; }
+  .en-policy-stack { gap: 32px; }
+  .en-policy-section > h2, .english-policy-page .system-governance-copy h2 { font-size: 21px; line-height: 32px; letter-spacing: 0; }
+  .english-policy-page .system-background-hero { padding: 0; }
+  .english-policy-page .system-background-hero__text { width: 100%; padding: 24px; }
+  .english-policy-page .system-background-hero h2 { width: 100%; font-size: 28px; line-height: 42px; }
+  .en-policy-tabs { margin-bottom: 24px; }
+  .en-policy-tabs a { padding-inline: 8px; font-size: 15px; line-height: 23px; }
+  .en-policy-callout { padding: 20px 16px; gap: 16px; font-size: 17px; line-height: 26px; }
+  .en-policy-callout > span { flex-basis: 48px; width: 48px; height: 48px; }
+  .en-policy-callout img { width: 40px; height: 40px; }
+  .en-policy-bullets li { padding-left: 24px; }
+  .en-policy-bullets li::before { left: 4px; }
+  .english-policy-page .system-governance-diagram { padding: 16px; gap: 24px 8px; }
+  .english-policy-page .system-governance-box { padding: 12px 8px; font-size: 14px; line-height: 22px; }
+}

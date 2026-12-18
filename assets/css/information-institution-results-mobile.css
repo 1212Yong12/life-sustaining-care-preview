@@ -1,0 +1,45 @@
+/* Institution results remain boards on phones, with each page's original columns. */
+.advance-institutions-page .institution-pagination__mobile-icon {
+  display: none;
+}
+
+@media (width < 760px) {
+  :is(.advance-institutions-page, .plan-institutions-page) .institution-results .info-table :is(th, td) {
+    padding: 12px 4px;
+  }
+
+  /* Treatment-plan institutions retain the separate distance column. */
+  .plan-institutions-page .institution-results .info-table th:nth-child(1) {
+    width: 24% !important;
+  }
+
+  .plan-institutions-page .institution-results .info-table th:is(:nth-child(2), :nth-child(5)) {
+    width: 36px !important;
+  }
+
+  .plan-institutions-page .institution-results .info-table th:nth-child(4) {
+    width: 72px !important;
+  }
+
+  .advance-institutions-page .institution-results .info-table th:nth-child(1) {
+    width: 26% !important;
+  }
+
+  .advance-institutions-page .institution-results .info-table th:nth-child(3) {
+    width: 92px !important;
+  }
+
+  .advance-institutions-page .institution-results .info-table th:nth-child(4) {
+    width: 40px !important;
+  }
+
+  .advance-institutions-page .institution-results .info-table .institution-name {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .advance-institutions-page .institution-results .institution-name > span {
+    min-width: 0;
+    max-width: 100%;
+  }
+}

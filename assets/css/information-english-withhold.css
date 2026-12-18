@@ -1,0 +1,64 @@
+/* Figma 531:16126: shared English Withholding/Withdrawing pages. */
+.english-withhold-page .en-policy-lnb h2 { justify-content: center; padding: 10px 18px; text-align: center; }
+.english-withhold-page .system-definition-card__body { min-height: 147px; }
+
+/* Keep the original diagram components and icon assets, with English node geometry. */
+.en-withhold-flow { container-type: inline-size; }
+.english-withhold-page .system-flow__viewport { overflow: visible; }
+.english-withhold-page .system-flow__chart { width: 804.5px; height: 873px; }
+.english-withhold-page .system-flow__node { display: flex; align-items: center; justify-content: center; }
+.english-withhold-page .system-flow__node strong { white-space: normal; }
+.english-withhold-page .system-flow__node--patient { left: 212.5px; top: 0; width: 386px; height: 133px; padding: 24px; }
+.english-withhold-page .system-flow__node--preference { left: 212.5px; top: 165px; width: 386px; height: 183px; padding: 24px; }
+.english-withhold-page :is(.system-flow__node--patient, .system-flow__node--preference) strong { font-size: 17px; line-height: 26px; }
+.english-withhold-page .system-flow__node .system-flow__description { white-space: normal; }
+.english-withhold-page .system-flow__node--plan-check { top: 378px; height: 133px; }
+.english-withhold-page .system-flow__node--directive-check { top: 378px; height: 133px; }
+.english-withhold-page .system-flow__node--capacity-no-form { top: 378px; height: 133px; }
+.english-withhold-page .system-flow__node--capacity-directive { top: 543px; height: 148px; }
+.english-withhold-page .system-flow__node--plan-write { left: 422px; top: 543px; width: 183px; height: 148px; }
+.english-withhold-page .system-flow__node--inference { left: 621px; top: 543px; height: 148px; }
+.english-withhold-page :is(.system-flow__node--patient-confirm, .system-flow__node--doctors-confirm, .system-flow__node--family-statement, .system-flow__node--family-agreement) { top: 725px; height: 148px; }
+.english-withhold-page .system-flow__edge--start { top: 133px; height: 32px; }
+.english-withhold-page .system-flow__edge--start img { height: 32px; }
+.english-withhold-page .system-flow__edge--capacity { top: 511px; height: 197px; }
+.english-withhold-page .system-flow__edge--capacity img { height: 197px; }
+.english-withhold-page .system-flow__edge--inference { top: 691px; height: 18px; }
+.english-withhold-page .system-flow__edge--inference img { height: 18px; }
+.english-withhold-page .system-flow__edge--has-form { top: 272px; }
+.english-withhold-page .system-flow__edge--no-form { top: 239px; height: 288px; }
+.english-withhold-page .system-flow__edge--no-form img { width: 288px; }
+.english-withhold-page .system-flow__edge--documents { top: 357px; }
+.english-withhold-page .system-flow__edge--directive-result { top: 708px; height: 17px; }
+.english-withhold-page .system-flow__edge--directive-result img { width: 17.5px; }
+.english-withhold-page .system-flow__edge--no-form-capacity { top: 526px; }
+.english-withhold-page .system-flow__edge--family-result { top: 708px; height: 17px; }
+.english-withhold-page .system-flow__edge--family-result img { width: 17.5px; }
+.english-withhold-page .system-flow__condition--has-form { top: 329px; }
+.english-withhold-page .system-flow__condition--no-form { top: 293px; }
+.english-withhold-page :is(.system-flow__condition--capacity-yes, .system-flow__condition--capacity-no) { top: 514px; }
+.english-withhold-page :is(.system-flow__condition--directive-yes, .system-flow__condition--directive-no) { top: 695px; }
+.english-withhold-page :is(.system-flow__condition--inference-yes, .system-flow__condition--inference-no) { top: 697px; }
+.english-withhold-page .system-flow__condition--inference-yes { left: 453px; }
+.english-withhold-page .system-flow__note { margin-top: 0; }
+.en-flow-branch, .en-flow-path, .en-flow-options, .en-flow-option { display: contents; }
+.en-flow-branch-label { display: none; }
+
+/* Reflow connected branches rather than shrinking text or introducing horizontal scrolling. */
+@container (max-width: 804px) {
+  .english-withhold-page .system-flow__chart { display: grid; gap: 24px; width: 100%; height: auto; }
+  .english-withhold-page .system-flow__node { position: relative; inset: auto; width: 100%; height: auto; min-height: 120px; padding: 20px 16px; }
+  .english-withhold-page .system-flow__node br { display: none; }
+  .english-withhold-page .system-flow__node strong { font-size: 17px; line-height: 26px; }
+  .english-withhold-page .system-flow__node .system-flow__description { font-size: 15px; line-height: 23px; }
+  .english-withhold-page :is(.system-flow__edge, .system-flow__condition) { display: none; }
+  .en-flow-branch, .en-flow-path, .en-flow-option { display: grid; gap: 16px; min-width: 0; }
+  .en-flow-branch { border-top: 1px dashed #b1b8be; padding-top: 24px; }
+  .en-flow-options { display: grid; gap: 24px 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .en-flow-options .en-flow-options { grid-template-columns: minmax(0, 1fr); }
+  .en-flow-branch-label { display: block; margin: 0; color: #006072; font-size: 17px; line-height: 26px; font-weight: 700; }
+  .en-flow-option > .en-flow-branch-label { font-size: 15px; line-height: 23px; }
+}
+@container (max-width: 540px) {
+  .en-flow-options { grid-template-columns: minmax(0, 1fr); }
+}

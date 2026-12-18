@@ -1,0 +1,30 @@
+/* Shared institution finder actions — Figma 541:5151. */
+:is(.advance-institutions-page, .plan-institutions-page) .institution-search {
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 8px;
+  align-items: end;
+}
+
+:is(.advance-institutions-page, .plan-institutions-page) .institution-search__grid,
+:is(.advance-institutions-page, .plan-institutions-page) .institution-search > .institution-status {
+  grid-column: 1 / -1;
+}
+
+:is(.advance-institutions-page, .plan-institutions-page) .institution-search__keyword {
+  padding-bottom: 0;
+  box-shadow: none;
+}
+
+:is(.advance-institutions-page, .plan-institutions-page) .institution-search__actions {
+  justify-content: flex-end;
+}
+
+@media (width < 760px) {
+  :is(.advance-institutions-page, .plan-institutions-page) .institution-search {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(.advance-institutions-page, .plan-institutions-page) .institution-search__actions {
+    justify-content: center;
+  }
+}

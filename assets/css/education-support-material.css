@@ -1,0 +1,101 @@
+/* Keep the short category labels on one line without widening the table. */
+body.page-support-material .user-table--material-guide .support-col-category {
+  width: 112px;
+}
+
+body.page-support-material .user-table--material-guide .support-col-title {
+  width: 421px;
+}
+
+/* Keep category text unwrapped at every viewport. */
+body.page-support-material[data-portal-table-policy] .user-table--material-guide > tbody > tr > td:nth-child(2) {
+  white-space: nowrap !important;
+}
+
+/* Material mobile board. Keep desktop and other support pages intact. */
+.page-support-material .material-board-hint { display: none; }
+
+@media (width < 760px) {
+  body.page-support-material .support-search__fields {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    align-items: end;
+    gap: 8px;
+  }
+
+  body.page-support-material .support-search .support-search__keyword {
+    grid-column: auto;
+  }
+
+  body.page-support-material .support-search select,
+  body.page-support-material .support-search .krds-dropdown__trigger {
+    padding: 0 24px 0 8px;
+    background-position: right 2px center;
+    font-size: 15px;
+  }
+
+  body.page-support-material .support-search .krds-dropdown {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.page-support-material .support-search .user-filter__actions {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  body.page-support-material .support-search .user-filter__actions .button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.page-support-material .material-board-hint {
+    display: block;
+    margin: 0 0 12px;
+    color: #464c53;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  body.page-support-material .material-board-scroll {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+  }
+
+  body.page-support-material .material-board-scroll:focus-visible {
+    outline: 2px solid #256ef4;
+    outline-offset: 2px;
+  }
+
+  body.page-support-material .material-board-scroll .user-table {
+    min-width: 820px !important;
+    max-width: none !important;
+  }
+
+  body.page-support-material .material-board-scroll .user-table > thead > tr > th {
+    height: 48px !important;
+    padding: 8px;
+    background: #f0f0f0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap !important;
+  }
+
+  body.page-support-material .material-board-scroll .user-table th:nth-child(1) { width: 56px !important; }
+  body.page-support-material .material-board-scroll .user-table th:nth-child(2) { width: 96px !important; }
+  body.page-support-material .material-board-scroll .user-table th:nth-child(4) { width: 80px !important; }
+  body.page-support-material .material-board-scroll .user-table th:nth-child(5) { width: 120px !important; }
+  body.page-support-material .material-board-scroll .user-table th:nth-child(6) { width: 64px !important; }
+
+  body.page-support-material .material-board-scroll .user-table > tbody > tr > td {
+    padding: 16px 8px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+}

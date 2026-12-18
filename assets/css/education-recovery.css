@@ -1,0 +1,139 @@
+/* Education account recovery · Figma 463:3187. Shared account/header/footer stay intact. */
+body.account-body .recovery-main {
+  padding-top: 40px;
+}
+
+body.account-body .recovery-main > .account-breadcrumb {
+  margin-bottom: 16px;
+}
+
+.recovery-main > h1 {
+  color: #1d1d1d;
+  letter-spacing: 1px;
+}
+
+.recovery-main .account-intro {
+  margin-top: 16px;
+  color: #464c53;
+  line-height: 26px;
+}
+
+.recovery-tabs {
+  display: flex;
+  margin: 40px 0;
+  border: 0;
+  border-radius: 8px;
+}
+
+.recovery-tabs a {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 56px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  color: #464c53;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.recovery-tabs a:first-child { border-radius: 8px 0 0 8px; }
+.recovery-tabs a:last-child { border-radius: 0 8px 8px 0; }
+.recovery-tabs a:not([aria-current="page"]) { border-color: #b1b8be; }
+.recovery-tabs a[aria-current="page"] { border-color: transparent; background: #FF8300; color: #fff; }
+.recovery-main a:focus-visible,
+.recovery-main input:focus-visible { outline: 3px solid #246beb; outline-offset: 3px; }
+
+.recovery-panel {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.recovery-panel__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 640px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.recovery-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 120px));
+  width: 360px;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.recovery-steps li { min-width: 0; }
+.recovery-steps__track { display: flex; align-items: center; height: 20px; }
+.recovery-steps__marker { display: block; flex: 0 0 20px; width: 20px; height: 20px; border-radius: 50%; }
+.recovery-steps__line { display: block; flex: 1 1 0; min-width: 0; width: calc(100% - 19px); height: 20px; margin-left: -1px; }
+.recovery-steps .is-complete .recovery-steps__line { height: 16px; }
+.recovery-steps .is-pending .recovery-steps__marker { border: 1px solid #cdd1d5; background: #e6e8ea; }
+.recovery-steps .is-current .recovery-steps__marker { position: relative; background: #FF8300; }
+.recovery-steps .is-current .recovery-steps__marker::after { content: ""; position: absolute; inset: 3px; border: 1.6px solid #fff; border-radius: 50%; }
+.recovery-steps__number { display: block; margin: 8px 0 2px; color: #464c53; font-size: 13px; line-height: 20px; }
+.recovery-steps strong { display: block; padding-right: 8px; color: #1e2124; font-size: 15px; line-height: 23px; word-break: keep-all; }
+
+.recovery-certification {
+  width: 100%;
+  padding: 24px;
+  border: 1px solid #d8d8d8;
+  border-radius: 6px;
+  background: #f8f8f8;
+}
+
+.recovery-certification h2 { display: flex; align-items: center; gap: 8px; margin: 0; color: #1d1d1d; font-size: 21px; line-height: 32px; }
+.recovery-certification img { flex: 0 0 32px; width: 32px; height: 32px; }
+.recovery-certification p { margin: 8px 0 0; color: #000; font-size: 19px; line-height: 29px; word-break: keep-all; overflow-wrap: anywhere; }
+.recovery-fields { display: flex; flex-direction: column; gap: 16px; }
+.recovery-fields .account-field + .account-field { margin-top: 0; }
+.recovery-fields .account-field label { font-weight: 400; font-size: 15px; line-height: 23px; }
+.recovery-input-help { margin: 0; color: #464c53; font-size: 13px; line-height: 20px; }
+/* Figma 1683:18415: emphasize the ID label and guidance on the first step only. */
+.recovery-main[data-recovery-step="1"] .recovery-fields .account-field label,
+.recovery-main[data-recovery-step="1"] .recovery-input-help {
+  color: #1e2124;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.recovery-fields .account-input { font-size: 19px; border-radius: 8px; }
+.recovery-fields .account-input[aria-invalid="true"] { border-color: #bd2c0f; }
+.recovery-main[data-recovery-step="3"] .account-input { height: 48px; font-size: 17px; border-radius: 6px; }
+.recovery-id-help { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; color: #464c53; font-size: 17px; line-height: 26px; }
+.recovery-id-help p { margin: 0; }
+.recovery-id-help a { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; padding: 0 2px; color: #1e2124; }
+.recovery-id-help img { width: 20px; height: 20px; }
+.recovery-id-result { margin: 0; padding: 32px 24px; border-radius: 6px; background: #f8f8f8; color: #464c53; font-size: 17px; line-height: 26px; text-align: center; overflow-wrap: anywhere; }
+.recovery-actions { flex-wrap: wrap; margin-top: 40px; }
+.recovery-actions .account-button { min-width: 98px; min-height: 64px; padding: 12px 24px; border-color: #58616a; border-radius: 8px; font-size: 19px; font-weight: 400; line-height: 29px; }
+.recovery-actions .account-button--primary { border-color: #2d2d2d; }
+.recovery-message { margin: 16px 0 0; color: #bd2c0f; font-size: 15px; line-height: 24px; text-align: center; }
+.recovery-message:empty { display: none; }
+.recovery-demo-note { margin: 20px 0 0; color: #6d747c; font-size: 13px; line-height: 20px; text-align: center; word-break: keep-all; }
+
+@media (max-width: 620px) {
+  body.account-body .recovery-main { padding-top: 24px; padding-bottom: 48px; }
+  .recovery-main .account-intro { font-size: 15px; line-height: 24px; word-break: keep-all; }
+  .recovery-tabs { margin: 28px 0; }
+  .recovery-tabs a { min-height: 48px; padding-inline: 8px; font-size: 17px; }
+  .recovery-panel { padding: 24px 0; }
+  .recovery-panel__inner { gap: 28px; }
+  .recovery-certification { padding: 20px; }
+  .recovery-certification h2 { font-size: 19px; }
+  .recovery-certification p { font-size: 17px; line-height: 26px; }
+  .recovery-id-help { font-size: 15px; }
+  .recovery-actions { margin-top: 28px; }
+  .recovery-actions .account-button { min-height: 56px; font-size: 17px; }
+}

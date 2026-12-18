@@ -1,0 +1,375 @@
+/* Figma 449:18146 / 18319 / 19028 / 18491 — static statistics designs. */
+.information-page.community-statistics-page .info-subpage-shell {
+  min-height: 800px;
+}
+
+/* Figma 549:13944 / 14117: joined, filled tabs shared by all five pages. */
+.information-page.community-statistics-page .stat-tabs {
+  margin-bottom: 40px;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.information-page.community-statistics-page .stat-tabs a {
+  flex: 1 0 178px;
+  min-width: 178px;
+  height: 56px;
+  min-height: 56px;
+  padding: 0 16px;
+  border: 1px solid #b1b8be;
+  border-left: 0;
+  background: #fff;
+  color: #464c53;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.information-page.community-statistics-page .stat-tabs a:first-child {
+  border-left: 1px solid #b1b8be;
+  border-radius: 8px 0 0 8px;
+}
+
+.information-page.community-statistics-page .stat-tabs a:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+.information-page.community-statistics-page .stat-tabs a.is-active {
+  border-color: #006072;
+  background: #006072;
+  color: #fff;
+}
+
+.information-page.community-statistics-page .stat-tabs a.is-active::after {
+  display: none;
+  content: none;
+}
+
+.information-page.community-statistics-page .stat-tabs a:focus-visible {
+  outline: 2px solid #006072;
+  outline-offset: -5px;
+}
+
+.information-page.community-statistics-page .stat-tabs a.is-active:focus-visible {
+  outline-color: #fff;
+}
+
+.information-page.community-statistics-page .stat-tabs a[aria-disabled="true"] {
+  cursor: default;
+}
+
+.information-page.community-statistics-page .stat-filter-row {
+  min-height: 40px;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.information-page.community-statistics-page .stat-filter-row .community-filter {
+  flex: 0 0 auto;
+}
+
+/* Keep desktop widths when the dropdowns are initialized in the mobile grid. */
+.information-page.community-statistics-page .stat-filter-row .community-filter > .krds-dropdown {
+  width: 120px;
+  flex: 0 1 auto;
+}
+
+.information-page.community-statistics-page .stat-note {
+  color: #131416;
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.information-page.community-statistics-page .stat-note em {
+  color: #ff3548;
+}
+
+.information-page.community-statistics-page .stat-table th,
+.information-page.community-statistics-page .stat-table td {
+  /* Alignment is owned by the shared lookup-table policy. */
+  white-space: nowrap;
+}
+
+.information-page.community-statistics-page .stat-table tbody th {
+  height: 50px;
+  padding: 11px 16px;
+  border-bottom-color: #cdd1d5;
+  background: #fff;
+  color: #464c53;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.information-page.community-statistics-page .stat-footnote {
+  margin-top: 16px;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.information-page.community-statistics-page .stat-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding-top: 8px;
+}
+
+.information-page.community-statistics-page .stat-section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.information-page.community-statistics-page .stat-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: -8px;
+}
+
+.information-page.community-statistics-page .stat-section-heading h2 {
+  margin: 0;
+  color: #1d1d1d;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.information-page.community-statistics-page .stat-section-heading > span {
+  flex-shrink: 0;
+  color: #626c7c;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.information-page.community-statistics-page .stat-monthly-table {
+  min-width: 894px;
+}
+
+.information-page.community-statistics-page .stat-monthly-table tbody tr:not(:first-child) td {
+  height: 76px;
+}
+
+.information-page.community-statistics-page .stat-sex-label {
+  display: block;
+}
+
+/* Figma 545:8253: each month spans its total and the equal male/female pair. */
+.information-page.community-statistics-page .stat-monthly-table--paired tbody th {
+  white-space: normal;
+  border-right: 1px solid #cdd1d5;
+}
+
+.information-page.community-statistics-page .stat-monthly-table--paired tbody tr:nth-child(2) td {
+  height: 64px;
+  padding: 12px 4px;
+  border-right: 1px solid #cdd1d5;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.information-page.community-statistics-page .stat-monthly-table--paired tbody tr:nth-child(2) td:last-child {
+  border-right: 0;
+}
+
+.information-page.community-statistics-page .stat-region-table {
+  min-width: 894px;
+}
+
+.information-page.community-statistics-page .stat-region-table th,
+.information-page.community-statistics-page .stat-region-table td {
+  padding-right: 2px;
+  padding-left: 2px;
+  text-align: center !important;
+  white-space: nowrap;
+}
+
+.information-page.community-statistics-page .stat-region-table thead th {
+  height: 62px;
+}
+
+.information-page.community-statistics-page .stat-age-table {
+  min-width: 894px;
+}
+
+.information-page.community-statistics-page .stat-age-table th,
+.information-page.community-statistics-page .stat-age-table td {
+  padding-right: 4px;
+  padding-left: 4px;
+  text-align: center !important;
+  white-space: nowrap;
+}
+
+.information-page.community-statistics-page .stat-chart-placeholder {
+  display: grid;
+  width: 100%;
+  height: 450px;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #cdd1d5;
+  color: rgba(0, 0, 0, .1);
+  font-size: 66px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+/* The single chart drawn in the supplied design is a static publishing fixture. */
+.information-page.community-statistics-page .stat-chart {
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  overflow-x: auto;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px #cdd1d5;
+}
+
+.information-page.community-statistics-page .stat-chart__plot {
+  position: relative;
+  min-width: 854px;
+  height: 318px;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.information-page.community-statistics-page .stat-chart__axis {
+  position: absolute;
+  inset: 16px auto auto 0;
+  display: flex;
+  height: 260px;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #626c7c;
+}
+
+.information-page.community-statistics-page .stat-chart__grid {
+  position: absolute;
+  inset: 26px 28px auto;
+  display: flex;
+  height: 240px;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 40px;
+  background: url("../images/information/community/stat-chart-grid.svg") center / 100% 100% no-repeat;
+}
+
+.information-page.community-statistics-page .stat-chart__column {
+  position: relative;
+  display: flex;
+  width: 80px;
+  height: 208px;
+  flex: 0 0 80px;
+  flex-direction: column;
+  gap: 4px;
+  color: #fff;
+  text-align: center;
+}
+
+.information-page.community-statistics-page .stat-chart__column > strong {
+  position: absolute;
+  inset: -24px 0 auto;
+  color: #1d1d1d;
+  font-weight: 400;
+}
+
+.information-page.community-statistics-page .stat-chart__male,
+.information-page.community-statistics-page .stat-chart__female {
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
+
+.information-page.community-statistics-page .stat-chart__male {
+  height: 64px;
+  background: #006072;
+}
+
+.information-page.community-statistics-page .stat-chart__female {
+  height: 140px;
+  background: #66aebc;
+}
+
+.information-page.community-statistics-page .stat-chart__month {
+  position: absolute;
+  inset: auto 0 -36px;
+  color: #626c7c;
+}
+
+.information-page.community-statistics-page .stat-chart__legend {
+  display: flex;
+  min-width: 854px;
+  gap: 12px;
+  margin-top: 8px;
+  color: #626c7c;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.information-page.community-statistics-page .stat-chart__legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.information-page.community-statistics-page .stat-chart__legend > span::before {
+  width: 8px;
+  height: 8px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 8px 8px;
+  content: "";
+}
+
+.information-page.community-statistics-page .stat-legend-total::before {
+  background-image: url("../images/information/community/stat-legend-total.svg");
+}
+
+.information-page.community-statistics-page .stat-legend-male::before {
+  background-image: url("../images/information/community/stat-legend-male.svg");
+}
+
+.information-page.community-statistics-page .stat-legend-female::before {
+  background-image: url("../images/information/community/stat-legend-female.svg");
+}
+
+@media (max-width: 1100px) {
+  .information-page.community-statistics-page .stat-filter-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (width < 760px) {
+  .information-page.community-statistics-page .stat-filter-row .community-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) 64px;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .information-page.community-statistics-page .stat-filter-row .community-filter > :is(select:not(.krds-native-select), .krds-dropdown) {
+    /* Override fixed widths captured by the dropdown enhancer on desktop. */
+    width: 100% !important;
+    min-width: 0;
+  }
+
+  .information-page.community-statistics-page .stat-filter-row .community-filter > button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .information-page.community-statistics-page .stat-chart-placeholder {
+    height: 280px;
+    font-size: 36px;
+  }
+}

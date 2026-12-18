@@ -1,0 +1,17 @@
+/* Figma 624:8736 — 임종과정 판단. 다른 의료인 안내 페이지에는 적용하지 않는다. */
+.dying-assessment-page .dying-assessment-icon {
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+}
+
+.dying-assessment-page .dying-assessment-icon > img {
+  display: block;
+  width: 28.667px;
+  height: 35.333px;
+  transform: scaleX(-1);
+}
+
+.dying-assessment-page .professional-step-copy p:first-child {
+  font-weight: 500;
+}

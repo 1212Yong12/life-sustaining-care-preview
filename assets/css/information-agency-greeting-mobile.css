@@ -1,0 +1,33 @@
+/* Match the treatment-plan overview's compact mobile introduction.
+   Desktop and other agency pages retain their existing presentation. */
+@media (width < 760px) {
+  .information-page[data-info-page="information-agency-greeting.html"] .info-page-title {
+    margin-bottom: 24px;
+  }
+
+  .information-page[data-info-page="information-agency-greeting.html"] .info-content .info-intro-hero {
+    min-height: 0;
+    margin-bottom: 24px;
+    padding: 24px 16px;
+    background-image: url('../images/information/advance-directive/advance-decoration-1706.svg');
+    background-size: 232px 232px;
+    background-position: right -124px top -92px;
+  }
+
+  .information-page[data-info-page="information-agency-greeting.html"] .info-intro-hero__icon {
+    display: none;
+  }
+
+  .information-page[data-info-page="information-agency-greeting.html"] .info-intro-hero__copy {
+    gap: 8px;
+  }
+
+  .information-page[data-info-page="information-agency-greeting.html"] .info-content .info-intro-hero p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22.5px;
+  }
+}

@@ -1,0 +1,90 @@
+/* The supplied mobile reference omits classification; desktop keeps all seven columns.
+   Keep full titles in the links and reserve space for every private marker. */
+body.information-page[data-info-page='information-qna.html'] .community-filter > .krds-dropdown {
+  width: 120px;
+  flex: 0 1 auto;
+}
+
+@media (width < 760px) {
+  body.information-page[data-info-page='information-qna.html'] .community-board-actions {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 8px;
+    width: 100%;
+  }
+  body.information-page[data-info-page='information-qna.html'] .community-write { min-width: 0; width: 100%; }
+  body.information-page[data-info-page='information-qna.html'] .community-filter {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 8px;
+    min-width: 0;
+    width: 100%;
+  }
+  body.information-page[data-info-page='information-qna.html'] .community-filter > :is(select:not(.krds-native-select), .krds-dropdown),
+  body.information-page[data-info-page='information-qna.html'] .community-search-field {
+    width: 100% !important;
+    min-width: 0;
+  }
+  body.information-page[data-info-page='information-qna.html'] .qna-table colgroup,
+  body.information-page[data-info-page='information-qna.html'] .qna-table :is(th, td):nth-child(2) { display: none; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table :is(th, td) {
+    padding: 12px 2px;
+    line-height: 1.5;
+  }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th { font-size: 15px; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table td {
+    padding-block: 16px;
+    font-size: 17px;
+  }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:first-child { width: 38px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(4) { width: 44px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(5) {
+    width: 50px !important;
+    white-space: nowrap !important;
+  }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(6) { width: 64px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(7) { width: 44px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-reply-heading > span {
+    display: block;
+    white-space: nowrap;
+  }
+  body.information-page[data-info-page='information-qna.html'] .community-private-title {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 0;
+    min-height: 3em;
+    gap: 4px;
+  }
+  body.information-page[data-info-page='information-qna.html'] .community-private-title > a {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: normal !important;
+    text-align: left;
+  }
+  body.information-page[data-info-page='information-qna.html'] .board-lock {
+    flex: 0 0 20px;
+    margin: 0;
+  }
+}
+
+@media (width < 480px) {
+  body.information-page[data-info-page='information-qna.html'] .community-filter { display: contents; }
+  body.information-page[data-info-page='information-qna.html'] .community-search-field {
+    grid-column: 1 / -1;
+  }
+}
+
+/* At the narrowest supported width, keep question topics identifiable without
+   reducing the notice-sized text or sacrificing the private marker. */
+@media (width < 360px) {
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:first-child { width: 36px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(4) { width: 42px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(6) { width: 52px !important; }
+  body.information-page[data-info-page='information-qna.html'] .qna-table th:nth-child(7) { width: 36px !important; }
+}

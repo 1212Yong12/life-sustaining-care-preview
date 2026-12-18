@@ -1,0 +1,44 @@
+/* Shared mobile introductions and separators; other process refinements are directive-only. */
+.advance-directive-page .advance-mobile-break,
+.treatment-plan-page .plan-mobile-break { display: none; }
+@media (width < 760px) {
+  body:is(.advance-directive-page, .treatment-plan-page) .document-page .info-page-title { margin-bottom: 24px; }
+  body:is(.advance-directive-page, .treatment-plan-page) .info-content .info-intro-hero {
+    min-height: 0;
+    margin-bottom: 24px;
+    padding: 24px 16px;
+    background-image: url('../images/information/advance-directive/advance-decoration-1706.svg');
+    background-size: 232px 232px;
+    background-position: right -124px top -92px;
+  }
+  body:is(.advance-directive-page, .treatment-plan-page) .info-intro-hero__icon { display: none; }
+  body:is(.advance-directive-page, .treatment-plan-page) .info-intro-hero__copy { gap: 8px; }
+  body.advance-directive-page .advance-mobile-break,
+  body.treatment-plan-page .plan-mobile-break { display: initial; }
+  body:is(.advance-directive-page, .treatment-plan-page) .info-content .info-intro-hero p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 22.5px;
+  }
+  body.advance-directive-page .document-summary { margin-bottom: 16px; }
+  body.advance-directive-page .document-page.info-content > .document-section { margin-top: 48px; }
+  body.advance-directive-page .document-section > h2 { margin-bottom: 16px; font-size: 19px; line-height: 28.5px; letter-spacing: 0; }
+
+  /* Directive alignment follows 1711:6812; both overview cards share solid separators. */
+  body.advance-directive-page .document-process.mobile-process-list > li {
+    align-items: center;
+  }
+  body:is(.advance-directive-page, .treatment-plan-page) .document-process.mobile-process-list > li:not(:last-child) {
+    border-bottom: 1px solid #f0f0f0;
+  }
+  body.advance-directive-page .document-process.mobile-process-list :is(small, strong) {
+    line-height: 1.5;
+  }
+  body.advance-directive-page .document-process.mobile-process-list small::after {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}

@@ -1,0 +1,24 @@
+/* Restore the desktop width after a dropdown is initialized on mobile.
+   The shared enhancer copies the select's measured width into an inline style. */
+body.information-page[data-info-page='information-promotion.html'] .community-filter > .krds-dropdown {
+  width: 120px !important;
+}
+
+@media (width < 760px) {
+  body.information-page[data-info-page='information-promotion.html'] .community-filter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 64px;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.information-page[data-info-page='information-promotion.html'] .community-filter > :is(select:not(.krds-native-select), .krds-dropdown) {
+    width: 100% !important;
+    min-width: 0;
+  }
+
+  body.information-page[data-info-page='information-promotion.html'] .community-filter > button {
+    width: 100%;
+  }
+}

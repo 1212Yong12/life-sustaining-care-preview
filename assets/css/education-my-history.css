@@ -1,0 +1,254 @@
+/* My learning history — Figma 1681:16793. Only this page loads this file. */
+body.page-my-history .subpage-content > h1 {
+  margin-bottom: 24px;
+}
+
+body.page-my-history .user-filter--history-guide {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  padding: 0;
+}
+
+.page-my-history .history-filter-fields {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  grid-template-columns: repeat(3, 120px) minmax(0, 1fr);
+  align-items: end;
+  gap: 8px;
+}
+
+.page-my-history .user-filter__field {
+  line-height: 1.5;
+}
+
+.page-my-history .user-filter__field--course-name {
+  grid-column: auto;
+}
+
+.page-my-history .user-filter :is(input, select) {
+  min-width: 0;
+  font-size: 17px;
+}
+
+.page-my-history .user-filter select {
+  appearance: none;
+  padding-right: 52px;
+  background: #fff url("../images/common/select-arrow-filled.svg") no-repeat right 16px center / 20px 20px;
+}
+
+/* Style the visible shared dropdown as well as its native fallback.
+ * Keep the original option values, including “전체”, unchanged. */
+.page-my-history .user-filter .krds-dropdown {
+  --krds-dropdown-arrow: url("../images/common/select-arrow-filled.svg");
+  --krds-dropdown-arrow-size: 20px;
+}
+
+body.page-my-history .user-filter select:has(option:first-child:checked),
+body.page-my-history .user-filter__field:has(select option:first-child:checked) .krds-dropdown__trigger {
+  color: #8a949e;
+}
+
+.page-my-history .user-filter input::placeholder {
+  color: #8a949e;
+  opacity: 1;
+}
+
+.page-my-history .user-filter input:focus-visible {
+  outline: 2px solid #256ef4;
+  outline-offset: 2px;
+}
+
+.page-my-history .user-filter--history-guide .user-filter__actions {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.page-my-history .user-filter__actions .button {
+  width: 78px;
+  min-width: 78px;
+  height: 48px;
+  padding: 0 16px;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.page-my-history .history-result-section {
+  margin-top: 40px;
+}
+
+.page-my-history .user-table-wrap,
+.page-my-history .user-table--history-guide {
+  min-width: 0;
+}
+
+.page-my-history .user-table--history-guide col:nth-child(4) {
+  width: auto;
+}
+
+body.page-my-history table.user-table--history-guide > thead > tr > th {
+  height: 39px;
+  padding: 8px 16px;
+  border-bottom: 0;
+  background: #f0f0f0;
+  box-shadow: inset 0 -1px #c6c6c6;
+  color: #131416;
+  font-size: 15px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+body.page-my-history table.user-table--history-guide > tbody > tr > td {
+  overflow-wrap: anywhere;
+}
+
+@media (760px <= width < 900px), (1024px <= width < 1240px) {
+  body.page-my-history table.user-table--history-guide > thead > tr > th,
+  body.page-my-history table.user-table--history-guide > tbody > tr > td {
+    padding-inline: 8px;
+  }
+}
+
+@media (width < 1240px) {
+  body.page-my-history .user-filter--history-guide {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .page-my-history .history-filter-fields {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 8px;
+  }
+
+  .page-my-history .user-filter__field--course-name {
+    grid-column: 1 / -1;
+  }
+
+  .page-my-history .user-filter__actions {
+    justify-content: flex-end;
+  }
+}
+
+.page-my-history .history-board-hint { display: none; }
+
+@media (width < 760px) {
+  body.page-my-history .user-filter--history-guide {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .page-my-history .history-filter-fields {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 8px;
+  }
+
+  .page-my-history .user-filter__field--course-name {
+    grid-column: 1 / -1;
+  }
+
+  body.page-my-history .user-filter__actions {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  body.page-my-history .user-filter__actions .button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.page-my-history .user-filter__field {
+    min-width: 0;
+  }
+
+  body.page-my-history .user-filter .krds-dropdown {
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.page-my-history .user-filter select,
+  body.page-my-history .user-filter .krds-dropdown__trigger {
+    padding: 0 24px 0 4px;
+    background-position: right 2px center;
+    font-size: 15px;
+  }
+
+  body.page-my-history .history-board-hint {
+    display: block;
+    margin: 0 0 12px;
+    color: #464c53;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  body.page-my-history .history-board-scroll {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    container-type: inline-size;
+  }
+
+  body.page-my-history .history-board-scroll:focus-visible {
+    outline: 2px solid #256ef4;
+    outline-offset: 2px;
+  }
+
+  body.page-my-history .history-board-scroll .user-table {
+    min-width: 960px !important;
+    max-width: none !important;
+  }
+
+  body.page-my-history .history-board-scroll .user-table > thead > tr > th {
+    width: 112px !important;
+    height: 48px !important;
+    padding: 8px;
+    border-bottom: 1px solid #cdd1d5;
+    box-shadow: none;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    white-space: nowrap !important;
+  }
+
+  body.page-my-history .history-board-scroll .user-table th:nth-child(1),
+  body.page-my-history .history-board-scroll .user-table th:nth-child(5) { width: 64px !important; }
+  body.page-my-history .history-board-scroll .user-table th:nth-child(4) { width: auto !important; }
+  body.page-my-history .history-board-scroll .user-table th:nth-child(6) { width: 128px !important; }
+
+  body.page-my-history .history-board-scroll .user-table > tbody > tr > td {
+    padding: 16px 8px;
+    border-bottom: 1px solid #cdd1d5;
+    box-shadow: none;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  body.page-my-history .history-board-scroll .user-table > tbody > tr > .empty-cell {
+    padding: 0;
+  }
+
+  body.page-my-history .history-empty-message {
+    display: block;
+    position: sticky;
+    left: 0;
+    width: calc(100vw - 32px);
+    width: 100cqw;
+    max-width: 100%;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
+
+@media (width < 380px) {
+  .page-my-history .history-filter-fields {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+}

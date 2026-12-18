@@ -1,0 +1,39 @@
+/* Information subpages: independent content sections are 80px apart at every
+   viewport. Load after page/responsive styles; do not target component internals.
+   See INFORMATION_CONTENT_GUIDE_KO.md for the scope and exclusions. */
+.information-page {
+  --info-section-gap: 80px;
+}
+
+/* Outermost flex/grid stacks only. Nested heading/body/list gaps stay intact. */
+.information-page .professional-body > .professional-stack,
+.information-page .registrar-body,
+.information-page .committee-body--spaced,
+.information-page .committee-body--public,
+.information-page[data-info-page="information-ethics-committee-roles.html"] .committee-body,
+.information-page .committee-role-sections,
+.information-page .document-access-list,
+.information-page .system-governance-copy {
+  gap: var(--info-section-gap);
+}
+
+/* Following sections own the spacing in normal document flow. */
+.information-page:is(.advance-directive-page, .treatment-plan-page) .document-page > .document-section,
+.information-page .document-copy-section + .document-copy-section,
+.information-page.record-access-page .system-content-section + .system-content-section,
+.information-page.agency-introduction-page .agency-route-section + .agency-route-section,
+.information-page .terms-content > section + section {
+  margin-top: var(--info-section-gap);
+}
+
+/* Introductory blocks own their bottom spacing. Do not add a matching top margin
+   to the following section: that would double the gap in flex/grid layouts. */
+.information-page.record-access-page .system-record-callout,
+.information-page.system-background-page .system-reflection-hero,
+.information-page.system-governance-page .system-governance-viewport,
+.information-page.agency-introduction-page .agency-greeting-hero,
+.information-page.agency-introduction-page .agency-map,
+.information-page:is(.advance-institutions-page, .plan-institutions-page) .institution-map,
+.information-page.advance-institutions-page .institution-detail {
+  margin-bottom: var(--info-section-gap);
+}

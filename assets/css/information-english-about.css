@@ -1,0 +1,68 @@
+/* About us — Figma 531:17260. Reuse the agency components and English shell. */
+.english-about-page { --info-line: #cdd1d5; }
+.english-about-page .en-policy-lnb h2 { justify-content: center; text-align: center; }
+.english-page.english-about-page .agency-greeting-hero { display: flex; flex-direction: column; justify-content: center; padding: 40px; margin-bottom: 0; }
+.en-about-hero-copy { display: grid; gap: 16px; width: 697px; max-width: 100%; }
+.english-page.english-about-page .agency-greeting-hero h2 { font-size: 32px; line-height: 48px; }
+.english-page.english-about-page .agency-map { display: grid; place-items: center; margin-bottom: 0; }
+.en-about-intro a { color: inherit; }
+.en-about-intro a:hover { color: #006072; text-decoration: underline; text-underline-offset: 3px; }
+
+/* The desktop organization chart retains the supplied node and connector geometry. */
+.en-org-viewport { container-type: inline-size; }
+.en-org-chart { position: relative; width: 894px; height: 989px; margin-inline: auto; }
+.en-org-tree, .en-org-tree ul, .en-org-tree li { display: contents; margin: 0; padding: 0; list-style: none; }
+.en-org-box { position: absolute; z-index: 1; display: grid; place-items: center; padding: 16px; width: 210px; min-height: 80px; border-radius: 6px; color: #2d2d2d; font-size: 15px; line-height: 23px; text-align: center; overflow-wrap: break-word; }
+.en-org-box--primary { width: 233px; min-height: 66px; padding: 20px 24px; background: #006072; color: #fff; font-size: 17px; font-weight: 500; line-height: 26px; }
+.en-org-box--secretary { width: 233px; min-height: 68px; padding: 20px 24px; border: 1px solid #717171; background: #fff; font-size: 17px; font-weight: 500; line-height: 26px; }
+.en-org-box--outline { border: 1px solid #d8d8d8; background: #fff; }
+.en-org-box--team { background: #f0f0f0; }
+.en-org-box--board { left: 281px; top: 0; }
+.en-org-box--director { left: 281px; top: 78px; }
+.en-org-box--secretary { left: 281px; top: 176px; }
+.en-org-box--evaluation { left: 172px; top: 276px; height: 108px; }
+.en-org-box--public { left: 414px; top: 276px; height: 108px; }
+.en-org-box--center { left: 653px; top: 276px; height: 108px; }
+.en-org-box--research { left: 174px; top: 400px; }
+.en-org-box--management { left: 413px; top: 400px; }
+.en-org-box--business { left: 653px; top: 400px; }
+.en-org-box--library { left: 23px; top: 512px; width: 127px; height: 172px; }
+.en-org-box--safety { left: 174px; top: 512px; }
+.en-org-box--embryo { left: 174px; top: 606px; }
+.en-org-box--material { left: 174px; top: 700px; }
+.en-org-box--genetic { left: 174px; top: 794px; }
+.en-org-box--protection { left: 174px; top: 888px; }
+.en-org-box--planning { left: 413px; top: 512px; }
+.en-org-box--operations { left: 653px; top: 512px; }
+.en-org-box--relations { left: 653px; top: 598px; }
+.en-org-box--education { left: 653px; top: 684px; }
+.en-org-line { position: absolute; display: block; pointer-events: none; }
+.en-org-line img { display: block; width: 100%; height: 100%; max-width: none; }
+.en-org-line--2 { left: 757.5px; top: 160px; width: 1px; height: 540px; }
+.en-org-line--3 { left: 397px; top: 160px; width: 361px; height: 1px; }
+.en-org-line--3 img { position: absolute; left: 180px; top: -180px; width: 1px; height: 361px; transform: rotate(-90deg); }
+.en-org-line--4 { left: 397.5px; top: 61px; width: 1px; height: 329px; }
+.en-org-line--5 { left: 279px; top: 391.5px; width: 241px; height: 10px; }
+.en-org-line--5 img { position: absolute; left: 115.5px; top: -115.5px; width: 10px; height: 241px; transform: rotate(90deg); }
+.en-org-line--6 { left: 278.5px; top: 480px; width: 1px; height: 408px; }
+.en-org-line--7 { left: 517.5px; top: 480px; width: 1px; height: 48px; }
+.en-org-line--8 { left: 94px; top: 496px; width: 182px; height: 1px; }
+.en-org-line--8 img { position: absolute; left: 90.5px; top: -90.5px; width: 1px; height: 182px; transform: rotate(-90deg); }
+.en-org-line--9 { left: 94.5px; top: 496px; width: 1px; height: 73px; }
+
+/* Preserve the organization hierarchy at narrow widths, without horizontal scrolling. */
+@container (max-width: 893px) {
+  .en-org-chart { width: 100%; height: auto; }
+  .en-org-connectors { display: none; }
+  .en-org-tree, .en-org-tree ul, .en-org-tree li { display: grid; gap: 16px; min-width: 0; }
+  .en-org-tree ul { padding-left: 16px; border-left: 1px dashed #c6c6c6; margin-left: 8px; }
+  .en-org-box { position: static; width: 100%; height: auto; min-height: 72px; padding: 20px 16px; font-size: 17px; line-height: 26px; }
+  .en-org-box br { display: none; }
+}
+@media (width < 760px) {
+  .english-page.english-about-page .agency-greeting-hero { padding: 32px 24px; }
+  .english-page.english-about-page .agency-greeting-hero h2 { font-size: 24px; line-height: 36px; }
+  .english-page.english-about-page .agency-greeting-hero::after { background: rgba(0, 0, 0, .45); }
+  .english-page.english-about-page .agency-route-section h2 { font-size: 21px; line-height: 32px; }
+  .en-org-tree ul { padding-left: 8px; margin-left: 4px; }
+}

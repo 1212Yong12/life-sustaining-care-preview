@@ -1,0 +1,191 @@
+/* Medical-institution overview, Figma 1680:13357.
+ * Reuse the overview cards; keep medical-only layout and spacing scoped here. */
+body.page-medical-overview .subpage-content > h1 {
+  margin-bottom: 24px;
+}
+
+.page-medical-overview .overview-banner {
+  position: relative;
+  height: 140px;
+  margin-bottom: 0;
+  padding: 40px;
+  background: #f8f8f8;
+}
+
+.page-medical-overview .overview-banner p {
+  max-width: calc(100% - 260px);
+  color: #2d2d2d;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.page-medical-overview .overview-banner img {
+  position: absolute;
+  right: 56px;
+  bottom: -16px;
+  width: 219px;
+  height: 146px;
+  margin: 0;
+  object-fit: cover;
+}
+
+.page-medical-overview .overview-program-list {
+  gap: 24px;
+}
+
+.page-medical-overview .overview-program__row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 49px;
+}
+
+.page-medical-overview .overview-program__field + .overview-program__field::before {
+  left: -25px;
+}
+
+.page-medical-overview .steps {
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr) 20px minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0;
+  min-height: 0;
+  padding: 40px 32px;
+}
+
+.page-medical-overview .step {
+  min-width: 0;
+  width: auto;
+  color: #2d2d2d;
+}
+
+.page-medical-overview .step > img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-inline: auto;
+}
+
+.page-medical-overview .step b {
+  margin-top: 24px;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.page-medical-overview .step span {
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.page-medical-overview .step .step-role {
+  font-weight: 700;
+}
+
+/* Institution-specific instructions remain regular beneath bold role labels. */
+.page-medical-overview .medical-step-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 4px 0 0;
+  padding: 0 16px;
+  list-style: none;
+  color: #2d2d2d;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.page-medical-overview .medical-step-details li {
+  position: relative;
+  padding-left: 8px;
+}
+
+.page-medical-overview .medical-step-details li::before {
+  position: absolute;
+  top: 9px;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #464c53;
+  content: "";
+}
+
+.page-medical-overview .step-arrow {
+  display: block;
+  align-self: center;
+}
+
+.page-medical-overview .note {
+  margin-top: 24px;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.page-medical-overview .contact-line {
+  margin: 0;
+  color: #464c53;
+  line-height: 1.5;
+}
+
+@container (max-width: 860px) {
+  .page-medical-overview .overview-program__row {
+    gap: 32px;
+  }
+
+  .page-medical-overview .overview-program__field + .overview-program__field::before {
+    left: -16px;
+  }
+}
+
+@container (max-width: 540px) {
+  .page-medical-overview .overview-program__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (width < 1240px) {
+  .page-medical-overview .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+    padding: 32px 24px;
+  }
+
+  .page-medical-overview .step-arrow {
+    display: none;
+  }
+}
+
+@media (width < 760px) {
+  .page-medical-overview .overview-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 24px 24px 0;
+  }
+
+  .page-medical-overview .overview-banner p {
+    max-width: 100%;
+  }
+
+  .page-medical-overview .overview-banner img {
+    position: static;
+    align-self: flex-end;
+    margin-top: 16px;
+    margin-bottom: -16px;
+  }
+}
+
+@media (width < 480px) {
+  .page-medical-overview .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

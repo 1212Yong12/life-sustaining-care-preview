@@ -1,0 +1,747 @@
+@import url("krds-dropdown.css?v=20260916-breakpoints1");
+@import url("portal-breadcrumb.css?v=20260916-breakpoints1");
+@import url("portal-partner-strip.css?v=20260916-breakpoints1");
+
+.account-body {
+  background: #fff;
+}
+
+.account-main {
+  width: min(1200px, calc(100% - 40px));
+  min-height: 0;
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+.account-main--compact {
+  min-height: 0;
+}
+
+.account-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 24px;
+  margin: 0 0 24px;
+  color: #464c53;
+  font-size: 13px;
+}
+
+.account-breadcrumb a::after {
+  content: "›";
+  margin-left: 8px;
+  color: #8a949e;
+}
+
+.account-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.account-title-row h1,
+.account-main > h1 {
+  margin: 0;
+  color: #1e2124;
+  font-size: 40px;
+  line-height: 1.5;
+}
+
+.account-intro {
+  margin: 8px 0 0;
+  color: #6d747c;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.account-divider {
+  height: 1px;
+  margin: 40px 0 64px;
+  border: 0;
+  background: #8a949e;
+}
+
+.account-button {
+  min-width: 96px;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid #1e2124;
+  border-radius: 6px;
+  background: #fff;
+  color: #1e2124;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-button--primary {
+  border-color: #2d2d2d;
+  background: #2d2d2d;
+  color: #fff;
+}
+
+.account-button--small {
+  min-width: 88px;
+  min-height: 48px;
+  padding-inline: 16px;
+}
+
+.account-button:hover,
+.account-button:focus-visible {
+  outline: 3px solid rgb(37 110 244 / 25%);
+  outline-offset: 2px;
+}
+
+.account-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+/* 로그인 */
+.login-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
+  gap: 48px;
+  max-width: 894px;
+}
+
+.login-form {
+  padding-right: 48px;
+  border-right: 1px solid #cdd1d5;
+}
+
+.account-field {
+  display: grid;
+  gap: 8px;
+}
+
+.account-field + .account-field {
+  margin-top: 24px;
+}
+
+.account-field label,
+.account-label {
+  color: #1e2124;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.account-help {
+  margin: -2px 0 0;
+  color: #6d747c;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.account-input,
+.account-select {
+  width: 100%;
+  height: 56px;
+  padding: 0 16px;
+  border: 1px solid #58616a;
+  border-radius: 6px;
+  background: #fff;
+  color: #1e2124;
+  font: inherit;
+}
+
+.account-input::placeholder {
+  color: #8a949e;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap .account-input {
+  padding-right: 48px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: #464c53;
+  cursor: pointer;
+}
+
+.password-toggle img {
+  width: 20px;
+  height: 20px;
+}
+
+.login-options {
+  margin: 24px 0;
+}
+
+.check-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.check-control input,
+.radio-control input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: #ff8300;
+}
+
+.login-submit {
+  width: 100%;
+}
+
+.login-links {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-top: 28px;
+}
+
+.login-links a {
+  padding: 0 16px;
+  border-right: 1px solid #cdd1d5;
+  font-size: 15px;
+}
+
+.login-links a:last-child {
+  border-right: 0;
+}
+
+.login-notice {
+  padding: 8px 0 0;
+}
+
+.login-notice ul {
+  display: grid;
+  gap: 28px;
+  margin: 0;
+  padding-left: 20px;
+  color: #464c53;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* 회원가입 단계 */
+.signup-steps {
+  width: 600px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 4px;
+}
+
+.signup-step {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  color: #6d747c;
+  font-size: 13px;
+}
+
+.signup-step::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: 50%;
+  left: -50%;
+  height: 2px;
+  background: #cdd1d5;
+}
+
+.signup-step:first-child::before {
+  display: none;
+}
+
+.signup-step__dot {
+  position: relative;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #cdd1d5;
+  border-radius: 50%;
+  background: #fff;
+  color: transparent;
+  font-size: 11px;
+}
+
+.signup-step.is-complete::before,
+.signup-step.is-current::before {
+  background: #ff8300;
+}
+
+.signup-step.is-complete .signup-step__dot,
+.signup-step.is-current .signup-step__dot {
+  border-color: #ff8300;
+  background: #ff8300;
+  color: #fff;
+}
+
+.signup-step strong {
+  color: #1e2124;
+}
+
+.agreement-list {
+  display: grid;
+  gap: 24px;
+}
+
+.agreement-card {
+  padding: 24px;
+  border: 1px solid #cdd1d5;
+  border-radius: 8px;
+}
+
+.agreement-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.agreement-card__head strong {
+  font-size: 17px;
+}
+
+.agreement-scroll {
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 16px;
+  border-top: 1px solid #e4e6e8;
+  background: #fafafa;
+  color: #464c53;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.agreement-scroll h3 {
+  margin: 16px 0 8px;
+  color: #1e2124;
+  font-size: 15px;
+}
+
+.agreement-scroll h3:first-child {
+  margin-top: 0;
+}
+
+.agreement-all {
+  padding: 20px 24px;
+  border-radius: 8px;
+  background: #f4f5f6;
+  font-weight: 700;
+}
+
+.profile-form {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.input-with-button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.email-fields {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-divider {
+  height: 1px;
+  margin: 40px 0 32px;
+  border: 0;
+  background: #cdd1d5;
+}
+
+.signup-complete {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 0 80px;
+  text-align: center;
+}
+
+.signup-complete h2,
+.withdraw-panel h2 {
+  margin: 0;
+  color: #1e2124;
+  font-size: 40px;
+  line-height: 1.45;
+}
+
+.signup-complete > p,
+.withdraw-panel > p {
+  margin: 16px 0 0;
+  color: #6d747c;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.complete-message {
+  margin-top: 40px;
+  padding: 28px;
+  border-radius: 8px;
+  background: #f7f7f7;
+  color: #464c53;
+  line-height: 1.7;
+}
+
+.withdraw-panel {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.withdraw-password {
+  max-width: 360px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 16px;
+  margin: 40px auto 0;
+  text-align: left;
+}
+
+.withdraw-password label {
+  font-weight: 700;
+}
+
+/* 사이트맵·약관 */
+.sitemap-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+.sitemap-row {
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  overflow: hidden;
+  border: 1px solid #cdd1d5;
+  border-radius: 8px;
+}
+
+.sitemap-row h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 20px;
+  background: #ff8300;
+  color: #fff;
+  font-size: 19px;
+}
+
+.sitemap-row ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 12px 24px;
+  margin: 0;
+  padding: 20px 32px;
+  list-style: none;
+}
+
+.sitemap-row a {
+  position: relative;
+  display: block;
+  padding-left: 14px;
+  color: #464c53;
+}
+
+.sitemap-row a::before {
+  content: "";
+  position: absolute;
+  top: .68em;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #464c53;
+}
+
+.terms-content {
+  max-width: 1200px;
+  margin-top: 48px;
+  color: #464c53;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.terms-content > section {
+  margin-top: 56px;
+}
+
+.terms-content > section:first-child {
+  margin-top: 0;
+}
+
+.terms-content h2 {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #2d2d2d;
+  color: #1e2124;
+  font-size: 25px;
+}
+
+.terms-article + .terms-article {
+  margin-top: 28px;
+}
+
+.terms-article h3 {
+  margin: 0 0 8px;
+  color: #1e2124;
+  font-size: 17px;
+}
+
+.terms-article p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+/* 팝업 */
+.account-modal[hidden] {
+  display: none;
+}
+
+.account-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.account-modal__dim {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  background: rgb(0 0 0 / 72%);
+}
+
+.account-modal__dialog {
+  position: relative;
+  z-index: 1;
+  width: min(720px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  padding: 32px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgb(0 0 0 / 30%);
+}
+
+.account-modal__dialog--small {
+  width: min(400px, 100%);
+}
+
+.account-modal__head {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.account-modal__head h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.account-modal__close {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.account-modal__close img {
+  width: 20px;
+  height: 20px;
+}
+
+.agency-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.radio-control {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid #cdd1d5;
+  border-radius: 6px;
+}
+
+.radio-control:has(input:checked) {
+  border-color: #ff8300;
+  background: #fff7ef;
+}
+
+.agency-table {
+  width: 100%;
+  margin-top: 16px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.agency-table th,
+.agency-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--portal-table-line, #cdd1d5);
+  color: var(--portal-table-body-text, #464c53);
+  text-align: left;
+}
+
+.agency-table thead {
+  background: var(--portal-table-header-bg, #f0f0f0);
+  color: var(--portal-table-header-text, #1d1d1d);
+}
+
+.agency-table thead th {
+  background: var(--portal-table-header-bg, #f0f0f0);
+  color: var(--portal-table-header-text, #1d1d1d);
+}
+
+.modal-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.modal-pagination button {
+  min-width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+}
+
+.modal-pagination button.is-active {
+  background: #ff8300;
+  color: #fff;
+}
+
+body.has-account-modal {
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .account-main {
+    width: min(100% - 40px, 760px);
+    padding-top: 36px;
+  }
+
+  .account-title-row {
+    display: block;
+  }
+
+  .signup-steps {
+    width: 100%;
+    margin-top: 32px;
+  }
+
+  .login-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .login-form {
+    padding-right: 0;
+    padding-bottom: 40px;
+    border-right: 0;
+    border-bottom: 1px solid #cdd1d5;
+  }
+
+  .sitemap-row {
+    grid-template-columns: 160px 1fr;
+  }
+
+  .sitemap-row ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .account-main {
+    width: calc(100% - 32px);
+    padding: 28px 0 80px;
+  }
+
+  .account-title-row h1,
+  .account-main > h1,
+  .signup-complete h2,
+  .withdraw-panel h2 {
+    font-size: 30px;
+  }
+
+  .account-divider {
+    margin: 28px 0 40px;
+  }
+
+  .signup-step small {
+    display: none;
+  }
+
+  .agreement-card,
+  .account-modal__dialog {
+    padding: 20px;
+  }
+
+  .email-fields {
+    grid-template-columns: 1fr auto 1fr;
+  }
+
+  .email-fields .account-select {
+    grid-column: 1 / -1;
+  }
+
+  .sitemap-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sitemap-row h2 {
+    justify-content: flex-start;
+  }
+
+  .sitemap-row ul {
+    grid-template-columns: 1fr;
+    padding: 18px 20px;
+  }
+
+  .withdraw-password {
+    grid-template-columns: 1fr;
+  }
+
+  .account-actions {
+    flex-wrap: wrap;
+  }
+}

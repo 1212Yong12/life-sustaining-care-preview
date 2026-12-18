@@ -1,0 +1,103 @@
+/* Figma 625:10360, 625:10006, 625:10426, 625:10524: Korean introduction banners.
+   Decoration and icons use the original exported SVGs. Section spacing is
+   still owned by information-content-spacing.css. */
+:is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero {
+  container: info-intro / inline-size;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 320px;
+  padding: 40px;
+  gap: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  color: #fff;
+  background-color: #006072;
+  background-image: url('../images/information/system/intro-wave-623.svg'), url('../images/information/system/intro-orbit-inner-623.svg'), url('../images/information/system/intro-orbit-middle-623.svg'), url('../images/information/system/intro-orbit-outer-623.svg');
+  background-repeat: no-repeat;
+  background-size: 279px 110px, 226px 226px, 386px 386px, 520px 520px;
+  background-position: right -12px top 35px, right -70px top -107px, right -150px top -187px, right -217px top -254px;
+}
+
+:is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero::after { content: none; }
+
+.info-intro-hero__copy {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-intro-hero__heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+}
+
+.info-intro-hero__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+}
+
+.info-intro-hero__icon img { display: block; max-width: 100%; object-fit: contain; }
+.info-intro-hero__icon--medical img { transform: scaleX(-1); margin-left: 2px; }
+.info-intro-hero__icon--safe img { transform: scaleX(-1); }
+
+:is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero h2 {
+  min-width: 0;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 48px;
+  letter-spacing: 1px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+:is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero h2 :is(em, span) { color: inherit; font-style: normal; }
+
+:is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero p {
+  width: auto;
+  max-width: 622px;
+  margin: 0 0 0 64px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.information-page.advance-directive-page .info-intro-hero p { max-width: 392px; }
+.information-page.treatment-plan-page .info-intro-hero p { max-width: 407px; }
+.information-page.agency-introduction-page .info-intro-hero p { max-width: 498px; }
+
+@container info-intro (max-width: 700px) {
+  .info-intro-hero p br { display: none; }
+}
+
+@media (width < 760px) {
+  :is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero {
+    min-height: 0;
+    padding: 32px 20px;
+    background-position: right -115px top 25px, right -170px top -107px, right -250px top -187px, right -317px top -254px;
+  }
+
+  .info-intro-hero__heading { gap: 12px; }
+  .info-intro-hero__icon { width: 36px; height: 36px; flex-basis: 36px; }
+  .info-intro-hero__icon img { max-width: 90%; max-height: 90%; }
+  :is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero h2 { font-size: 25px; line-height: 37.5px; letter-spacing: 0; }
+  :is(.information-page .info-content, .english-page .en-policy-content, .page-agency .subpage-content) .info-intro-hero p { margin-left: 48px; }
+}
