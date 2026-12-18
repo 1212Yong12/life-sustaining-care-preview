@@ -1,0 +1,739 @@
+/*
+ * KRDS Select / Select_text common guide
+ * Figma: Dx6Fb6BPQe5qwdb676KO30 / 174:101082
+ * Select: 174:101634, Select_text: 174:101765
+ */
+:root {
+  --krds-select-text: #1e2124;
+  --krds-select-subtle: #464c53;
+  --krds-select-placeholder: #8a949e;
+  --krds-select-border: #58616a;
+  --krds-select-focus: #256ef4;
+  --krds-select-error: #de3412;
+  --krds-select-disabled-border: #b1b8be;
+  --krds-select-disabled-bg: #cdd1d5;
+  --krds-select-disabled-text: #6d7882;
+  --krds-select-hover: #eef2f7;
+  --krds-select-pressed: #d6e0eb;
+  --krds-select-selected: #eef2f7;
+  --krds-select-selected-text: #052b57;
+  --krds-select-menu-border: #cdd1d5;
+  --krds-select-arrow-large: url("../images/admin/select/arrow-large.svg");
+  --krds-select-arrow-medium: url("../images/admin/select/arrow-medium.svg");
+  --krds-select-arrow-small: url("../images/admin/select/arrow-small.svg");
+}
+
+/* Native select --------------------------------------------------------- */
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select),
+.classroom-app select:not(.krds-calendar__select) {
+  --krds-select-height: 48px;
+  --krds-select-radius: 6px;
+  --krds-select-font-size: 17px;
+  --krds-select-arrow: var(--krds-select-arrow-medium);
+  --krds-select-arrow-size: 20px;
+  --krds-select-padding-right: 52px;
+  min-width: 0;
+  height: var(--krds-select-height);
+  margin: 0;
+  padding: 0 var(--krds-select-padding-right) 0 16px;
+  border: 1px solid var(--krds-select-border);
+  border-radius: var(--krds-select-radius);
+  appearance: none;
+  color: var(--krds-select-text);
+  background-color: #fff;
+  background-image: var(--krds-select-arrow);
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: var(--krds-select-arrow-size) var(--krds-select-arrow-size);
+  font-family: PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  font-size: var(--krds-select-font-size);
+  font-weight: 400;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  outline: 0;
+  cursor: pointer;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select):hover,
+.classroom-app select:not(.krds-calendar__select):hover {
+  border-color: var(--krds-select-text);
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select):is(:focus, :focus-visible, .is-focused),
+.classroom-app select:not(.krds-calendar__select):is(:focus, :focus-visible, .is-focused) {
+  padding-right: calc(var(--krds-select-padding-right) - 1px);
+  padding-left: 15px;
+  border: 2px solid var(--krds-select-focus);
+  background-position: right 15px center;
+  outline: 0;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select):is([aria-invalid="true"], .is-error),
+.classroom-app select:not(.krds-calendar__select):is([aria-invalid="true"], .is-error) {
+  padding-right: calc(var(--krds-select-padding-right) - 1px);
+  padding-left: 15px;
+  border: 2px solid var(--krds-select-error);
+  color: var(--krds-select-subtle);
+  background-position: right 15px center;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select):is(:disabled, .is-disabled, .is-view),
+.classroom-app select:not(.krds-calendar__select):is(:disabled, .is-disabled, .is-view) {
+  padding: 0 var(--krds-select-padding-right) 0 16px;
+  border: 1px solid var(--krds-select-disabled-border);
+  color: var(--krds-select-disabled-text);
+  background-color: var(--krds-select-disabled-bg);
+  background-position: right 16px center;
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select):is(.is-completed, .is-view),
+.classroom-app select:not(.krds-calendar__select):is(.is-completed, .is-view) {
+  color: var(--krds-select-subtle);
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select):is(.is-placeholder, :required:invalid),
+.classroom-app select:not(.krds-calendar__select):is(.is-placeholder, :required:invalid) {
+  color: var(--krds-select-placeholder);
+}
+
+/* Explicit large size: 56px / 19px / 24px icon. */
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select.krds-control--large:not(.krds-calendar__select),
+.classroom-app select.krds-control--large:not(.krds-calendar__select) {
+  --krds-select-height: 56px;
+  --krds-select-radius: 8px;
+  --krds-select-font-size: 19px;
+  --krds-select-arrow: var(--krds-select-arrow-large);
+  --krds-select-arrow-size: 24px;
+  --krds-select-padding-right: 56px;
+}
+
+/* Explicit or toolbar small size: 40px / 15px / 16px icon. */
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select.krds-control--small:not(.krds-calendar__select),
+:is(body[data-static-page], body.subpage-body) :is(.list-toolbar, .table-toolbar, .result-head, .table-actions, .stats-table-toolbar) select:not(.krds-calendar__select),
+body.information-page :is(.info-board-filter, .table-toolbar, .result-head) select:not(.krds-calendar__select),
+.classroom-app :is(.table-toolbar, .table-actions) select:not(.krds-calendar__select),
+.classroom-app select.count-select:not(.krds-calendar__select) {
+  --krds-select-height: 40px;
+  --krds-select-radius: 6px;
+  --krds-select-font-size: 15px;
+  --krds-select-arrow: var(--krds-select-arrow-small);
+  --krds-select-arrow-size: 16px;
+  --krds-select-padding-right: 48px;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select) option,
+.classroom-app select:not(.krds-calendar__select) option {
+  min-height: 40px;
+  padding: 8px;
+  color: var(--krds-select-text);
+  background: #fff;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) select:not(.krds-calendar__select) option:checked,
+.classroom-app select:not(.krds-calendar__select) option:checked {
+  color: var(--krds-select-selected-text);
+  background: var(--krds-select-selected);
+}
+
+/* Custom select listbox: exact open-state surface from the guide. -------- */
+.krds-native-select {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.krds-dropdown {
+  --krds-dropdown-height: 48px;
+  --krds-dropdown-radius: 6px;
+  --krds-dropdown-font-size: 17px;
+  --krds-dropdown-arrow: var(--krds-select-arrow-medium);
+  --krds-dropdown-arrow-size: 20px;
+  --krds-dropdown-option-height: 46px;
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  font-family: PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+}
+
+.krds-dropdown--large {
+  --krds-dropdown-height: 56px;
+  --krds-dropdown-radius: 8px;
+  --krds-dropdown-font-size: 19px;
+  --krds-dropdown-arrow: var(--krds-select-arrow-large);
+  --krds-dropdown-arrow-size: 24px;
+  --krds-dropdown-option-height: 49px;
+}
+
+.krds-dropdown--small {
+  --krds-dropdown-height: 40px;
+  --krds-dropdown-radius: 6px;
+  --krds-dropdown-font-size: 15px;
+  --krds-dropdown-arrow: var(--krds-select-arrow-small);
+  --krds-dropdown-arrow-size: 16px;
+  --krds-dropdown-option-height: 43px;
+}
+
+/* 목록 개수: 15px 문구와 좌우 여백·화살표를 한 줄에 수용한다. */
+.krds-dropdown.krds-dropdown--count {
+  min-width: 150px;
+  flex-shrink: 0;
+}
+
+.krds-dropdown__trigger {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  width: 100%;
+  height: var(--krds-dropdown-height);
+  align-items: center;
+  padding: 0 calc(16px + var(--krds-dropdown-arrow-size) + 16px) 0 16px;
+  border: 1px solid var(--krds-select-border);
+  border-radius: var(--krds-dropdown-radius);
+  color: var(--krds-select-text);
+  background: #fff;
+  background-position: right 16px center;
+  font: 400 var(--krds-dropdown-font-size)/1.5 PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  text-align: left;
+  white-space: nowrap;
+  outline: 0;
+  cursor: pointer;
+}
+
+/* Keep the label upright and the arrow inset unchanged as the list opens. */
+.krds-dropdown__trigger::after {
+  position: absolute;
+  inset: 0;
+  background-image: var(--krds-dropdown-arrow);
+  background-repeat: no-repeat;
+  background-position: inherit;
+  background-size: var(--krds-dropdown-arrow-size) var(--krds-dropdown-arrow-size);
+  content: "";
+  pointer-events: none;
+  transform: scaleY(1);
+  transition: transform .15s ease;
+}
+
+.krds-dropdown.is-open > .krds-dropdown__trigger::after,
+.krds-dropdown__trigger[aria-expanded="true"]::after {
+  transform: scaleY(-1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .krds-dropdown__trigger::after {
+    transition: none;
+  }
+}
+
+/* 선택값/옵션은 한 줄이 기본. 긴 문구는 화살표를 침범하지 않고 말줄임. */
+.krds-dropdown__label,
+.krds-dropdown__option-label,
+.krds-text-select__option-label {
+  display: block;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.krds-dropdown__trigger:hover {
+  border-color: var(--krds-select-text);
+}
+
+.krds-dropdown__trigger:focus-visible,
+.krds-dropdown.is-open .krds-dropdown__trigger {
+  padding-right: calc(15px + var(--krds-dropdown-arrow-size) + 16px);
+  padding-left: 15px;
+  border: 2px solid var(--krds-select-focus);
+  background-position: right 15px center;
+}
+
+.krds-dropdown.is-placeholder .krds-dropdown__trigger {
+  color: var(--krds-select-placeholder);
+}
+
+.krds-dropdown.is-completed .krds-dropdown__trigger,
+.krds-dropdown.is-error .krds-dropdown__trigger,
+.krds-dropdown.is-view .krds-dropdown__trigger {
+  color: var(--krds-select-subtle);
+}
+
+.krds-dropdown.is-error .krds-dropdown__trigger {
+  border: 2px solid var(--krds-select-error);
+}
+
+.krds-dropdown:is(.is-disabled, .is-view) .krds-dropdown__trigger,
+.krds-dropdown__trigger:disabled {
+  border-color: var(--krds-select-disabled-border);
+  color: var(--krds-select-disabled-text);
+  background-color: var(--krds-select-disabled-bg);
+  cursor: not-allowed;
+}
+
+.krds-dropdown__menu {
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 0;
+  z-index: 2500;
+  display: flex;
+  width: 100%;
+  min-width: 140px;
+  max-height: min(320px, 50vh);
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 8px;
+  border: 1px solid var(--krds-select-menu-border);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 0 2px rgba(0, 0, 0, .05), 0 4px 8px rgba(0, 0, 0, .08);
+}
+
+.krds-dropdown__menu[hidden] {
+  display: none;
+}
+
+.krds-dropdown__option {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: var(--krds-dropdown-option-height);
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--krds-select-text);
+  background: transparent;
+  font: 400 var(--krds-dropdown-font-size)/1.5 PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  text-align: left;
+  outline: 0;
+  cursor: pointer;
+}
+
+.krds-dropdown__option:is(:hover, :focus-visible, .is-hover) {
+  background: var(--krds-select-hover);
+}
+
+.krds-dropdown__option:is(:active, .is-pressed) {
+  background: var(--krds-select-pressed);
+}
+
+.krds-dropdown__option:is([aria-selected="true"], .is-selected) {
+  color: var(--krds-select-selected-text);
+  background: var(--krds-select-selected);
+}
+
+.krds-dropdown__option:is([aria-selected="true"], .is-selected)::before {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  background: url("../images/admin/select/check-medium.svg") no-repeat center / 16px 16px;
+  content: "";
+}
+
+.krds-dropdown--large .krds-dropdown__option:is([aria-selected="true"], .is-selected)::before {
+  width: 20px;
+  height: 20px;
+  flex-basis: 20px;
+  background-image: url("../images/admin/select/check-large.svg");
+  background-size: 20px 20px;
+}
+
+.krds-dropdown--small .krds-dropdown__option:is([aria-selected="true"], .is-selected)::before {
+  width: 12px;
+  height: 12px;
+  flex-basis: 12px;
+  background-image: url("../images/admin/select/check-small.svg");
+  background-size: 12px 12px;
+}
+
+.krds-dropdown__option:is(:disabled, [aria-disabled="true"]) {
+  color: var(--krds-select-disabled-text);
+  background: transparent;
+  cursor: not-allowed;
+}
+
+/* Keep portal-level generic button rules from changing the select guide. */
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown > .krds-dropdown__trigger,
+.classroom-app .krds-dropdown > .krds-dropdown__trigger {
+  display: flex;
+  width: 100%;
+  height: var(--krds-dropdown-height);
+  align-items: center;
+  padding: 0 calc(16px + var(--krds-dropdown-arrow-size) + 16px) 0 16px;
+  border: 1px solid var(--krds-select-border);
+  border-radius: var(--krds-dropdown-radius);
+  color: var(--krds-select-text);
+  background: #fff;
+  background-position: right 16px center;
+  font: 400 var(--krds-dropdown-font-size)/1.5 PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  text-align: left;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown > .krds-dropdown__trigger:hover,
+.classroom-app .krds-dropdown > .krds-dropdown__trigger:hover {
+  border-color: var(--krds-select-text);
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown:is(.is-open, .is-error) > .krds-dropdown__trigger,
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown > .krds-dropdown__trigger:focus-visible,
+.classroom-app .krds-dropdown:is(.is-open, .is-error) > .krds-dropdown__trigger,
+.classroom-app .krds-dropdown > .krds-dropdown__trigger:focus-visible {
+  padding-right: calc(15px + var(--krds-dropdown-arrow-size) + 16px);
+  padding-left: 15px;
+  border: 2px solid var(--krds-select-focus);
+  background-position: right 15px center;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown.is-error > .krds-dropdown__trigger,
+.classroom-app .krds-dropdown.is-error > .krds-dropdown__trigger {
+  border-color: var(--krds-select-error);
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown__menu > .krds-dropdown__option,
+.classroom-app .krds-dropdown__menu > .krds-dropdown__option {
+  display: flex;
+  width: 100%;
+  height: auto;
+  min-height: var(--krds-dropdown-option-height);
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--krds-select-text);
+  background: transparent;
+  font: 400 var(--krds-dropdown-font-size)/1.5 PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  text-align: left;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown__menu > .krds-dropdown__option:is(:hover, :focus-visible),
+.classroom-app .krds-dropdown__menu > .krds-dropdown__option:is(:hover, :focus-visible) {
+  border: 0;
+  background: var(--krds-select-hover);
+  outline: 0;
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown__menu > .krds-dropdown__option:active,
+.classroom-app .krds-dropdown__menu > .krds-dropdown__option:active {
+  background: var(--krds-select-pressed);
+}
+
+:is(
+  body[data-static-page],
+  body.subpage-body,
+  body.information-page,
+  body.information-popup-page,
+  body.account-body
+) .krds-dropdown__menu > .krds-dropdown__option[aria-selected="true"],
+.classroom-app .krds-dropdown__menu > .krds-dropdown__option[aria-selected="true"] {
+  color: var(--krds-select-selected-text);
+  background: var(--krds-select-selected);
+}
+
+/* Select_text ----------------------------------------------------------- */
+.krds-text-select {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+}
+
+.krds-text-select__trigger {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  gap: 2px;
+  padding: 0 4px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: var(--krds-select-text);
+  background: transparent;
+  font: 400 17px/1.5 PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.krds-text-select__trigger:hover {
+  border-color: transparent;
+  background: var(--krds-select-hover);
+}
+
+.krds-text-select__trigger[aria-expanded="true"] {
+  border-color: transparent;
+  background: var(--krds-select-pressed);
+}
+
+.krds-text-select__trigger:focus-visible {
+  border-color: transparent;
+  outline: 2px solid var(--krds-select-focus);
+  outline-offset: 2px;
+}
+
+.krds-text-select__trigger img.krds-text-select__arrow {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  transition: transform .15s ease;
+}
+
+.krds-text-select__trigger[aria-expanded="true"] img.krds-text-select__arrow {
+  transform: rotate(180deg);
+}
+
+.krds-text-select--large .krds-text-select__trigger {
+  min-height: 36px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.krds-text-select--large .krds-text-select__trigger img.krds-text-select__arrow {
+  width: 24px;
+  height: 24px;
+  flex-basis: 24px;
+}
+
+.krds-text-select--small .krds-text-select__trigger,
+.utility .krds-text-select__trigger,
+.utility-links .krds-text-select__trigger {
+  min-height: 23px;
+  padding: 0 2px;
+  font-size: 15px;
+}
+
+.krds-text-select--small .krds-text-select__trigger img.krds-text-select__arrow,
+.utility .krds-text-select__trigger img.krds-text-select__arrow,
+.utility-links .krds-text-select__trigger img.krds-text-select__arrow {
+  width: 16px;
+  height: 16px;
+  flex-basis: 16px;
+}
+
+.information-page .utility .krds-text-select__trigger:is(:hover, :focus-visible),
+.subpage-body .utility-links .krds-text-select__trigger:is(:hover, :focus-visible) {
+  border-color: transparent;
+}
+
+body.information-page .utility .krds-text-select__trigger[aria-expanded="true"] {
+  border-color: transparent;
+  background: var(--krds-select-pressed);
+}
+
+.krds-text-select__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 2500;
+  display: grid;
+  width: 160px;
+  min-width: 140px;
+  max-width: min(280px, calc(100vw - 32px));
+  padding: 8px;
+  border: 1px solid var(--krds-select-menu-border);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 0 2px rgba(0, 0, 0, .05), 0 4px 8px rgba(0, 0, 0, .08);
+}
+
+.krds-text-select__menu[hidden] {
+  display: none;
+}
+
+.krds-text-select__option {
+  display: flex;
+  width: 100%;
+  min-height: 42px;
+  align-items: center;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  color: var(--krds-select-text);
+  background: transparent;
+  font: 400 17px/1.5 PretendardGOV, "Pretendard GOV", Pretendard, "Noto Sans KR", sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+
+.krds-text-select--large .krds-text-select__option {
+  min-height: 45px;
+  font-size: 19px;
+}
+
+.krds-text-select--small .krds-text-select__option,
+.utility .krds-text-select__option,
+.utility-links .krds-text-select__option {
+  min-height: 39px;
+  font-size: 15px;
+}
+
+body.information-page .utility .krds-text-select__option {
+  display: flex;
+  width: 100%;
+  height: auto;
+  min-height: 39px;
+  align-items: center;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  text-align: left;
+}
+
+body.information-page .utility .krds-text-select__option:is(:hover, :focus-visible) {
+  border: 0;
+  background: var(--krds-select-hover);
+}
+
+body.information-page .utility .krds-text-select__option:active {
+  background: var(--krds-select-pressed);
+}
+
+body.information-page .utility .krds-text-select__option[aria-selected="true"] {
+  color: var(--krds-select-selected-text);
+  background: var(--krds-select-selected);
+}
+
+.krds-text-select__option:is(:hover, :focus-visible) {
+  background: var(--krds-select-hover);
+  outline: 0;
+}
+
+.krds-text-select__option:active {
+  background: var(--krds-select-pressed);
+}
+
+.krds-text-select__option[aria-selected="true"] {
+  color: var(--krds-select-selected-text);
+  background: var(--krds-select-selected);
+}
+
+@media (width < 760px) {
+  .krds-text-select__menu {
+    right: auto;
+    left: 0;
+  }
+}

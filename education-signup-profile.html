@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script><meta name="description" content="교육포털 회원정보입력"><title>회원정보입력 | 교육포털</title>
+  <link rel="stylesheet" href="assets/css/reset.css"><link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6"><link rel="stylesheet" href="assets/css/layout.css?v=20260831-info-utility2"><link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/education-table-guide.css?v=20260914-table-head1">
+  <link rel="stylesheet" href="assets/css/portal-footer.css?v=20260917-footer-pc2"><link rel="stylesheet" href="assets/css/education-account.css?v=20260916-breakpoints1">
+
+  <link rel="stylesheet" href="assets/css/education-all-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/education-signup.css?v=20260914-signup3">
+  <link rel="stylesheet" href="assets/css/portal-mobile.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/education-mobile-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+  <link rel="stylesheet" href="assets/css/portal-tablet.css?v=20260916-tabs1">
+</head>
+<body data-portal-table-policy class="account-body education-signup-page">
+  <main id="main-content" class="account-main signup-main">
+    <p class="account-breadcrumb"><a href="education-portal.html">홈</a><span>회원가입</span></p>
+    <div class="account-title-row"><h1>회원가입</h1><ol class="signup-steps" aria-label="회원가입 진행 단계">
+        <li class="signup-step is-complete">
+          <span class="signup-step__track" aria-hidden="true"><img class="signup-step__dot" src="assets/images/education/recovery/completed.svg" width="20" height="20" alt=""><img class="signup-step__line" src="assets/images/education/signup/line-completed.svg" width="280" height="16" alt=""></span>
+          <small>1단계<span class="sr-only"> 완료</span></small><strong>약관동의</strong>
+        </li>
+        <li class="signup-step is-current" aria-current="step">
+          <span class="signup-step__track" aria-hidden="true"><span class="signup-step__dot"></span><img class="signup-step__line" src="assets/images/education/signup/line-current.svg" width="280" height="20" alt=""></span>
+          <small>2단계</small><strong>회원정보입력</strong>
+        </li>
+        <li class="signup-step is-pending">
+          <span class="signup-step__track" aria-hidden="true"><span class="signup-step__dot"></span></span>
+          <small>3단계</small><strong>가입완료</strong>
+        </li>
+      </ol></div>
+    <form class="profile-form" data-account-form="profile" data-signup-preview="profile" action="education-signup-complete.html" method="post">
+      <div class="signup-profile-panel">
+      <div class="account-field"><label for="signup-id">아이디</label><p class="account-help">중복확인을 꼭 해주세요.</p><div class="input-with-button"><input id="signup-id" class="account-input" name="userId" autocomplete="username" placeholder="입력해주세요." required><button class="account-button account-button--small" type="button" data-open-modal="id-check-modal">중복확인</button></div></div>
+      <div class="account-field"><label for="signup-password">비밀번호</label><p class="account-help">영문 대소문자, 숫자 및 특수문자 중 3가지를 조합하여 8~15자리, 2가지를 조합하여 10~15자리로 만들어주세요.</p><input id="signup-password" class="account-input" name="password" type="password" autocomplete="new-password" placeholder="입력해주세요." required></div>
+      <div class="account-field"><label for="signup-password-confirm">비밀번호 재확인</label><p class="account-help">동일한 비밀번호를 한번 더 입력해주세요.</p><input id="signup-password-confirm" class="account-input" name="passwordConfirm" type="password" autocomplete="new-password" placeholder="입력해주세요." required></div>
+      <div class="account-field"><label for="signup-name">성명</label><p class="account-help">실명으로 띄어쓰기 없이 입력해주세요.</p><input id="signup-name" class="account-input" name="name" autocomplete="name" placeholder="입력해주세요." required></div>
+      <div class="account-field"><label for="signup-phone">전화번호</label><p class="account-help">띄어쓰기 없이 숫자만 입력해주세요.</p><input id="signup-phone" class="account-input" name="phone" inputmode="numeric" autocomplete="tel" placeholder="입력해주세요." required></div>
+      <div class="account-field"><span class="account-label">이메일</span><div class="email-fields"><input class="account-input" name="emailLocal" aria-label="이메일 아이디" placeholder="입력해주세요." required><span>@</span><input class="account-input" name="emailDomain" aria-label="이메일 도메인" placeholder="입력해주세요." required><select class="account-select krds-native-select" aria-label="이메일 도메인 선택" data-email-domain><option value="">선택해주세요.</option><option value="naver.com">naver.com</option><option value="gmail.com">gmail.com</option><option value="direct">직접입력</option></select></div></div>
+      <div class="account-field"><label for="signup-agency">기관명</label><div class="input-with-button"><input id="signup-agency" class="account-input" name="agency" placeholder="입력해주세요." readonly required><button class="account-button account-button--small" type="button" data-open-modal="agency-search-modal">기관검색</button></div></div>
+      </div><p class="account-help" data-account-message aria-live="polite"></p><div class="account-actions"><button class="account-button account-button--primary" type="submit">회원가입</button></div>
+    </form>
+  </main>
+  <section id="id-check-modal" class="account-modal" hidden aria-labelledby="id-check-title" role="dialog" aria-modal="true"><button class="account-modal__dim" type="button" data-close-modal aria-label="닫기"></button><div class="account-modal__dialog account-modal__dialog--small"><div class="account-modal__head"><h2 id="id-check-title">아이디 중복체크</h2><button class="account-modal__close" type="button" data-close-modal aria-label="닫기"><img src="assets/images/education/popup-close.svg" width="20" height="20" alt=""></button></div><div class="input-with-button"><input class="account-input" data-id-check-input placeholder="입력해주세요." aria-label="확인할 아이디"><button class="account-button account-button--small" type="button" data-id-check>중복확인</button></div><p class="account-help" data-id-check-message aria-live="polite"></p><div class="account-actions"><button class="account-button" type="button" data-close-modal>취소</button><button class="account-button account-button--primary" type="button" data-confirm-id>확인</button></div></div></section>
+  <section id="agency-search-modal" class="account-modal" hidden aria-labelledby="agency-search-title" role="dialog" aria-modal="true"><button class="account-modal__dim" type="button" data-close-modal aria-label="닫기"></button><div class="account-modal__dialog"><div class="account-modal__head"><h2 id="agency-search-title">소속기관 검색</h2><button class="account-modal__close" type="button" data-close-modal aria-label="닫기"><img src="assets/images/education/popup-close.svg" width="20" height="20" alt=""></button></div><div class="agency-types"><label class="radio-control"><input type="radio" name="agencyType" checked> 의료기관</label><label class="radio-control"><input type="radio" name="agencyType"> 사전연명의료의향서 등록기관</label><label class="radio-control"><input type="radio" name="agencyType"> 기타(직접입력)</label><label class="radio-control"><input type="radio" name="agencyType"> 소속없음</label></div><input class="account-input" type="search" data-agency-search placeholder="구체적인 명칭을 입력하여 검색해 주세요." aria-label="기관 검색"><table class="agency-table"><thead><tr><th>NO</th><th>도로명 주소</th><th>우편번호</th></tr></thead><tbody data-agency-results><tr tabindex="0" data-agency-name="(의)열린의료대잔 강남열린의원"><td>01</td><td><strong>(의)열린의료대잔 강남열린의원</strong><br>서울특별시 강남구 언주로 123</td><td>06898</td></tr><tr tabindex="0" data-agency-name="강남 더 뷰티 성형 외과의원"><td>02</td><td><strong>강남 더 뷰티 성형 외과의원</strong><br>세종특별자치시 한누리대로 169</td><td>06898</td></tr><tr tabindex="0" data-agency-name="강남 리쥬엘의원"><td>03</td><td><strong>강남 리쥬엘의원</strong><br>서울특별시 서초구 강남대로 403</td><td>06898</td></tr><tr tabindex="0" data-agency-name="강남 스마일 치과의원"><td>04</td><td><strong>강남 스마일 치과의원</strong><br>강원특별자치도 철원군 동송읍 금학로</td><td>06898</td></tr></tbody></table><nav class="modal-pagination" aria-label="검색결과 페이지"><button type="button">‹ 이전</button><button class="is-active" type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">다음 ›</button></nav><div class="account-actions"><button class="account-button" type="button" data-close-modal>취소</button><button class="account-button account-button--primary" type="button" data-confirm-agency>확인</button></div></div></section>
+  <script src="assets/js/education-gnb.js?v=20260916-device1"></script><script src="assets/js/education-subpage.js?v=20260913-footer1"></script><script src="assets/js/education-account.js?v=20260916-audit1"></script>
+  <script src="assets/js/portal-footer.js?v=20260917-footer-pc2" data-portal="education" defer></script>
+  <script src="assets/js/education-signup.js?v=20260914-signup1" defer></script>
+  <script src="assets/js/education-all-menu.js?v=20260916-device1" defer></script>
+  <script src="assets/js/education-home-mobile.js?v=20260916-device1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

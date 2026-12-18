@@ -1,0 +1,19 @@
+/* 요건 — Figma 449:6848. Card geometry is shared with the existing illustration cards. */
+.withhold-requirements-page .info-subpage-shell {
+  min-height: 0;
+}
+
+.withhold-requirements-page .info-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.withhold-requirements-page .system-requirements-title {
+  margin: 0 0 24px;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+}

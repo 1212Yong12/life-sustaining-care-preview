@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="나의 사전연명의료의향서 조회를 위한 본인인증 안내 팝업">
+  <title>나의 사전연명의료의향서 조회하기</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/information-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-directive-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="information-popup-page directive-popup-page">
+  <article class="info-popup-frame" aria-labelledby="popup-title">
+    <header class="info-popup-header"><h1 id="popup-title">나의 사전연명의료의향서 조회</h1></header>
+    <div class="info-popup-body">
+      <section aria-labelledby="privacy-title">
+        <h2 id="privacy-title" class="popup-heading">개인정보 이용에 관한 안내</h2>
+        <ul class="popup-copy-list">
+          <li>국립연명의료관리기관은 사전연명의료의향서 조회 서비스 제공을 위해 아래와 같이 개인정보를 이용하고자 합니다.</li>
+          <li>이용근거 : 「개인정보 보호법」 제15조 제1항 제2호(법령상 의무 준수), 제24조의2(주민등록번호 처리의 제한), 「연명의료결정법」 제31조(민감정보 및 고유식별정보의 처리), 「연명의료결정법 시행규칙」 제8조(사전연명의료의향서)</li>
+        </ul>
+      </section>
+      <div class="popup-table-wrap">
+        <table class="popup-table directive-privacy-table"><caption class="sr-only">개인정보 이용 항목</caption><thead><tr><th scope="col">항목(필수)</th><th scope="col">목적</th><th scope="col">보유기간</th></tr></thead><tbody><tr><td>성명, 주민등록번호</td><td>사전연명의료의향서<br>조회를 위한 본인 확인</td><td>조회 후 즉시 파기</td></tr></tbody></table>
+      </div>
+      <div class="popup-auth-list" aria-label="본인인증 방법 선택 (화면 시연)">
+        <a class="popup-auth-card" href="information-popup-identity-check.html" title="실명인증 화면 시연 (실제 인증 아님)" ><img src="assets/images/information/popups/popup-phone.svg" width="40" height="40" alt=""><strong>휴대폰인증</strong><img src="assets/images/information/popups/popup-shortcut.svg" width="24" height="24" alt=""></a>
+        <a class="popup-auth-card" href="information-popup-identity-check.html" title="실명인증 화면 시연 (실제 인증 아님)" ><img src="assets/images/information/popups/popup-common-cert.svg" width="40" height="40" alt=""><strong>공동 인증서</strong><img src="assets/images/information/popups/popup-shortcut.svg" width="24" height="24" alt=""></a>
+        <a class="popup-auth-card" href="information-popup-identity-check.html" title="실명인증 화면 시연 (실제 인증 아님)" ><img src="assets/images/information/popups/popup-financial-cert.svg" width="40" height="40" alt=""><strong>금융 인증서</strong><img src="assets/images/information/popups/popup-shortcut.svg" width="24" height="24" alt=""></a>
+      </div>
+      <p class="directive-status" role="status" aria-live="polite" data-demo-status></p>
+    </div>
+  </article>
+  <script src="assets/js/information-directive-popups.js?v=20260913-directive1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

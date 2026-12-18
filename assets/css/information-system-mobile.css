@@ -1,0 +1,66 @@
+/* The six mobile views on Figma page 513:209. Desktop publishing is unchanged. */
+.system-mobile-break { display: none; }
+.system-mobile-lead { display: contents; }
+@media (width < 760px) {
+  .system-mobile-break { display: initial; }
+  .system-background-page .system-background-hero { min-height: 270px; margin-bottom: 48px; padding: 24px 16px; background: #33363d; }
+  .system-background-page .system-background-hero__photo { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 1; mask: none; -webkit-mask: none; }
+  .system-background-page .system-background-hero__photo::after { content: ''; position: absolute; inset: 0; background: rgb(0 0 0 / 40%); }
+  .system-background-page .system-background-hero__photo img { top: 50%; left: calc(50% - 148.43px); width: 751.148px; height: 321.864px; transform: translate(-50%, -50%); object-fit: cover; }
+  .system-background-page .system-background-hero__text { width: 100%; padding: 0; gap: 8px; }
+  .system-background-page .system-background-hero h2 { font-size: 25px; line-height: 1.5; letter-spacing: 0; }
+  .system-background-page .system-background-hero :is(h2, h2 em, p) { color: #fff; }
+  .system-background-page .system-background-hero p { font-size: 15px; line-height: 1.5; }
+  .system-background-page .system-background-hero p br:nth-of-type(-n+2) { display: initial; }
+  .system-background-page .system-mobile-lead { display: block; }
+  .system-background-page .system-background-meaning__copy { font-size: 17px; line-height: 1.5; }
+
+  .system-terms-page .system-definition-list { gap: 8px; }
+  .system-terms-page .system-definition-card__illustration { height: 120px; min-height: 120px; }
+  .system-terms-page .system-definition-card__illustration img { width: 100px; height: 100px; }
+  .system-terms-page .system-definition-card__body { padding: 24px; gap: 8px; font-size: 17px; line-height: 1.5; }
+  .system-terms-page .system-definition-card__body h2 { line-height: 1.5; }
+
+  .system-key-content-page .system-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 24px; overflow: visible; }
+  .system-key-content-page .system-tabs a { display: block; height: auto; min-height: 60px; padding: 0 8px 8px; font-size: 17px; line-height: 1.5; white-space: normal; border-bottom-width: 1px; }
+  .system-key-content-page .system-tabs a.is-active::after { height: 3px; bottom: 0; }
+  :is(.system-key-content-page, .record-access-page) .system-callout { flex-direction: row; align-items: center; gap: 16px; padding: 16px; margin-bottom: 24px; font-size: 15px; line-height: 1.5; }
+  :is(.system-key-content-page, .record-access-page) .system-callout__icon { width: 48px; height: 48px; flex: 0 0 48px; }
+  :is(.system-key-content-page, .record-access-page) .system-callout .system-callout__icon img { width: 36px; height: 36px; }
+  .system-key-content-page #advance-decision .system-bullets { gap: 12px; line-height: 1.5; }
+  .system-key-content-page .system-comparison { margin-top: 48px; }
+  .system-key-content-page .system-comparison .info-table { min-width: 0; }
+  .system-key-content-page .system-comparison .info-table th:first-child { width: 24.39%; }
+  .system-key-content-page .system-comparison .info-table tbody :is(th, td) { padding: 12px; font-size: 15px; line-height: 1.5; }
+  .system-key-content-page .system-comparison .info-table thead th { padding: 8px 12px; }
+  .system-key-content-page .system-definition-list { gap: 8px; }
+  .system-key-content-page .system-definition-card { position: relative; display: block; padding: 16px; border: 1px solid #b1b8be; border-radius: 12px; background: #fff; }
+  .system-key-content-page .system-definition-card__illustration { position: absolute; top: 16px; left: 16px; width: 40px; height: 40px; min-height: 0; border: 0; border-radius: 0; background: transparent; }
+  .system-key-content-page .system-definition-card__illustration img { inset: 0; width: 40px; height: 40px; transform: none; }
+  .system-key-content-page .system-definition-card__body { display: block; padding: 0; border: 0; border-radius: 0; background: transparent; font-size: 17px; line-height: 1.5; }
+  .system-key-content-page .system-definition-card__body h2 { display: flex; align-items: center; min-height: 40px; margin: 0 0 8px; padding-left: 48px; font-size: 19px; line-height: 1.5; }
+
+  .record-access-page .system-content-section h2 { margin-bottom: 16px; font-size: 19px; line-height: 1.5; }
+  .record-access-page .system-bullets { gap: 12px; font-size: 17px; line-height: 1.5; }
+  .record-access-page .system-bullets li { padding-left: 32px; word-break: normal; overflow-wrap: break-word; }
+  .record-access-page .system-bullets li::before { width: 6px; height: 6px; top: 10px; left: 8px; }
+  .record-access-page .system-content-section > strong { margin-top: 48px; font-size: 19px; line-height: 1.5; }
+  .record-access-page .system-external-button { margin: 16px 0 0 32px; padding: 8px 12px; font-size: 15px; font-weight: 400; }
+
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-board-toolbar { align-items: stretch; gap: 8px; margin-bottom: 24px; font-size: 15px; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-board-filter { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-board-filter :is(select, input, .krds-select) { min-width: 0; width: 100%; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .system-board-filter-search { grid-column: 1 / -1; }
+  .information-page .system-board-table { min-width: 0; font-size: 15px; line-height: 1.5; }
+  .information-page .system-board-table :is(th, td) { padding: 12px 8px; overflow-wrap: anywhere; }
+  .information-page .system-board-table thead th { padding: 8px; }
+  .information-page .system-board-table th:nth-child(1) { width: 48px; }
+  .information-page .system-board-table th:nth-child(3), .information-page .system-board-table th:nth-child(4) { width: 56px; }
+  .information-page .system-board-table td:nth-child(2) a { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-pagination { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 24px 8px; margin-top: 32px; overflow: visible; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-pagination > * { min-width: 0; padding: 0; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-pagination > :not(:first-child):not(:last-child) { grid-row: 2; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-pagination > :first-child { grid-row: 1; grid-column: 2 / 4; display: flex; gap: 4px; justify-content: flex-end; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-pagination > :last-child { grid-row: 1; grid-column: 4 / 6; display: flex; gap: 4px; justify-content: flex-start; }
+  .information-page[data-info-page='information-system-legal-resources.html'] .info-pagination > :nth-child(n+7):nth-child(-n+9) { display: none; }
+}

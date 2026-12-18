@@ -1,0 +1,183 @@
+/* 작성 대상 — Figma 452:31195, content 452:31311.
+   Keep shared navigation intact; these overrides only affect this page. */
+.information-page.treatment-plan-target-page .info-subpage-shell {
+  min-height: 0;
+}
+
+.information-page.treatment-plan-target-page .document-page {
+  padding-bottom: 0;
+}
+
+.information-page.treatment-plan-target-page .document-page .info-page-title {
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.information-page.treatment-plan-target-page .document-callout {
+  min-height: 128px;
+  margin-bottom: 40px;
+  padding: 24px 32px;
+  gap: 24px;
+  border-radius: 12px;
+  background: #e6f5f4;
+}
+
+.information-page.treatment-plan-target-page .document-callout__mark {
+  flex: 0 0 80px;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+}
+
+.information-page.treatment-plan-target-page .document-callout__mark img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.information-page.treatment-plan-target-page .document-callout p {
+  flex: 1 1 0;
+  min-width: 0;
+  font-size: 19px;
+  line-height: 29px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.information-page.treatment-plan-target-page .info-table-wrap {
+  border-top: 0;
+  overflow-x: auto;
+}
+
+.information-page.treatment-plan-target-page .info-table-wrap:focus-visible {
+  outline: 2px solid var(--portal-focus-color, #256ef4);
+  outline-offset: 4px;
+}
+
+.information-page.treatment-plan-target-page .document-comparison {
+  min-width: 894px;
+  border: 0;
+}
+
+.information-page.treatment-plan-target-page .document-comparison__label,
+.information-page.treatment-plan-target-page .document-comparison th:first-child {
+  width: 160px;
+}
+
+.information-page.treatment-plan-target-page .document-comparison th,
+.information-page.treatment-plan-target-page .document-comparison td {
+  padding: 12px 16px;
+  border: 0;
+  background: #fff;
+  color: #464c53;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0;
+  text-align: left;
+  vertical-align: middle;
+  word-break: normal;
+  overflow-wrap: break-word;
+  /* Figma uses inside strokes: no extra height added to the table rows. */
+  box-shadow: inset 0 -1px #cdd1d5;
+}
+
+.information-page.treatment-plan-target-page .document-comparison thead th {
+  height: 39px;
+  padding: 8px 16px;
+  background: #f0f0f0;
+  color: #131416;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 23px;
+  box-shadow: inset 0 -1px #c6c6c6;
+}
+
+.information-page.treatment-plan-target-page .document-comparison tbody tr:nth-child(1) {
+  height: 50px;
+}
+
+.information-page.treatment-plan-target-page .document-comparison tbody tr:nth-child(2) {
+  height: 102px;
+}
+
+.information-page.treatment-plan-target-page .document-comparison tbody tr:nth-child(3) {
+  height: 180px;
+}
+
+.information-page.treatment-plan-target-page .document-comparison ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.information-page.treatment-plan-target-page .document-comparison li {
+  position: relative;
+  margin: 0;
+  padding-left: 10px;
+}
+
+.information-page.treatment-plan-target-page .document-comparison li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+}
+
+@media (width < 760px) {
+  .information-page.treatment-plan-target-page .document-callout {
+    min-height: 0;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout__mark {
+    flex-basis: 64px;
+    width: 64px;
+    height: 64px;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout__mark img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout p {
+    font-size: 17px;
+    line-height: 26px;
+  }
+
+  /* Keep the three-column comparison, reserving most of its width for descriptions. */
+  body.information-page.treatment-plan-target-page .document-comparison :is(th, td) {
+    word-break: keep-all !important;
+  }
+
+  body.information-page.treatment-plan-target-page .document-comparison thead th:first-child {
+    width: 80px !important;
+  }
+
+  body.information-page.treatment-plan-target-page .document-comparison thead th {
+    padding: 12px 8px;
+  }
+
+  body.information-page.treatment-plan-target-page .document-comparison tbody :is(th, td) {
+    padding: 16px 8px;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+
+  body.information-page.treatment-plan-target-page .document-comparison tbody th {
+    padding-inline: 6px;
+  }
+
+  body.information-page.treatment-plan-target-page .document-comparison ul {
+    display: grid;
+    gap: 8px;
+  }
+
+  body.information-page.treatment-plan-target-page .document-comparison li br {
+    display: none;
+  }
+}

@@ -1,0 +1,102 @@
+/* Figma 453:33179. Reuse community cards/toolbar; scope video-only geometry here. */
+.information-page.video-library-page .info-subpage-shell {
+  min-height: 0;
+}
+
+.information-page.video-library-page .community-media-card__image {
+  aspect-ratio: 282 / 158;
+}
+
+.information-page.video-library-page .community-media-card h2 {
+  min-height: 26px;
+  color: #2d2d2d;
+}
+
+.information-page.video-library-page .community-media-card h2 a {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.information-page.video-library-page .community-media-card__meta {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.information-page.video-library-page .community-media-card__meta span {
+  display: inline-flex;
+  align-items: center;
+}
+
+.information-page.video-library-page .community-filter > :is(select, .krds-dropdown) {
+  width: 120px;
+  min-width: 120px;
+  flex-shrink: 0;
+}
+
+.information-page.video-library-page .community-filter select {
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.information-page.video-library-page .community-search-field input {
+  background-image: none;
+}
+
+.information-page.video-library-page .community-media-card [aria-disabled="true"] {
+  cursor: default;
+}
+
+.information-page.video-library-page .community-pagination {
+  flex-wrap: wrap;
+}
+
+.information-page.video-library-page .community-pagination > * {
+  flex-shrink: 0;
+}
+
+.information-page.video-library-page .video-library-empty {
+  padding: 64px 16px;
+  border-block: 1px solid #cdd1d5;
+  text-align: center;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.information-page.video-library-page .video-library-status {
+  margin-top: 24px;
+  color: #464c53;
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.information-page.video-library-page [hidden] {
+  display: none !important;
+}
+
+@media (width < 760px) {
+  body.information-page.video-library-page .community-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  body.information-page.video-library-page .community-filter > :is(select:not(.krds-native-select), .krds-dropdown) {
+    /* Dropdowns may retain an inline width measured before entering mobile. */
+    width: 100% !important;
+    min-width: 0;
+  }
+
+  .information-page.video-library-page .community-search-field {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    flex: 1 0 100%;
+  }
+}

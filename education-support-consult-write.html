@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>1:1상담 등록 | 교육포털</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260831-info-utility2">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/portal-footer.css?v=20260917-footer-pc2">
+  <link rel="stylesheet" href="assets/css/education-subpage.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/education-user.css?v=20260831-support-figma2">
+
+  <link rel="stylesheet" href="assets/css/education-all-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-mobile.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/education-mobile-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+  <link rel="stylesheet" href="assets/css/portal-tablet.css?v=20260916-tabs1">
+</head>
+<body data-portal-table-policy class="subpage-body portal-user-page page-support-write" data-primary="support">
+  <main id="main-content" class="subpage-shell">
+    <aside class="side-nav">
+      <h2>교육지원센터</h2>
+      <nav>
+        <a href="education-support-notice.html">공지사항</a>
+        <a class="is-active" href="education-support-consult.html">1:1상담</a>
+        <a href="education-support-material.html">자료실</a>
+        <a href="education-support-guide.html">교육안내</a>
+        <a href="education-support-extra.html">추가교육 신청</a>
+      </nav>
+    </aside>
+
+    <article class="subpage-content">
+      <p class="breadcrumb"><span>홈</span><span>교육지원센터</span><span>1:1상담</span><span>글쓰기</span></p>
+      <h1>1:1상담</h1>
+
+      <section class="support-form-section" aria-labelledby="consult-form-heading">
+        <h2 id="consult-form-heading">상담내용</h2>
+        <form class="user-form user-form--support-guide" data-user-form>
+          <div class="user-form__row">
+            <label class="user-form__label" for="consult-title">제목</label>
+            <div class="user-form__control">
+              <input id="consult-title" name="title" placeholder="제목을 입력해주세요." required>
+            </div>
+          </div>
+          <div class="user-form__row">
+            <label class="user-form__label" for="consult-writer">등록자</label>
+            <div class="user-form__control">
+              <input id="consult-writer" name="writer" value="홍길동" disabled>
+            </div>
+          </div>
+          <div class="user-form__row user-form__row--textarea">
+            <label class="user-form__label" for="consult-content">내용</label>
+            <div class="user-form__control">
+              <textarea id="consult-content" name="content" maxlength="2000" data-character-field placeholder="상담 내용을 입력해주세요." required></textarea>
+              <p class="textarea-meta" data-character-count="consult-content">0 / 2,000</p>
+            </div>
+          </div>
+          <p class="account-help" data-form-status aria-live="polite"></p>
+          <div class="user-form__actions">
+            <button class="button button--primary" type="submit">등록</button>
+            <a class="button" href="education-support-consult.html">취소</a>
+          </div>
+        </form>
+      </section>
+    </article>
+  </main>
+  <script src="assets/js/education-gnb.js?v=20260916-device1"></script>
+  <script src="assets/js/education-subpage.js?v=20260913-footer1"></script>
+  <script src="assets/js/education-user.js?v=20260829"></script>
+  <script src="assets/js/portal-footer.js?v=20260917-footer-pc2" data-portal="education" defer></script>
+  <script src="assets/js/education-all-menu.js?v=20260916-device1" defer></script>
+  <script src="assets/js/education-home-mobile.js?v=20260916-device1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+/*
+ * 교육포털·정보포털 공통 협력기관 띠
+ * Reference: codex-clipboard-c7a205ba-5da4-40f3-8d71-2f9c9dc9ca78.png
+ */
+
+body .partner-strip {
+  box-sizing: border-box;
+  width: 100%;
+  height: 77px;
+  min-height: 77px;
+  padding: 0;
+  border-top: 1px solid #d8dadd;
+  border-bottom: 1px solid #d8dadd;
+  background: #fff;
+  color: #1e2124;
+}
+
+body .partner-strip > :is(.partner-strip__inner, .partner-inner) {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 40px;
+  overflow: hidden;
+}
+
+body .partner-strip :is(.partner-strip__inner, .partner-inner) > a {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-height: 24px;
+  color: #1e2124;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+body .partner-strip .partner-controls {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 4px;
+}
+
+body .partner-strip .partner-controls button {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 24px;
+  padding: 0;
+  border: 1px solid #d8dadd;
+  border-radius: 0;
+  background: #fff;
+  color: #33363d;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+}
+
+body .partner-strip .partner-controls button:hover,
+body .partner-strip .partner-controls button:focus-visible {
+  border-color: #58616a;
+  background: #eef2f7;
+  outline: 0;
+}
+
+body .partner-strip + :is(.edu-footer, .related-band),
+body .info-footer .partner-strip + .related-band {
+  border-top: 0;
+}
+
+@media (max-width: 1000px) {
+  body .partner-strip > :is(.partner-strip__inner, .partner-inner) {
+    gap: 28px;
+  }
+
+  body .partner-strip :is(.partner-strip__inner, .partner-inner) > a {
+    font-size: 15px;
+  }
+}
+
+@media (width < 760px) {
+  body .partner-strip,
+  body.information-page .partner-strip {
+    height: 64px;
+    min-height: 64px;
+    padding: 0;
+  }
+
+  body .partner-strip > :is(.partner-strip__inner, .partner-inner) {
+    min-height: 0;
+    flex-wrap: nowrap;
+    gap: 24px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  body .partner-strip > :is(.partner-strip__inner, .partner-inner)::-webkit-scrollbar {
+    display: none;
+  }
+
+  body .partner-strip .partner-controls {
+    display: none;
+  }
+
+  body .partner-strip :is(.partner-strip__inner, .partner-inner) > a {
+    display: inline-flex;
+    font-size: 15px;
+  }
+}

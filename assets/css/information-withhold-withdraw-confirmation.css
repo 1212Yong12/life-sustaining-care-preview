@@ -1,0 +1,5 @@
+/* 결정 확인방법 — Figma 452:31625. Shared illustration cards handle
+   the 200px rail, 120px icons, typography, borders and responsive stacking. */
+.withhold-confirmation-page .info-subpage-shell {
+  min-height: 0;
+}

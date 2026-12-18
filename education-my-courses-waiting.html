@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>교육 수강 현황 | 교육포털</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260831-info-utility2">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/education-table-guide.css?v=20260914-table-head1">
+  <link rel="stylesheet" href="assets/css/portal-footer.css?v=20260917-footer-pc2">
+  <link rel="stylesheet" href="assets/css/education-subpage.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/education-user.css?v=20260922-waiting-column">
+
+  <link rel="stylesheet" href="assets/css/education-all-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-mobile.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/education-mobile-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+  <link rel="stylesheet" href="assets/css/portal-tablet.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/education-my-courses-board-mobile.css?v=20260929-tabs2">
+</head>
+<body data-portal-table-policy class="subpage-body portal-user-page page-my-courses page-my-courses--waiting" data-primary="myclass">
+  <main id="main-content" class="subpage-shell">
+    <aside class="side-nav">
+      <h2>나의강의실</h2>
+      <nav aria-label="나의강의실 메뉴">
+        <a class="is-active" href="education-my-courses-waiting.html" aria-current="page">교육 수강 현황</a>
+        <a href="education-my-history.html">수강 이력 조회</a>
+        <a href="education-my-profile.html">개인정보 확인</a>
+      </nav>
+    </aside>
+
+    <article class="subpage-content">
+      <p class="breadcrumb"><span>홈</span><span>나의강의실</span><span>교육수강현황</span></p>
+      <h1>교육 수강 현황</h1>
+
+      <nav class="course-tabs user-tabs" aria-label="수강 상태">
+        <a class="is-active" href="education-my-courses-waiting.html" aria-current="page">수강대기과정</a>
+        <a href="education-my-courses-learning.html">수강중인과정</a>
+        <a href="education-my-courses-review.html">복습중인과정</a>
+      </nav>
+
+      <ul class="my-status-summary">
+        <li><strong>홍길동</strong> 님의 <time datetime="2026-08-21">2026년 08월 21일</time> 교육 수강 현황입니다.</li>
+      </ul>
+
+      <p class="my-courses-board-hint">표를 좌우로 밀어 전체 내용을 확인하세요.</p>
+      <div class="user-table-wrap my-courses-board-scroll" role="region" aria-label="수강대기과정 목록. 좌우로 스크롤할 수 있습니다." tabindex="0">
+        <table class="user-table user-table--waiting" data-mobile-table="fit">
+          <caption class="sr-only">수강대기과정 목록</caption>
+          <colgroup>
+            <col><col><col><col><col><col><col><col><col>
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">번호</th>
+              <th scope="col">과정구분</th>
+              <th scope="col">교육대상</th>
+              <th scope="col">과정명</th>
+              <th scope="col">수강신청기간</th>
+              <th scope="col">교육기간</th>
+              <th scope="col">승인여부</th>
+              <th scope="col">수강취소</th>
+              <th scope="col">강의실</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="empty-cell" colspan="9"><span class="my-courses-empty-message">수강신청한 과정이 없습니다.</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </main>
+
+  <script src="assets/js/education-gnb.js?v=20260916-device1"></script>
+  <script src="assets/js/education-subpage.js?v=20260913-footer1"></script>
+  <script src="assets/js/education-user.js?v=20260829"></script>
+  <script src="assets/js/portal-footer.js?v=20260917-footer-pc2" data-portal="education" defer></script>
+  <script src="assets/js/education-all-menu.js?v=20260916-device1" defer></script>
+  <script src="assets/js/education-home-mobile.js?v=20260916-device1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

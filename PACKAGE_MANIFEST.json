@@ -1,0 +1,4250 @@
+{
+  "created_at": "2026-09-29T06:25:34.154448+09:00",
+  "html_count": 178,
+  "relocated_unused": [
+    {
+      "from": "assets/images/education/quick-status.svg",
+      "to": "reference/unused-images/education/quick-status.svg"
+    },
+    {
+      "from": "assets/images/education/overview-hero.png",
+      "to": "reference/unused-images/education/overview-hero.png"
+    },
+    {
+      "from": "assets/images/education/contact-inquiry.svg",
+      "to": "reference/unused-images/education/contact-inquiry.svg"
+    },
+    {
+      "from": "assets/images/education/elearning-overview-banner.png",
+      "to": "reference/unused-images/education/elearning-overview-banner.png"
+    },
+    {
+      "from": "assets/images/education/quick-system.svg",
+      "to": "reference/unused-images/education/quick-system.svg"
+    },
+    {
+      "from": "assets/images/education/agency-intro-hero.jpg",
+      "to": "reference/unused-images/education/agency-intro-hero.jpg"
+    },
+    {
+      "from": "assets/images/education/quick-faq.svg",
+      "to": "reference/unused-images/education/quick-faq.svg"
+    },
+    {
+      "from": "assets/images/education/program-note.svg",
+      "to": "reference/unused-images/education/program-note.svg"
+    },
+    {
+      "from": "assets/images/education/quick-consult.svg",
+      "to": "reference/unused-images/education/quick-consult.svg"
+    },
+    {
+      "from": "assets/images/common/footer-social-blog.svg",
+      "to": "reference/unused-images/common/footer-social-blog.svg"
+    },
+    {
+      "from": "assets/images/common/footer-social-facebook.svg",
+      "to": "reference/unused-images/common/footer-social-facebook.svg"
+    },
+    {
+      "from": "assets/images/common/footer-accessibility.svg",
+      "to": "reference/unused-images/common/footer-accessibility.svg"
+    },
+    {
+      "from": "assets/images/common/faq-chevron-up.svg",
+      "to": "reference/unused-images/common/faq-chevron-up.svg"
+    },
+    {
+      "from": "assets/images/common/footer-social-x.svg",
+      "to": "reference/unused-images/common/footer-social-x.svg"
+    },
+    {
+      "from": "assets/images/common/directive-download.svg",
+      "to": "reference/unused-images/common/directive-download.svg"
+    },
+    {
+      "from": "assets/images/common/footer-social-youtube.svg",
+      "to": "reference/unused-images/common/footer-social-youtube.svg"
+    },
+    {
+      "from": "assets/images/common/directive-share.svg",
+      "to": "reference/unused-images/common/directive-share.svg"
+    },
+    {
+      "from": "assets/images/common/directive-document.svg",
+      "to": "reference/unused-images/common/directive-document.svg"
+    },
+    {
+      "from": "assets/images/common/footer-eprivacy.svg",
+      "to": "reference/unused-images/common/footer-eprivacy.svg"
+    },
+    {
+      "from": "assets/images/common/footer-social-instagram.svg",
+      "to": "reference/unused-images/common/footer-social-instagram.svg"
+    },
+    {
+      "from": "assets/images/information/committee/committee-intro.png",
+      "to": "reference/unused-images/information/committee/committee-intro.png"
+    },
+    {
+      "from": "assets/images/information/professional/decision-connectors.svg",
+      "to": "reference/unused-images/information/professional/decision-connectors.svg"
+    },
+    {
+      "from": "assets/images/information/professional/user-remove.svg",
+      "to": "reference/unused-images/information/professional/user-remove.svg"
+    },
+    {
+      "from": "assets/images/information/professional/hospital.svg",
+      "to": "reference/unused-images/information/professional/hospital.svg"
+    },
+    {
+      "from": "assets/images/information/registrar/guidelines.png",
+      "to": "reference/unused-images/information/registrar/guidelines.png"
+    },
+    {
+      "from": "assets/images/information/advance-directive/advance-intro-illustration-621.png",
+      "to": "reference/unused-images/information/advance-directive/advance-intro-illustration-621.png"
+    },
+    {
+      "from": "assets/images/information/advance-directive/advance-hero.png",
+      "to": "reference/unused-images/information/advance-directive/advance-hero.png"
+    },
+    {
+      "from": "assets/images/information/advance-directive/advance-intro-illustration.png",
+      "to": "reference/unused-images/information/advance-directive/advance-intro-illustration.png"
+    },
+    {
+      "from": "assets/images/information/system/terms-withholding-treatment.png",
+      "to": "reference/unused-images/information/system/terms-withholding-treatment.png"
+    },
+    {
+      "from": "assets/images/information/system/flow-line-capacity-617.svg",
+      "to": "reference/unused-images/information/system/flow-line-capacity-617.svg"
+    },
+    {
+      "from": "assets/images/information/system/flow-connector-left-617.svg",
+      "to": "reference/unused-images/information/system/flow-connector-left-617.svg"
+    },
+    {
+      "from": "assets/images/information/system/terms-hospice-care.png",
+      "to": "reference/unused-images/information/system/terms-hospice-care.png"
+    },
+    {
+      "from": "assets/images/information/system/flow-connector-fork-617.svg",
+      "to": "reference/unused-images/information/system/flow-connector-fork-617.svg"
+    },
+    {
+      "from": "assets/images/information/system/terms-hospice-circle.svg",
+      "to": "reference/unused-images/information/system/terms-hospice-circle.svg"
+    },
+    {
+      "from": "assets/images/information/system/flow-line-short-617.svg",
+      "to": "reference/unused-images/information/system/flow-line-short-617.svg"
+    },
+    {
+      "from": "assets/images/information/system/flow-line-inference-617.svg",
+      "to": "reference/unused-images/information/system/flow-line-inference-617.svg"
+    },
+    {
+      "from": "assets/images/information/system/flow-connector-fork-short-617.svg",
+      "to": "reference/unused-images/information/system/flow-connector-fork-short-617.svg"
+    },
+    {
+      "from": "assets/images/information/system/background-purpose-photo.png",
+      "to": "reference/unused-images/information/system/background-purpose-photo.png"
+    },
+    {
+      "from": "assets/images/information/system/medical-reflection-diagram.svg",
+      "to": "reference/unused-images/information/system/medical-reflection-diagram.svg"
+    },
+    {
+      "from": "assets/images/information/system/medical-reflection-diagram-621.svg",
+      "to": "reference/unused-images/information/system/medical-reflection-diagram-621.svg"
+    },
+    {
+      "from": "assets/images/information/system/terms-terminal-patient.png",
+      "to": "reference/unused-images/information/system/terms-terminal-patient.png"
+    },
+    {
+      "from": "assets/images/information/system/terms-aids.svg",
+      "to": "reference/unused-images/information/system/terms-aids.svg"
+    },
+    {
+      "from": "assets/images/information/system/terms-withdrawing-treatment.png",
+      "to": "reference/unused-images/information/system/terms-withdrawing-treatment.png"
+    },
+    {
+      "from": "assets/images/information/system/terms-dying-patient.png",
+      "to": "reference/unused-images/information/system/terms-dying-patient.png"
+    },
+    {
+      "from": "assets/images/information/system/withhold-doctor.svg",
+      "to": "reference/unused-images/information/system/withhold-doctor.svg"
+    },
+    {
+      "from": "assets/images/information/system/key-withdrawal-intro.png",
+      "to": "reference/unused-images/information/system/key-withdrawal-intro.png"
+    },
+    {
+      "from": "assets/images/information/system/terms-life-sustaining-treatment.png",
+      "to": "reference/unused-images/information/system/terms-life-sustaining-treatment.png"
+    },
+    {
+      "from": "assets/images/information/system/flow-connector-right-long-617.svg",
+      "to": "reference/unused-images/information/system/flow-connector-right-long-617.svg"
+    },
+    {
+      "from": "assets/images/education/mobile/quick-status.svg",
+      "to": "reference/unused-images/education/mobile/quick-status.svg"
+    },
+    {
+      "from": "assets/images/education/mobile/quick-system.svg",
+      "to": "reference/unused-images/education/mobile/quick-system.svg"
+    },
+    {
+      "from": "assets/images/education/mobile/quick-faq.svg",
+      "to": "reference/unused-images/education/mobile/quick-faq.svg"
+    },
+    {
+      "from": "assets/images/education/mobile/quick-consult.svg",
+      "to": "reference/unused-images/education/mobile/quick-consult.svg"
+    }
+  ],
+  "verification": {
+    "browser_rendered": false,
+    "static_reference_errors": 0
+  },
+  "files": [
+    {
+      "path": "README_FIRST_KO.md",
+      "size": 1750,
+      "sha256": "f0f94129782592e23d73d08ca443975a97b3a91169b4bb3f67af23ff752d51e8"
+    },
+    {
+      "path": "assets/css/admin-common.css",
+      "size": 36988,
+      "sha256": "ef71e4cb0605dc39adafe973186a3aca47e1a64b325e9dfddefaba71aa5b6795"
+    },
+    {
+      "path": "assets/css/admin-support-tables.css",
+      "size": 1984,
+      "sha256": "7082dcc282bca08b86b862cbb5d7ff5b6c61aa2ac76c7771615b308179ec4d80"
+    },
+    {
+      "path": "assets/css/admin-table-guide.css",
+      "size": 12639,
+      "sha256": "9c64dfdae68b3086ef7fbca4b0e07941201ec17d7fa461e69b60ca513567054a"
+    },
+    {
+      "path": "assets/css/buttons.css",
+      "size": 7021,
+      "sha256": "187619997faae63df235c246629da5a18b8782ce0de87325d4fd10f0b8879b11"
+    },
+    {
+      "path": "assets/css/classroom-home.css",
+      "size": 11476,
+      "sha256": "f34a6f7489d8e07b7cd600b922cd7678b7063a6da48c4488dedec1abf7238184"
+    },
+    {
+      "path": "assets/css/classroom-offline.css",
+      "size": 6156,
+      "sha256": "7acb370b6db02ff496cbc5140d1c0cdc90065749d064aaa46fe0dcc25685f3e9"
+    },
+    {
+      "path": "assets/css/classroom-online.css",
+      "size": 7447,
+      "sha256": "42dff54b5e7a6ca26e262d0ede5bca8c08f653461a4ec8dabc9b106001b2ffe1"
+    },
+    {
+      "path": "assets/css/common.css",
+      "size": 1531,
+      "sha256": "396286c49d00f45bca6101e06f4538d72b15574c5c649a702d0812b6254005b1"
+    },
+    {
+      "path": "assets/css/components.css",
+      "size": 472,
+      "sha256": "76fd776a85a905bc117633e44f52492b5c3a5783a92739699fd696927a9cafc1"
+    },
+    {
+      "path": "assets/css/education-account.css",
+      "size": 12334,
+      "sha256": "279d1af2406134e02c3e8a794e4b7cba4ebdee8175cff0ca0c1f46758ad482a9"
+    },
+    {
+      "path": "assets/css/education-agency.css",
+      "size": 2123,
+      "sha256": "d1354cb41ca1fedeb93b14400148b1d27e2c8f822085330727d585ed26bfd763"
+    },
+    {
+      "path": "assets/css/education-all-menu.css",
+      "size": 3319,
+      "sha256": "7304defe4570598c7363579f4145b28cd3e9ec3d4410c729beb0250df7a4622a"
+    },
+    {
+      "path": "assets/css/education-board-pagination-mobile.css",
+      "size": 2478,
+      "sha256": "3f0b1733152037303f0f361760f51d9d6026e9ce79aed27e114616b46dbe81c3"
+    },
+    {
+      "path": "assets/css/education-course-program.css",
+      "size": 3430,
+      "sha256": "8694bf952e86434b178636e303ddd40de4e1234bacc53fb6383070096f254da3"
+    },
+    {
+      "path": "assets/css/education-elearning-board-mobile.css",
+      "size": 1772,
+      "sha256": "9908fa65b9f81b6bde55655bf981fcf9dd81e6a89a04e5098259fdfd5e4fbb20"
+    },
+    {
+      "path": "assets/css/education-elearning-filter-mobile.css",
+      "size": 2106,
+      "sha256": "8e60b20b21a0ef2a16871631f4d6ad034a24cb126b5b6c046ca96114a1c8d073"
+    },
+    {
+      "path": "assets/css/education-elearning-revisions.css",
+      "size": 4769,
+      "sha256": "82fb3faeebfedc95ae987e1ff15aa3b143478c627c4b769c161bce8f3699c420"
+    },
+    {
+      "path": "assets/css/education-elearning.css",
+      "size": 9052,
+      "sha256": "7903734e8c6ba818d6402a50ae335c6f708cb71431cbd40b54efff04fff2cd63"
+    },
+    {
+      "path": "assets/css/education-home-mobile.css",
+      "size": 11563,
+      "sha256": "188f345f9d5904edc62d6019ebe7ce141940b23da78e1468f28a4447b0b306b6"
+    },
+    {
+      "path": "assets/css/education-login.css",
+      "size": 4535,
+      "sha256": "5d2c0368a27c0ac06fcf1c426dc913f12a36ff8ec30402227d88165f0a78a7ce"
+    },
+    {
+      "path": "assets/css/education-medical-course-revisions.css",
+      "size": 4075,
+      "sha256": "bf7f0a8e6dec8d828b2ddcb4885aa8654499cf435c8adac979b243426e75ad94"
+    },
+    {
+      "path": "assets/css/education-medical-overview.css",
+      "size": 3766,
+      "sha256": "42f6b3b48f686d7917ddb7810236a82090ceb8d6e78ac5328605964f1822cba7"
+    },
+    {
+      "path": "assets/css/education-medical.css",
+      "size": 4071,
+      "sha256": "2b6fe966d737872ad29c8dee147d4912fecaddfd69ef77e165149726c9cb5551"
+    },
+    {
+      "path": "assets/css/education-mobile-menu.css",
+      "size": 5471,
+      "sha256": "a0572e369ec6077f103857b8dfa993e7cd509e07ffbd266ad641fe1af6a5a16e"
+    },
+    {
+      "path": "assets/css/education-my-courses-board-mobile.css",
+      "size": 3259,
+      "sha256": "0eba2bc6129628f8474710e4e6a894e640a126226306beff1fba4b63d895efc4"
+    },
+    {
+      "path": "assets/css/education-my-history.css",
+      "size": 6218,
+      "sha256": "98a99ad0628393690643d44bb3e966b6f92eca63e8470458b7b778103c5c97b6"
+    },
+    {
+      "path": "assets/css/education-overview.css",
+      "size": 5237,
+      "sha256": "9324a55ec281bfd6652bc7f7fc6875eb76cb2a1a751de20a0c42f541e7c74857"
+    },
+    {
+      "path": "assets/css/education-portal.css",
+      "size": 23017,
+      "sha256": "999ea4f0e5357ced158389df4f60fdeb94b08dd0bdf9d293ff783c3cd520465d"
+    },
+    {
+      "path": "assets/css/education-recovery.css",
+      "size": 6071,
+      "sha256": "c8bbfa78bc78dbea792b450fec49e8b2a67b86daca695ec015d1805be67e795c"
+    },
+    {
+      "path": "assets/css/education-schedule-board-mobile.css",
+      "size": 2968,
+      "sha256": "ceead910a8a08cd120a199597ac74a84f79446417e4d74ac10d7568f1b89318a"
+    },
+    {
+      "path": "assets/css/education-schedule-detail.css",
+      "size": 2229,
+      "sha256": "363e06f6e9d9778a6e030e4e21035c82f29f546a145041279b6b000c387775e0"
+    },
+    {
+      "path": "assets/css/education-schedule-list.css",
+      "size": 7155,
+      "sha256": "639531c1f68d9b79abb767d1ce7ef087ae4491748d2942a45c6c0f37cb727506"
+    },
+    {
+      "path": "assets/css/education-signup.css",
+      "size": 12522,
+      "sha256": "b0a49335ebca7ef6d0b5a33f5133beb6cc8e400b6ff88214ab0be228b1ecd106"
+    },
+    {
+      "path": "assets/css/education-subpage.css",
+      "size": 20479,
+      "sha256": "00a7f0dd0d630c037b510eba07cda403e43801b700cccd8f06a19937a24d03f2"
+    },
+    {
+      "path": "assets/css/education-support-consult-mobile.css",
+      "size": 2673,
+      "sha256": "43e51e4eb37f234565ab1b19dcc05edff67ded07e02a6647ff4ab8f97afd47b1"
+    },
+    {
+      "path": "assets/css/education-support-guide.css",
+      "size": 1980,
+      "sha256": "86195367a75edf19de54c37e33c338e868c2f8878fa4911a830f0b6f17365047"
+    },
+    {
+      "path": "assets/css/education-support-material.css",
+      "size": 3097,
+      "sha256": "1ae5dc89cf5b5b150f009a6326c9782749ad53f4ee067de5e31a4d83de61c1c1"
+    },
+    {
+      "path": "assets/css/education-support-notice-board-mobile.css",
+      "size": 1986,
+      "sha256": "9b80c0ef6abafeb9230a07672056cdb3613ee489d4cfb7a9386538478cc85a77"
+    },
+    {
+      "path": "assets/css/education-support-notice.css",
+      "size": 3771,
+      "sha256": "7b729bad101b59af311dc926419a37d7c4cd22b7e61d1a2b92d44a5b08ddf1b8"
+    },
+    {
+      "path": "assets/css/education-table-guide.css",
+      "size": 2326,
+      "sha256": "4cbdec78663c3cf603d8baaafaaedafa47a8766d9f8861f91d61fa27698b25f4"
+    },
+    {
+      "path": "assets/css/education-terms.css",
+      "size": 1277,
+      "sha256": "3fcd23be4cdb9eeb7be418628c86a151f38e054f2260a6fe21750bcf93a4ce18"
+    },
+    {
+      "path": "assets/css/education-user.css",
+      "size": 26990,
+      "sha256": "78b667ca771236e650207d0f825498267a32ed013e6836cab2854419b30a8d7e"
+    },
+    {
+      "path": "assets/css/forms.css",
+      "size": 19919,
+      "sha256": "2dc801675972caa4e337563c0909a2a02a37c6f5e234ce0338ea3cd48fd88275"
+    },
+    {
+      "path": "assets/css/information-access-use-mobile.css",
+      "size": 1554,
+      "sha256": "60ccc0ed50dbfa60202308afe02371db7888a220c3e6781798c8e7ede350a578"
+    },
+    {
+      "path": "assets/css/information-advance-directive-access-use.css",
+      "size": 4847,
+      "sha256": "26f01a024fd5fcd3237f3d5113e3cb3cce7645fddf97f33d8d5fd7cabbf5deda"
+    },
+    {
+      "path": "assets/css/information-advance-directive-institutions.css",
+      "size": 11900,
+      "sha256": "e7ea9da319b9574c6a12f8356c5f9859b4ec5aa1790019c5a5165c2b0b46b27f"
+    },
+    {
+      "path": "assets/css/information-advance-directive-overview.css",
+      "size": 5554,
+      "sha256": "5743e6430876de7c0bf6b9aefed2a88fcc92220f667e1282a458947f6ba04c14"
+    },
+    {
+      "path": "assets/css/information-advance-directive-precautions.css",
+      "size": 1901,
+      "sha256": "c9e2386d30157de3da3aceb62246092923f0b11232276d55dcf6894f1821f7e9"
+    },
+    {
+      "path": "assets/css/information-advance-directive-video.css",
+      "size": 1430,
+      "sha256": "a98352f821d3a0fe063b5f34b7a5969b4f0bf2cecbcc07c9077cd253947cc426"
+    },
+    {
+      "path": "assets/css/information-advance-mobile.css",
+      "size": 2131,
+      "sha256": "a2e0a20acd5685ba7e8babaa9f1f3cea2fcdb5e7e3584192500f3d739d3dda19"
+    },
+    {
+      "path": "assets/css/information-agency-greeting-mobile.css",
+      "size": 1112,
+      "sha256": "3c64a973a2ee8509c775e1e4f298b605f138dd8ba38193e63af3bb69e7409d4d"
+    },
+    {
+      "path": "assets/css/information-agency.css",
+      "size": 5111,
+      "sha256": "74db2025cf0bc0b5c65acdaf2098454a048f1d8492801011986f0323a65087d2"
+    },
+    {
+      "path": "assets/css/information-all-menu-mobile.css",
+      "size": 9273,
+      "sha256": "db3aa96727633077780c6c006e24e756cbcd8833a0ef7ae288abbfe1ea4b972e"
+    },
+    {
+      "path": "assets/css/information-board-pagination-mobile.css",
+      "size": 2505,
+      "sha256": "2070e9d002612a6323acbea654f6e7f1a22627772cbe8ccf48a52d9ee095794a"
+    },
+    {
+      "path": "assets/css/information-committee.css",
+      "size": 4312,
+      "sha256": "f959639d74ac1e485b359e905d1fc22e3e1e3c0382284a267aaba841e052e6d2"
+    },
+    {
+      "path": "assets/css/information-common.css",
+      "size": 14140,
+      "sha256": "2a10d3fc3889aa20b719b41041dca083741b588482c9c82716d6527c147a069a"
+    },
+    {
+      "path": "assets/css/information-community-figma.css",
+      "size": 12389,
+      "sha256": "bb1746907a46706e26343edce97d8dd15ef87fc23c5609dbea7f78595b6cad39"
+    },
+    {
+      "path": "assets/css/information-community.css",
+      "size": 15213,
+      "sha256": "21359894ec3bd3f9ff26711812b9a868743c74fa890665d107638bb6eff27ebe"
+    },
+    {
+      "path": "assets/css/information-components.css",
+      "size": 13112,
+      "sha256": "7279ee392d0c9ff310e72167b31daf5fa319bdca4e60197d003e32bed075f06b"
+    },
+    {
+      "path": "assets/css/information-content-spacing.css",
+      "size": 1999,
+      "sha256": "668b04212d125f2ab74723d206c2cc6bcb6146aabc34c7ea33a41b4de95ba442"
+    },
+    {
+      "path": "assets/css/information-directive-popups.css",
+      "size": 7513,
+      "sha256": "8557ea940cd24901467b8f5a1fe891bf493a6913ba4546f3f5e480b1fc625d73"
+    },
+    {
+      "path": "assets/css/information-documents.css",
+      "size": 13160,
+      "sha256": "bcf034ef3dca9378950baa8f345da3fce54daa60cf894b5c80727b534487e7ab"
+    },
+    {
+      "path": "assets/css/information-english-about.css",
+      "size": 5094,
+      "sha256": "aede8c6714b2d508771b2cf664f8e0c74b09ab2a924e37b1da34bd9ff1b1b3ce"
+    },
+    {
+      "path": "assets/css/information-english-advance.css",
+      "size": 2530,
+      "sha256": "5cb206db24bbe207a16a3a3c163a766e010cd2feb40f135066e2682ed9659dd5"
+    },
+    {
+      "path": "assets/css/information-english-policy.css",
+      "size": 8981,
+      "sha256": "e63cd15cff9e3139c44efdab7958e8ea062ea15fa7dbfc8a28985072a20baea7"
+    },
+    {
+      "path": "assets/css/information-english-revisions.css",
+      "size": 1577,
+      "sha256": "57c58fd42c48da53630aa1a4075dec9e55d9cfecd44e04d325a8554b9ed00d6d"
+    },
+    {
+      "path": "assets/css/information-english-withhold.css",
+      "size": 5408,
+      "sha256": "4c7b324feefa84f348059d09f02d24162bb237bd124ee5464a07d63d85f8d9d0"
+    },
+    {
+      "path": "assets/css/information-english.css",
+      "size": 10564,
+      "sha256": "5d8698763f10658bf76c3e19f3675f0664a35c42886cf8fb0e15838633d9c186"
+    },
+    {
+      "path": "assets/css/information-gnb-state.css",
+      "size": 11632,
+      "sha256": "34c9d5e6730227718c83b49a83e00b300e7159a7b5b2fb33773b4c95e31f815a"
+    },
+    {
+      "path": "assets/css/information-home-banner.css",
+      "size": 1524,
+      "sha256": "22bffa54ed625cc6d65b66f32e02347b059a0d7933bb78d7da25e3ebd6c75c6a"
+    },
+    {
+      "path": "assets/css/information-home-mobile.css",
+      "size": 22924,
+      "sha256": "02e5e62505bbc0f4d6ba7e8b77f346d0dd07e319d66412b03feef3855447d618"
+    },
+    {
+      "path": "assets/css/information-home-tablet.css",
+      "size": 5237,
+      "sha256": "0f7b80c8b63436377c64300c2adeed2857e55af20f61efd48819fa9b7dc437b2"
+    },
+    {
+      "path": "assets/css/information-home.css",
+      "size": 17350,
+      "sha256": "f908da7f321e556e3318ea3ea96e35d3231c7869785c2a76d503d5a40b724d50"
+    },
+    {
+      "path": "assets/css/information-institution-results-mobile.css",
+      "size": 1342,
+      "sha256": "2388dd5ba9c16e2daa094b6fc5212ddc5d045abf5f9324a1066fdf394be5bcb8"
+    },
+    {
+      "path": "assets/css/information-institution-search-mobile.css",
+      "size": 1506,
+      "sha256": "5459cbfaa47078656302627d036235eecc19d9e28e4c3efae4ef9a0dfca50ec1"
+    },
+    {
+      "path": "assets/css/information-institution-search.css",
+      "size": 969,
+      "sha256": "315930ea7c9bf4c9bb640b50fed0bf36a5f21db2483088310b2a19be450fe25a"
+    },
+    {
+      "path": "assets/css/information-key-content-callout-mobile.css",
+      "size": 1562,
+      "sha256": "8bab346af32347feaadcb222deb648ba11e525828e32ab618dfddcb40afc53b7"
+    },
+    {
+      "path": "assets/css/information-legal-board-mobile.css",
+      "size": 1120,
+      "sha256": "4b3bba1e9070187126418316dc9f8271fb6b9818f2b1c2312e1f39b36d77109a"
+    },
+    {
+      "path": "assets/css/information-monthly-statistics-05.css",
+      "size": 1780,
+      "sha256": "4615872893da7ff3c8b99f5b3987f89ecb7ab7a8f0e4ba3e81c400616ea3745f"
+    },
+    {
+      "path": "assets/css/information-monthly-statistics-board-mobile.css",
+      "size": 4106,
+      "sha256": "b998ffef498081058a3c26a87b12835e1c06dee560677b2a415ebf49b3bda013"
+    },
+    {
+      "path": "assets/css/information-monthly-statistics.css",
+      "size": 9627,
+      "sha256": "8a226fa57ebec42669c2938b169fb46e8dc6864c946ead0d9fca79bc8c2d8473"
+    },
+    {
+      "path": "assets/css/information-newsletter-mobile.css",
+      "size": 1735,
+      "sha256": "7dd3ed826612ed115326923e537277d5a7618daf42493c28b471b5e549d0eed6"
+    },
+    {
+      "path": "assets/css/information-notice-banner.css",
+      "size": 748,
+      "sha256": "954fcad3524431f7bd43be79e92baec1907d3f55a342c47f3416e85997dc6180"
+    },
+    {
+      "path": "assets/css/information-notice-board-mobile.css",
+      "size": 3077,
+      "sha256": "d9b72d021abc5237325e1ad0af3275850ed4488372a67b52584b4309628ce6af"
+    },
+    {
+      "path": "assets/css/information-popups.css",
+      "size": 19393,
+      "sha256": "7283cfa944f3899c28569c5f37a454484749c52e969a5c821b382a0a174b06ef"
+    },
+    {
+      "path": "assets/css/information-portal.css",
+      "size": 19278,
+      "sha256": "25627291b3d342576ad4388fa0b2fe5c236de5ff9a232f4b142d637921aebdea"
+    },
+    {
+      "path": "assets/css/information-professional-dying-assessment.css",
+      "size": 436,
+      "sha256": "9f14fb04bc51606385e4ed6d39f096243839718a122979c857e3a92ac5277b3b"
+    },
+    {
+      "path": "assets/css/information-professional-revisions.css",
+      "size": 8303,
+      "sha256": "7506d08aaa4b2609b0fbf5495dfe47acc0fe85310ba18315b386ce0068abc376"
+    },
+    {
+      "path": "assets/css/information-professional.css",
+      "size": 20235,
+      "sha256": "25e5ca28b8bc9e393cc74ffe2b11a7bd0311789ef4f26f60ca09138ccc53f831"
+    },
+    {
+      "path": "assets/css/information-promotion-mobile.css",
+      "size": 840,
+      "sha256": "fdbdf5f59562a6c410d9c895c243c07d25d7acc8fb4b2bc520b3f4e7d64d918c"
+    },
+    {
+      "path": "assets/css/information-qna-board-mobile.css",
+      "size": 4022,
+      "sha256": "d4171db13e30ca04cdb52558e392340e6efba76eb08f20ae104b64f3b483d202"
+    },
+    {
+      "path": "assets/css/information-record-access-apply.css",
+      "size": 1982,
+      "sha256": "ce2266328aa0c5041e8a9b8f2e33bda2c35c5bd90e7894cf57211f20e94658f1"
+    },
+    {
+      "path": "assets/css/information-record-popups.css",
+      "size": 11702,
+      "sha256": "3c79ea35fee5e56f9442a3cf09f8511f64577ac0bba1ccfc9db717704bddc6b6"
+    },
+    {
+      "path": "assets/css/information-record-results.css",
+      "size": 7218,
+      "sha256": "f7859c9c12e2aefd2a9c4e1c8c57d053073f3161fb33b40c554b7a08bdb861f5"
+    },
+    {
+      "path": "assets/css/information-reflection-mobile.css",
+      "size": 1325,
+      "sha256": "be232c716505e733bed219fd2d4e805232abf95b9d11e056a90af0380817184e"
+    },
+    {
+      "path": "assets/css/information-registrar.css",
+      "size": 4023,
+      "sha256": "d344364cb32d11cf5ffcf4cdfd3f6df5b66187278a0077b504441a4523259a93"
+    },
+    {
+      "path": "assets/css/information-search.css",
+      "size": 2124,
+      "sha256": "46e26567cbe522a81ef6fc7cea755c258f940e18920c5065664e4ab3b8475a32"
+    },
+    {
+      "path": "assets/css/information-subpage-hero.css",
+      "size": 3872,
+      "sha256": "f924e723260d1682376e06250d281f79f6441873263d1973c7d86a798dd7ee19"
+    },
+    {
+      "path": "assets/css/information-system-governance.css",
+      "size": 5753,
+      "sha256": "890a2996d167a1bd5a905e29059cefd2e51d0659bd9d8961561eb3942587cad9"
+    },
+    {
+      "path": "assets/css/information-system-key-content.css",
+      "size": 4603,
+      "sha256": "6cc7358cbac6786d7751b3796cf0fb89483ba380089a25c95121327675b36570"
+    },
+    {
+      "path": "assets/css/information-system-mobile.css",
+      "size": 7334,
+      "sha256": "a64d7300cda0bac52bb150b105b7a4197a556e85c6aac806baf1480dc7cfb8a5"
+    },
+    {
+      "path": "assets/css/information-system-overview.css",
+      "size": 6131,
+      "sha256": "6fdb14ff78d11a35d16fa39e9c6c8e12939284e514113c2f1e8d3ced389cc85c"
+    },
+    {
+      "path": "assets/css/information-system-reflection.css",
+      "size": 1897,
+      "sha256": "3824b9bfb77dda52bcd7878569c5bec64a73e115551c1fb424d05f1155d2c765"
+    },
+    {
+      "path": "assets/css/information-system-terms.css",
+      "size": 4229,
+      "sha256": "81d37cea641cc08587340923be7a118e7e5de898c31da9c314a0f18281f3a517"
+    },
+    {
+      "path": "assets/css/information-system.css",
+      "size": 14023,
+      "sha256": "704c736c27b2660339ce33729d45f105e7f5edf327ab66832756a2e055b3c485"
+    },
+    {
+      "path": "assets/css/information-treatment-plan-access-use.css",
+      "size": 2017,
+      "sha256": "0bb5ff30ef39d7ef5bb7ed9fcf230930c24072b16d6de92fc71434e886fbbea6"
+    },
+    {
+      "path": "assets/css/information-treatment-plan-institutions.css",
+      "size": 10122,
+      "sha256": "d89ce0ce703e870bcf6099509fcd5110fff2a2c249bd389f8085aaec25c391d7"
+    },
+    {
+      "path": "assets/css/information-treatment-plan-overview.css",
+      "size": 4669,
+      "sha256": "7e71301d923bb00d0f7f3ceca4b522abd860c4aa6c1aa1d27b6556aea7fcfc87"
+    },
+    {
+      "path": "assets/css/information-treatment-plan-target-mobile.css",
+      "size": 1702,
+      "sha256": "ee27735c68e4d520dfe51cdec7ed868089995283fd3d1caa6449b0748da59147"
+    },
+    {
+      "path": "assets/css/information-treatment-plan-target.css",
+      "size": 4795,
+      "sha256": "15eabaf6d9b700aaa2672d89e118cb3c305a0a4888605c0accbf53a6b1dda918"
+    },
+    {
+      "path": "assets/css/information-utility-pages.css",
+      "size": 194,
+      "sha256": "2abcfd6be6f93a042ff4497b0cc26562cbe0bf02f7bfe0cf74d7de44757ea5a3"
+    },
+    {
+      "path": "assets/css/information-video-library.css",
+      "size": 2541,
+      "sha256": "89410825d13f636fc98ca7ddd5a972bf9972644006124b8c58d06ef97bb21c80"
+    },
+    {
+      "path": "assets/css/information-withhold-cards.css",
+      "size": 3357,
+      "sha256": "4cdada1a2735f541436ecefd55f0e6b94db50023b77e407989871332b6724883"
+    },
+    {
+      "path": "assets/css/information-withhold-withdraw-confirmation.css",
+      "size": 231,
+      "sha256": "97fbfd72d9b84e5d612eb1bd0d58a3ad360f451db6aebc238a78e633d3707775"
+    },
+    {
+      "path": "assets/css/information-withhold-withdraw-procedure-mobile.css",
+      "size": 505,
+      "sha256": "d89ac08aa711a1c8717e08a1424e85139cdfb86f91ade321e1775ceb8e8c0996"
+    },
+    {
+      "path": "assets/css/information-withhold-withdraw-procedure-revised.css",
+      "size": 6207,
+      "sha256": "15ec6b720e669045e09e56544aaecc59aa4114c783ed84deac39deebe0abcf96"
+    },
+    {
+      "path": "assets/css/information-withhold-withdraw-procedure.css",
+      "size": 8064,
+      "sha256": "aa2a0c93754d38160f91645e908cdee19fa93140bacb1f8e65b04fa694041675"
+    },
+    {
+      "path": "assets/css/information-withhold-withdraw-requirements.css",
+      "size": 475,
+      "sha256": "8fa16d61a62cc074bbe08c59c97de39d6dab861de72af89b99feedf4c84c0e42"
+    },
+    {
+      "path": "assets/css/krds-dropdown.css",
+      "size": 21890,
+      "sha256": "9a5666f51afaa3eab504da09c7d32778b5efb215e721f0fba521fb73c21e25bf"
+    },
+    {
+      "path": "assets/css/layout.css",
+      "size": 14524,
+      "sha256": "d62f70b604b74c6307d4a088a5775e3c7b9c06a146bf82c54063c4391a1d3f65"
+    },
+    {
+      "path": "assets/css/lnb-menu.css",
+      "size": 3319,
+      "sha256": "ba970514e60b880b7b97411a8a8a79ef4b014c217868b52307e43346ee9bf7e6"
+    },
+    {
+      "path": "assets/css/modal.css",
+      "size": 13229,
+      "sha256": "4a63e46602c418a6102f3e0754cd7a638435e1870fb8116aea822cf624b26655"
+    },
+    {
+      "path": "assets/css/portal-breadcrumb.css",
+      "size": 4113,
+      "sha256": "32842fe7c4751844d0fa5ec207c1aa04916e9af7f9a9e6c42b8605c103b69999"
+    },
+    {
+      "path": "assets/css/portal-footer.css",
+      "size": 3992,
+      "sha256": "42c8440be225647a2a2f774f8512a095bdc636bbc5ce1889239ef8dbba4738e2"
+    },
+    {
+      "path": "assets/css/portal-main.css",
+      "size": 3353,
+      "sha256": "474e3c8c650f45a32f3260bd9cde4e5d50b8aaa5840cf6f24b96a18b00b3bc12"
+    },
+    {
+      "path": "assets/css/portal-mobile.css",
+      "size": 7586,
+      "sha256": "da23447f5c2633d1285b98719b1bec45d7ae211219693cdf78d8069d4b2cc7de"
+    },
+    {
+      "path": "assets/css/portal-partner-strip.css",
+      "size": 2507,
+      "sha256": "c1dc58d84da4877eaefa3ef4b7a34c6481a6f6d2f9a0570b32b1543aca160e97"
+    },
+    {
+      "path": "assets/css/portal-process-mobile.css",
+      "size": 4725,
+      "sha256": "9e40279a9e710034f22ce74485be4b3bcc73e3de21399ede02dfe5d984674562"
+    },
+    {
+      "path": "assets/css/portal-table-mobile.css",
+      "size": 7718,
+      "sha256": "12e7c05ccdb5f815e5b798875c42fcba335b81207effe6f17dfca9017ea50f90"
+    },
+    {
+      "path": "assets/css/portal-tablet.css",
+      "size": 11256,
+      "sha256": "a94d6cde5837c02cf1b1172f30036f511b7255ec4fbe1f5d6a3fb5cb61cc5cff"
+    },
+    {
+      "path": "assets/css/profile-menu.css",
+      "size": 3564,
+      "sha256": "787a2724ad47e8632ac1cdfd6438c45efaa9726e20298ef71a683270504ffe81"
+    },
+    {
+      "path": "assets/css/publishing-list.css",
+      "size": 10062,
+      "sha256": "80fea063bee405a7fb148c527e24f87f76fe77bc0ed6ebee6f78ed141a214dec"
+    },
+    {
+      "path": "assets/css/reset.css",
+      "size": 226,
+      "sha256": "68c2f18600dda66f0a42de1baa43a674d3d446e3402507b74c1cdb80d2f3eed3"
+    },
+    {
+      "path": "assets/css/semantic-navigation.css",
+      "size": 1636,
+      "sha256": "634bc0786aae8a58de4e900e7528f7b15b91cb2b786ec372bc95d820ae1730d2"
+    },
+    {
+      "path": "assets/css/style.css",
+      "size": 9200,
+      "sha256": "6970f3d6b0520207e0745c62340125ddbd53431f6edd727c8e8b548921705b05"
+    },
+    {
+      "path": "assets/css/system-authority.css",
+      "size": 2746,
+      "sha256": "89f3fe045385d7809a99e1cea3d87ddbc5b4d01ce4c7b648e18298b7c25344b5"
+    },
+    {
+      "path": "assets/fonts/PretendardGOV-Bold.subset.woff2",
+      "size": 267248,
+      "sha256": "d09a0a9684b5a833681d2a3768a0e8a9163f3bfb04cf4fc0c36ab9dcec10eda9"
+    },
+    {
+      "path": "assets/fonts/PretendardGOV-Regular.subset.woff2",
+      "size": 263044,
+      "sha256": "21c9e3b875c6ca0a6dc5bee45c37f95358bfff4a7ee00f0d12b9c1cfab4cfe88"
+    },
+    {
+      "path": "assets/images/admin/TOP_drop_down.svg",
+      "size": 314,
+      "sha256": "50cb3b8155ce4096175534a7e14e0ebbda636cd019a8e19ddb7541e53d869b9c"
+    },
+    {
+      "path": "assets/images/admin/common/profile-logout.svg",
+      "size": 533,
+      "sha256": "57991e2283d29181ce35f347382acd7db901ea44365503ba6467047c4f602748"
+    },
+    {
+      "path": "assets/images/admin/common/profile-user.svg",
+      "size": 746,
+      "sha256": "f1b0cc557069c361b1196aa0e12cd4cc0bc12973b034a416d5ed67a650cb07d4"
+    },
+    {
+      "path": "assets/images/admin/date/arrow-dropdown.svg",
+      "size": 491,
+      "sha256": "99db0536b292b5aa1d9fabd585adb5ae15ee0849c5432880da2db71a0b632b79"
+    },
+    {
+      "path": "assets/images/admin/date/arrow-left.svg",
+      "size": 692,
+      "sha256": "da2a5dab52b0dc7d6df6a608908b49ea2c5b451dabfd6c58e6d8d4f6eb0284e7"
+    },
+    {
+      "path": "assets/images/admin/date/arrow-right.svg",
+      "size": 696,
+      "sha256": "30e8e6ddf99df9435bb1ed5c41457a04bd08ddd4fb10682a95501e9148f93ac2"
+    },
+    {
+      "path": "assets/images/admin/date/calendar.svg",
+      "size": 1150,
+      "sha256": "4363b936f27002954621f9fec75c08c08283dce794ef4d6be0c0cdb33ba06f75"
+    },
+    {
+      "path": "assets/images/admin/lnb/down.svg",
+      "size": 535,
+      "sha256": "a771c0673102683bb4fbdfe219016d6c2ff0132ca8bb25e3568eabb93c1c2632"
+    },
+    {
+      "path": "assets/images/admin/lnb/folder_close.svg",
+      "size": 756,
+      "sha256": "12d12862625598439a37b13f26bca1ee1348563e3ac9b9ed51bbf32d49af66e7"
+    },
+    {
+      "path": "assets/images/admin/lnb/folder_open.svg",
+      "size": 837,
+      "sha256": "6cd5f38be703dc3f0d3f5e31a78ad1ee4e801e4be5715650a83d0b6d24da990e"
+    },
+    {
+      "path": "assets/images/admin/lnb/up.svg",
+      "size": 539,
+      "sha256": "5f03ce28def749dba26de7f68f1a820e2db7cb8bcbde821bd42a42de3655d934"
+    },
+    {
+      "path": "assets/images/admin/logo-symbol.svg",
+      "size": 2683,
+      "sha256": "2f1b47db80f4af157013c011d5d97fe516c418283a1d88866648a19187c4a273"
+    },
+    {
+      "path": "assets/images/admin/main-arrow-right-20260918.svg",
+      "size": 690,
+      "sha256": "68ba1288897523e18d218c8be87fe5ff83c89f50a8cacb87b5ac7a2ffad159d8"
+    },
+    {
+      "path": "assets/images/admin/modal/authority-close.svg",
+      "size": 793,
+      "sha256": "1c9cef667bf70ecabd39b4faf54e27affab22067742a728f17be99d5930a24bb"
+    },
+    {
+      "path": "assets/images/admin/modal/close.svg",
+      "size": 200,
+      "sha256": "13ca7bde17969d5099151799aec04083b99205455308986fb8f1a06c138f58fc"
+    },
+    {
+      "path": "assets/images/admin/search.svg",
+      "size": 866,
+      "sha256": "41d5c8b530bab7c786f11b31ab73a26b152e3af4abb6d4ef03bdbed54e015818"
+    },
+    {
+      "path": "assets/images/admin/select/arrow-large.svg",
+      "size": 683,
+      "sha256": "e9c84575019d59db16805ebf33af210227d56e5ecff01ffb2adabe33e938296c"
+    },
+    {
+      "path": "assets/images/admin/select/arrow-medium.svg",
+      "size": 688,
+      "sha256": "f9350b14a2b900c343ab3b887e1c1b0c8ca129266b923f07beee024eaa413c41"
+    },
+    {
+      "path": "assets/images/admin/select/arrow-small.svg",
+      "size": 693,
+      "sha256": "564fabdff54e0fcac14b177e9c6e19fcefc4edba1841e20e7835baf03d30ff17"
+    },
+    {
+      "path": "assets/images/admin/select/check-large.svg",
+      "size": 384,
+      "sha256": "6f11ee07c0b0b2361ebba08170eaca65ce584ae88a8fac27b2e19a586e413993"
+    },
+    {
+      "path": "assets/images/admin/select/check-medium.svg",
+      "size": 386,
+      "sha256": "cd8a626900fbb1cf0202423e955193b841cfe8a925e6def50f740845862f3237"
+    },
+    {
+      "path": "assets/images/admin/select/check-small.svg",
+      "size": 370,
+      "sha256": "3b492ae11156f4f9d0fb926ad0403eef075606211e35846257be41de0aa55040"
+    },
+    {
+      "path": "assets/images/admin/select/status-danger.svg",
+      "size": 1023,
+      "sha256": "ffe42a5079bca87127c0a2f0e902d8b4c3d0702ce8efe53cc99c3d1e3693a770"
+    },
+    {
+      "path": "assets/images/admin/select/status-info.svg",
+      "size": 1080,
+      "sha256": "1f82cfea5c68ce763ba492a05815db1622bec9c7642d2427997f4b54bd555e1f"
+    },
+    {
+      "path": "assets/images/admin/select/status-success.svg",
+      "size": 806,
+      "sha256": "659e202028e77b55a4303a0fb9071f74907582b9d27dc6eca813824578559c05"
+    },
+    {
+      "path": "assets/images/admin/stat-book.svg",
+      "size": 1258,
+      "sha256": "f50bdb4825270174ef2615a01059d0d64f885df0f640f219291cb873b6e25276"
+    },
+    {
+      "path": "assets/images/admin/stat-comments.svg",
+      "size": 1265,
+      "sha256": "ce8f87ee40845d002426ee82ea76c7d9daa9998abd29585514f21a4ae5d84cde"
+    },
+    {
+      "path": "assets/images/admin/stat-graduation.svg",
+      "size": 1570,
+      "sha256": "b12f486bf668bd2959808fdb3677daf844ed41a8669b5a6b6b9d2572568186a3"
+    },
+    {
+      "path": "assets/images/admin/stat-group.svg",
+      "size": 1123,
+      "sha256": "8dde583c2791e4ff2b336ee1b6eb0fb0b9f3a18afdd4770e73d7d96681918aa1"
+    },
+    {
+      "path": "assets/images/admin/stat-monitor.svg",
+      "size": 2069,
+      "sha256": "79477490b4b9dd6dfe39df380fce81153375e9c6520088f93a4c6ab22aa6ba7f"
+    },
+    {
+      "path": "assets/images/admin/system/folder_close.svg",
+      "size": 656,
+      "sha256": "093d120318549573560fd7290b415ecd48517fd304f8a0c4a9273a6dc92f61f9"
+    },
+    {
+      "path": "assets/images/admin/system/folder_open.svg",
+      "size": 796,
+      "sha256": "f77b65b9a13361d11f1c9d5b0364311b30b45a3a67b88d5748c888df8f759308"
+    },
+    {
+      "path": "assets/images/admin/system/refresh.svg",
+      "size": 760,
+      "sha256": "baa91039c2dd22e2c9c9561d8dc8c09c7a0860506d6ce394aee65e653e586ebb"
+    },
+    {
+      "path": "assets/images/classroom/arrow-right.svg",
+      "size": 695,
+      "sha256": "724e31418dd844ada19733cc74b802a55e5f26f0e28f997dc8b4b25abf0d0d8e"
+    },
+    {
+      "path": "assets/images/classroom/attachment.svg",
+      "size": 653,
+      "sha256": "1b065a7412a63bb315e3c11c5b1784a5c63f7204f70f733be6d80848244fa5ce"
+    },
+    {
+      "path": "assets/images/classroom/curriculum.svg",
+      "size": 766,
+      "sha256": "a6478e9005370cf08c53e6321642e4d0c11ca51ea55d132e4178eecd7c8eac09"
+    },
+    {
+      "path": "assets/images/classroom/exam.svg",
+      "size": 466,
+      "sha256": "4204a382d10b6e421d0a9891c8b4e53179f774125fd49f17704858a8f0ee1dd7"
+    },
+    {
+      "path": "assets/images/classroom/home.svg",
+      "size": 597,
+      "sha256": "eea1a58657509d19b6266bfe0eb3d18d0c73256e65f9b5064f0ca1f82399e351"
+    },
+    {
+      "path": "assets/images/classroom/logo.svg",
+      "size": 33620,
+      "sha256": "416a36d4c099178d4fd17083c6f646e5af19898a609eb0cf2b9c62b00bbed8ee"
+    },
+    {
+      "path": "assets/images/classroom/material.svg",
+      "size": 2623,
+      "sha256": "88861dc325a74ea9b69be15bf042c22327cde4c8711b9139c39faacd9a54b41d"
+    },
+    {
+      "path": "assets/images/classroom/menu.svg",
+      "size": 907,
+      "sha256": "f6b659a2bfd020254d41b027774a39e4bb4de2f88401fe07d561430d9acc91c9"
+    },
+    {
+      "path": "assets/images/classroom/notice.svg",
+      "size": 922,
+      "sha256": "6d4245deacad8471091c04536b98aa892d9fbadb10cad6a5951661044f2c0ce9"
+    },
+    {
+      "path": "assets/images/classroom/offline-symbol.svg",
+      "size": 2586,
+      "sha256": "abb30adf7a2dc6a512dba4736860925a52359b1f3efaf1944d68866020a59505"
+    },
+    {
+      "path": "assets/images/classroom/qa.svg",
+      "size": 587,
+      "sha256": "3b687dba183c178eefaf847b397469b8d5b765dac9b9a42e2e1b722eeddf361d"
+    },
+    {
+      "path": "assets/images/classroom/search.svg",
+      "size": 1011,
+      "sha256": "cd0dce77383b6a97fba1a9cbf95277c54750e3df4d3013a9b47ada392e0fcdf1"
+    },
+    {
+      "path": "assets/images/classroom/survey.svg",
+      "size": 533,
+      "sha256": "eebcb94e1e5522c14fa1d79f513cab806933d362713c66f5f377caa807abaa07"
+    },
+    {
+      "path": "assets/images/common/all-menu-close.svg",
+      "size": 793,
+      "sha256": "16cbfcfdde89da7e415dfc8e9ea92bf469614c2fed46a341f5618f13e96ff9da"
+    },
+    {
+      "path": "assets/images/common/all-menu-globe.svg",
+      "size": 2361,
+      "sha256": "24f1695115ee3326740b01ea5232e7105d0327da0530f226f1b285b679286443"
+    },
+    {
+      "path": "assets/images/common/all-menu-mobile-close.svg",
+      "size": 800,
+      "sha256": "9c17acaddeb75aa5673bbb82cfe8f78e5253abc8da334ed374fddba099de72a7"
+    },
+    {
+      "path": "assets/images/common/all-menu-utility-divider.svg",
+      "size": 238,
+      "sha256": "8958495e9f9c29d98add5b6ea50a964aa78894a01b0e66fc30fd3078cb87ed22"
+    },
+    {
+      "path": "assets/images/common/all-menu-view-mode.svg",
+      "size": 4026,
+      "sha256": "6c8920e41fc4370ab144ad695bbd0e84c4fe04960d0f9c7166e0dcd3e6737499"
+    },
+    {
+      "path": "assets/images/common/board-private.svg",
+      "size": 1771,
+      "sha256": "813cceaeac2fc9fa59ba8ac1136ba013ef289b919166acb82975d54ab0e2b99d"
+    },
+    {
+      "path": "assets/images/common/brand.svg",
+      "size": 34202,
+      "sha256": "5a07610e660caf054d323cfb70c3129141decb558ec6ab301cc31861a922dab8"
+    },
+    {
+      "path": "assets/images/common/breadcrumb-chevron.svg",
+      "size": 526,
+      "sha256": "9c25aa24272ce1c6a2564b96f4d8788e58a6cc3b75a3a53d6ef8e8bd2333a681"
+    },
+    {
+      "path": "assets/images/common/breadcrumb-home.svg",
+      "size": 617,
+      "sha256": "3ae6b18a53a9cdfe41777d1d7fca3160bb742cb47162943f043602cf0dfe2ad7"
+    },
+    {
+      "path": "assets/images/common/carousel-next-small.svg",
+      "size": 696,
+      "sha256": "30e8e6ddf99df9435bb1ed5c41457a04bd08ddd4fb10682a95501e9148f93ac2"
+    },
+    {
+      "path": "assets/images/common/carousel-pause-small.svg",
+      "size": 725,
+      "sha256": "5e3ec30e6de7612a7c626640e52f517ead05b4a91f2f5b46551a0a87643fb931"
+    },
+    {
+      "path": "assets/images/common/carousel-play-small.svg",
+      "size": 697,
+      "sha256": "8ae5ee1db836624a5ed92c232a02576056d2a9e8a2b9557cd91ab24d52de27ff"
+    },
+    {
+      "path": "assets/images/common/carousel-prev-small.svg",
+      "size": 692,
+      "sha256": "da2a5dab52b0dc7d6df6a608908b49ea2c5b451dabfd6c58e6d8d4f6eb0284e7"
+    },
+    {
+      "path": "assets/images/common/category-check.svg",
+      "size": 387,
+      "sha256": "6d5aa9e37e6aad6f1268d8e2de8f7c29237f0da0ce9a3d25fd9fb22662b1aa3d"
+    },
+    {
+      "path": "assets/images/common/chevron-down.svg",
+      "size": 661,
+      "sha256": "b246c0516159c000e45f4349a5b78ac64c1903755e5e2fbe83af1dc2e38b6619"
+    },
+    {
+      "path": "assets/images/common/committee-step-arrow.svg",
+      "size": 455,
+      "sha256": "31afcfdefa617199446931d2a11cd8f2225eb4ef055d65317f16c64585085d2f"
+    },
+    {
+      "path": "assets/images/common/directive-checkbox-check.svg",
+      "size": 384,
+      "sha256": "a2dd9d4de579006668836fe4beb881a2ca85cbec2e7f0512517a073e3122970a"
+    },
+    {
+      "path": "assets/images/common/directive-document-white.svg",
+      "size": 1280,
+      "sha256": "908f9d078e06956cbedc906f0edd50d9a11c1c7fbf6da5738867aae5d57e754a"
+    },
+    {
+      "path": "assets/images/common/directive-download-white.svg",
+      "size": 1131,
+      "sha256": "877e887fd39ba0e4641d49a9568fdaeb615dfe2299de0dbcd358e458359855be"
+    },
+    {
+      "path": "assets/images/common/directive-share-white.svg",
+      "size": 1624,
+      "sha256": "039c4f905b32b6ef34bc31b67085f01cf87cff1a8b58d30716d7ea47655da792"
+    },
+    {
+      "path": "assets/images/common/directive-withdraw.svg",
+      "size": 1318,
+      "sha256": "1838ee898ae37937c2a1da18d939cd887693ee382ce05e8638e7ec50889270e1"
+    },
+    {
+      "path": "assets/images/common/document-download.svg",
+      "size": 1172,
+      "sha256": "f6bc39b33897013c5479fb2637a87a617cb341a24505b29d32132ce255417be6"
+    },
+    {
+      "path": "assets/images/common/education-brand-mobile.svg",
+      "size": 34232,
+      "sha256": "48314a9e5976893d22d02c72f7a890f0f60900858f1ec03e17b3bc7f35f7b7d2"
+    },
+    {
+      "path": "assets/images/common/education-login.svg",
+      "size": 1127,
+      "sha256": "a71e1c6fc2ed839ba693e5fbaf01ae2df15408b7f7cadb8b6a84e6365220205a"
+    },
+    {
+      "path": "assets/images/common/education-pagination-ellipsis-1725.svg",
+      "size": 897,
+      "sha256": "4d632d11af3800d57583c97ab825b6bb8d07535adc216125a801c1a332fd4a44"
+    },
+    {
+      "path": "assets/images/common/education-pagination-next-1725.svg",
+      "size": 688,
+      "sha256": "2fdf15cc8bf32cf74429ed6c3eb30b3b63c1410ac9a0b54f1a1c77c21081533d"
+    },
+    {
+      "path": "assets/images/common/education-pagination-prev-1725.svg",
+      "size": 682,
+      "sha256": "34649a823b2b004650bec474fc6092f83cec8a8f44b4fe09ffe33cdf5c0b991b"
+    },
+    {
+      "path": "assets/images/common/faq-chevron-down.svg",
+      "size": 683,
+      "sha256": "e9c84575019d59db16805ebf33af210227d56e5ecff01ffb2adabe33e938296c"
+    },
+    {
+      "path": "assets/images/common/flag.svg",
+      "size": 3279,
+      "sha256": "6a71b24126a5fe32799ec73d575ba784475aea0ad441956aa363ca3c650b2df6"
+    },
+    {
+      "path": "assets/images/common/footer-accessibility-pc.svg",
+      "size": 72317,
+      "sha256": "61217c4b7d4cdecd8b7e624657dae3fc17e3cfda8b84e58949c0e3e42330fcd0"
+    },
+    {
+      "path": "assets/images/common/footer-brand.svg",
+      "size": 70989,
+      "sha256": "15250de0d44983d2c2b16f6b5efa7e4959c633618fb454d58d47a9d57cec7b2d"
+    },
+    {
+      "path": "assets/images/common/footer-eprivacy-pc.svg",
+      "size": 778989,
+      "sha256": "5f716b9e36bceda568b11ad347d6d30df4fe7683fbb04ce485a7df18617d809b"
+    },
+    {
+      "path": "assets/images/common/footer-institution-brand.svg",
+      "size": 33821,
+      "sha256": "a6401a47ae914ee52521957060ca215cdf28252386435fe80b15dda9354194b3"
+    },
+    {
+      "path": "assets/images/common/footer-link-arrow.svg",
+      "size": 537,
+      "sha256": "03a228f699873fd0720d5ac815cba368539171a2643e228b44412aedd7da7407"
+    },
+    {
+      "path": "assets/images/common/footer-partner-next.svg",
+      "size": 542,
+      "sha256": "1a69ff8b8b198b6034c2833b7d5cffc8e4471f63792a1a0f3f1ccb6bedb6f170"
+    },
+    {
+      "path": "assets/images/common/footer-partner-pause.svg",
+      "size": 581,
+      "sha256": "710dc73cb0fb540b37b63e59388b3f1f4dbb0eb1b668cc4779965ae49f19f225"
+    },
+    {
+      "path": "assets/images/common/footer-partner-previous.svg",
+      "size": 543,
+      "sha256": "4b7664334b5cd193535ac5482828ced85280f07743235e49a20a4271a31f8c14"
+    },
+    {
+      "path": "assets/images/common/gnb-chevron-down.svg",
+      "size": 688,
+      "sha256": "f9350b14a2b900c343ab3b887e1c1b0c8ca129266b923f07beee024eaa413c41"
+    },
+    {
+      "path": "assets/images/common/icon-home.svg",
+      "size": 606,
+      "sha256": "ad3ff48b3e4fd9176edc5fae6c9e4e8def40d97d6dbf13b0e404d863a719c488"
+    },
+    {
+      "path": "assets/images/common/information-notice-message-mobile-1720.svg",
+      "size": 941,
+      "sha256": "8ea85cb8884aafe4cb7818e52bd0eca488beb3f6c145956ba0a2573770496ba2"
+    },
+    {
+      "path": "assets/images/common/information-notice-message.svg",
+      "size": 1153,
+      "sha256": "69e815221cad731609956f19af71b21ba0b57f15928f8e9e377462e506d9c11e"
+    },
+    {
+      "path": "assets/images/common/institution-location-1178.svg",
+      "size": 937,
+      "sha256": "40ad5d8cbd355c3f6779a47474ae888c55d007d42d8967bb9951d8d97ef1f952"
+    },
+    {
+      "path": "assets/images/common/institution-map.svg",
+      "size": 942,
+      "sha256": "04196706b72fbf7f40ba45c86a34f12772dab213247574d02e5395b6db39cdb0"
+    },
+    {
+      "path": "assets/images/common/krds-identifier-caption.svg",
+      "size": 7622,
+      "sha256": "7b21953a4f9b82734747684bc48f415ef56754e42e2cf449514d389c6be9e6dd"
+    },
+    {
+      "path": "assets/images/common/krds-identifier-symbol.svg",
+      "size": 1596,
+      "sha256": "b024181fe0396bd38384f99b5393cfedbd05fbdb910c5b503d27619e2811aea4"
+    },
+    {
+      "path": "assets/images/common/krds-identifier-wordmark.svg",
+      "size": 1691,
+      "sha256": "ee9eeaadfc62d77737b14fb278d005b17813d530779901832abae35461f54e32"
+    },
+    {
+      "path": "assets/images/common/link-arrow-right-small.svg",
+      "size": 697,
+      "sha256": "e35d2397d787493ef9c2c55321c52b2d93f7f4a384be3bf5e8586d8658710070"
+    },
+    {
+      "path": "assets/images/common/link-arrow.svg",
+      "size": 657,
+      "sha256": "707a493fe0406c05b09711d6154fd7ad77d7bce2fb13ee07e252af13d0bb5381"
+    },
+    {
+      "path": "assets/images/common/lnb-chevron-right.svg",
+      "size": 695,
+      "sha256": "724e31418dd844ada19733cc74b802a55e5f26f0e28f997dc8b4b25abf0d0d8e"
+    },
+    {
+      "path": "assets/images/common/lnb-submenu-bullet.svg",
+      "size": 273,
+      "sha256": "707d30df4d6084ede2c5ddfd44dd43b8b70161d90f910ca2bb31de7464d16409"
+    },
+    {
+      "path": "assets/images/common/location-map.svg",
+      "size": 944,
+      "sha256": "213572020e12b4a21654108d665ace581b0bcfe74786dbba8c3195cc0aa63ae0"
+    },
+    {
+      "path": "assets/images/common/menu.svg",
+      "size": 825,
+      "sha256": "7bbeec385acd5f5a3a16bf0f3419d3521d3ba50e017b0e176038b9cbf2cd190b"
+    },
+    {
+      "path": "assets/images/common/open-new-window.svg",
+      "size": 1206,
+      "sha256": "227d5701b4713e8ce6baa33534369866df11c95cefe5f2ced3e100c8c3b312ef"
+    },
+    {
+      "path": "assets/images/common/pagination-ellipsis.svg",
+      "size": 904,
+      "sha256": "b84849b18f17a4500bd09f7eea5c1e1c7b4d465fe3d437436c62e1b4f9960e46"
+    },
+    {
+      "path": "assets/images/common/pagination-previous.svg",
+      "size": 689,
+      "sha256": "8d07418852411434a8198790f27691444fb36e171a3bb6e7e5adc99bcfa7fead"
+    },
+    {
+      "path": "assets/images/common/popup-info.svg",
+      "size": 942,
+      "sha256": "f8269fbf46e85cb8e3f0d7977d31422c9fd26a3a314f03a58fa01e1ea971d069"
+    },
+    {
+      "path": "assets/images/common/portal-brand-mobile.svg",
+      "size": 34238,
+      "sha256": "1cdbf64c249f1636bb58dd5d5cbae416f7d681af9ae2e9dd92cdbc5b6669b263"
+    },
+    {
+      "path": "assets/images/common/process-step-arrow.svg",
+      "size": 455,
+      "sha256": "31afcfdefa617199446931d2a11cd8f2225eb4ef055d65317f16c64585085d2f"
+    },
+    {
+      "path": "assets/images/common/record-danger.svg",
+      "size": 936,
+      "sha256": "a4af96a0aede3f2e1f90304fa177e17939afa3f11c7ee1a5d9462e35e906e2c6"
+    },
+    {
+      "path": "assets/images/common/record-result-exclamation.svg",
+      "size": 1187,
+      "sha256": "6e45b559b2b69f78c4d779c796ac47d8d5ac35aff3d3d2df823efbab15a13921"
+    },
+    {
+      "path": "assets/images/common/record-success.svg",
+      "size": 765,
+      "sha256": "6d00596ec1dea113b1eccc3bbda9c45bc9d8059b0f36504ff2f56745ac5fc731"
+    },
+    {
+      "path": "assets/images/common/recovery-arrow-right.svg",
+      "size": 695,
+      "sha256": "724e31418dd844ada19733cc74b802a55e5f26f0e28f997dc8b4b25abf0d0d8e"
+    },
+    {
+      "path": "assets/images/common/select-arrow-filled.svg",
+      "size": 329,
+      "sha256": "0464d7b2b1dba2f99091346b0b5c0b355999cc3db8ef166b363858df047fc13b"
+    },
+    {
+      "path": "assets/images/common/signup-checkbox-checked.svg",
+      "size": 384,
+      "sha256": "a2dd9d4de579006668836fe4beb881a2ca85cbec2e7f0512517a073e3122970a"
+    },
+    {
+      "path": "assets/images/common/signup-select-arrow.svg",
+      "size": 683,
+      "sha256": "e9c84575019d59db16805ebf33af210227d56e5ecff01ffb2adabe33e938296c"
+    },
+    {
+      "path": "assets/images/common/social-blog-white.svg",
+      "size": 2561,
+      "sha256": "da28c96d83067284d7ce2ea5890abc1e4e53826728aa3837b2469fbce484d161"
+    },
+    {
+      "path": "assets/images/common/social-facebook-white.svg",
+      "size": 864,
+      "sha256": "63179e225415e5444c56b2e54152c6b2e40cfa3e9a769388c6b80c0dfff07d71"
+    },
+    {
+      "path": "assets/images/common/social-instagram-white.svg",
+      "size": 3872,
+      "sha256": "05df6a385eb87d2a09c1f24e93dfbcab325ad7fc9c3565096da44b53f9387dac"
+    },
+    {
+      "path": "assets/images/common/social-youtube-white.svg",
+      "size": 923,
+      "sha256": "5e9e368212c00525a1d2e7a1af0ea768bc7df2d93b371ddae1b2937e6ed1fd8b"
+    },
+    {
+      "path": "assets/images/common/system-info-teal.svg",
+      "size": 959,
+      "sha256": "1b81299ede27e5f0f829d96ee765b6ddeddbda914c921534c98f0aa1dbaaefbe"
+    },
+    {
+      "path": "assets/images/education/account-visibility-off.svg",
+      "size": 1954,
+      "sha256": "9a55706fd4a2325018bb3257d5c616c4e45b521086be71256227160d48306228"
+    },
+    {
+      "path": "assets/images/education/agency-caduceus-1699.svg",
+      "size": 1743,
+      "sha256": "9ac256676a1e6bae984591d42e0eb2da63ddaacd317e142221420b4fd44e33e9"
+    },
+    {
+      "path": "assets/images/education/agency-decoration-mobile-1723.svg",
+      "size": 759,
+      "sha256": "7e022683ae5f227c1c48abad9739f4c015733481d0b0b30acf883f8ef3b45aab"
+    },
+    {
+      "path": "assets/images/education/agency-orbit-inner-1699.svg",
+      "size": 262,
+      "sha256": "2dc6ed8854ece7fa091d707f29a9a09627631ed2d3552850411ac50de106b16a"
+    },
+    {
+      "path": "assets/images/education/agency-orbit-middle-1699.svg",
+      "size": 262,
+      "sha256": "0433ac1cb1f821eaeb61b208f0e913b275db3781e06e656c0b5ffab62363d5a8"
+    },
+    {
+      "path": "assets/images/education/agency-orbit-outer-1699.svg",
+      "size": 262,
+      "sha256": "e61d246367edffc0ff85beeb49053576fb6a8eb7c5069efb60f02a8d972bf977"
+    },
+    {
+      "path": "assets/images/education/agency-wave-1699.svg",
+      "size": 444,
+      "sha256": "c7e9c3c563d475b522658a35af75bd656a73e3ef4fa5c7be7a7490111358a5bf"
+    },
+    {
+      "path": "assets/images/education/alert-arrow-right.svg",
+      "size": 695,
+      "sha256": "724e31418dd844ada19733cc74b802a55e5f26f0e28f997dc8b4b25abf0d0d8e"
+    },
+    {
+      "path": "assets/images/education/alert-info.svg",
+      "size": 1024,
+      "sha256": "94c381a7bc17e7f81d6c139a92b23e03f6b83b0014331f512bd876c1ff039832"
+    },
+    {
+      "path": "assets/images/education/calendar-arrow-left.svg",
+      "size": 692,
+      "sha256": "da2a5dab52b0dc7d6df6a608908b49ea2c5b451dabfd6c58e6d8d4f6eb0284e7"
+    },
+    {
+      "path": "assets/images/education/calendar-arrow-right.svg",
+      "size": 696,
+      "sha256": "30e8e6ddf99df9435bb1ed5c41457a04bd08ddd4fb10682a95501e9148f93ac2"
+    },
+    {
+      "path": "assets/images/education/calendar-dropdown.svg",
+      "size": 491,
+      "sha256": "99db0536b292b5aa1d9fabd585adb5ae15ee0849c5432880da2db71a0b632b79"
+    },
+    {
+      "path": "assets/images/education/contact-inquiry-white-1667.png",
+      "size": 407,
+      "sha256": "1299137b6ae8b49db612eb6a1aafb8558306b0ed8c44b139b7911f7ca96119f9"
+    },
+    {
+      "path": "assets/images/education/elearning-audience-medical.png",
+      "size": 5119,
+      "sha256": "595a94d43fccb11cefa19e8c84e83fc5e314bb9c1f9cd2a841c91b3c19217019"
+    },
+    {
+      "path": "assets/images/education/elearning-audience-public.png",
+      "size": 3898,
+      "sha256": "97e8729759662b8a9dbe0f170c703f23a6670cd5d02b3362d78b8b4020d66d83"
+    },
+    {
+      "path": "assets/images/education/elearning-audience-registered.png",
+      "size": 6665,
+      "sha256": "c8ff8be94b79f11dfe164b16158fc5cd23e0103433a0ef34f2ed2a70abb0a999"
+    },
+    {
+      "path": "assets/images/education/elearning-pagination-left.svg",
+      "size": 689,
+      "sha256": "8d07418852411434a8198790f27691444fb36e171a3bb6e7e5adc99bcfa7fead"
+    },
+    {
+      "path": "assets/images/education/elearning-pagination-more.svg",
+      "size": 904,
+      "sha256": "b84849b18f17a4500bd09f7eea5c1e1c7b4d465fe3d437436c62e1b4f9960e46"
+    },
+    {
+      "path": "assets/images/education/elearning-pagination-right.svg",
+      "size": 695,
+      "sha256": "724e31418dd844ada19733cc74b802a55e5f26f0e28f997dc8b4b25abf0d0d8e"
+    },
+    {
+      "path": "assets/images/education/elearning-select-arrow.svg",
+      "size": 321,
+      "sha256": "bf1507eb2145ba2c1a83076e6c94fb80960bcfd0baeb4a97386b974b0f521ebc"
+    },
+    {
+      "path": "assets/images/education/elearning-step-arrow.svg",
+      "size": 455,
+      "sha256": "31afcfdefa617199446931d2a11cd8f2225eb4ef055d65317f16c64585085d2f"
+    },
+    {
+      "path": "assets/images/education/elearning-step-book.svg",
+      "size": 634,
+      "sha256": "b197d181d22c1a4b0f830823ae1aa1a99960ea75aab7df277811e7022075102b"
+    },
+    {
+      "path": "assets/images/education/elearning-step-calendar.svg",
+      "size": 697,
+      "sha256": "e3d0253de503cb489c9635d160a3fa07cd28522b279397e3af7c25b07699dd66"
+    },
+    {
+      "path": "assets/images/education/elearning-step-edit.svg",
+      "size": 593,
+      "sha256": "4d2552e090738be36eaa3dc05222ddc7d36d3dbf6a3e07c43ead0dc9001d7fe4"
+    },
+    {
+      "path": "assets/images/education/elearning-step-mail.svg",
+      "size": 781,
+      "sha256": "07400f0e2d867845913a6ed2a8a2c89565e89de093b7ce749c4dc516161f23fe"
+    },
+    {
+      "path": "assets/images/education/elearning-users.svg",
+      "size": 1191,
+      "sha256": "5e9f985a9fde35fc8f6f4da6be124b56d349415ec184b9dc237b2604f472f552"
+    },
+    {
+      "path": "assets/images/education/featured-arrow.svg",
+      "size": 542,
+      "sha256": "1066816d5cd5db469e6208600bc7d0041e5cb5aff32d85ca0238bec90dbf1736"
+    },
+    {
+      "path": "assets/images/education/gnb-arrow-default.svg",
+      "size": 688,
+      "sha256": "f9350b14a2b900c343ab3b887e1c1b0c8ca129266b923f07beee024eaa413c41"
+    },
+    {
+      "path": "assets/images/education/login-notice-bullet.svg",
+      "size": 275,
+      "sha256": "e64450a0e58fbadd80b51c56090d4911ffa66fa5aa726473c894b4725ca96e72"
+    },
+    {
+      "path": "assets/images/education/medical-overview-hero-1680.png",
+      "size": 1190966,
+      "sha256": "de71a79ec9134ccfd389e36ea50643f1fd52605e2896cacab5c0b617c0c76258"
+    },
+    {
+      "path": "assets/images/education/mobile/contact-inquiry-1717.png",
+      "size": 407,
+      "sha256": "d9df57522fdd52e7db2fd8ed4b155aa87a973e8103a57b57c8c11463dce086ab"
+    },
+    {
+      "path": "assets/images/education/mobile/quick-consult-1705.svg",
+      "size": 2270,
+      "sha256": "b80c4e538d7ba9d57814c0d005d9bb3169f1c472f96d2558e66fdfed50e47fc3"
+    },
+    {
+      "path": "assets/images/education/mobile/quick-faq-1705.svg",
+      "size": 3068,
+      "sha256": "4ad1da1532ba8feae9c94f13d3f2e68ef4fde46f309a9a98e44f92e9bcfd3b75"
+    },
+    {
+      "path": "assets/images/education/mobile/quick-status-1705.svg",
+      "size": 2167,
+      "sha256": "ae862ca5c3717623c85c3cf519b72b95a7553d6ce78314152d2aecf0d039cf97"
+    },
+    {
+      "path": "assets/images/education/mobile/quick-system-1705.svg",
+      "size": 3014,
+      "sha256": "79532c48f1bc4bb700359c2479db4166cd5238a4ff26e8a32996d239886f41dc"
+    },
+    {
+      "path": "assets/images/education/news-more-1667.svg",
+      "size": 729,
+      "sha256": "34a3c23212b4c3ed511747937f16fe99ddbd9de704e2f4592ea3f48bde1a6286"
+    },
+    {
+      "path": "assets/images/education/popup-arrow-left.svg",
+      "size": 687,
+      "sha256": "1117b053a038f64b115cb28bb707d3cc537851f69d701ba38b980f8a8b6b21c2"
+    },
+    {
+      "path": "assets/images/education/popup-arrow-right.svg",
+      "size": 693,
+      "sha256": "ed1199ddb4a2d6746af4ef5a99ef1c9f86010aa8917645683179dd94787d43a7"
+    },
+    {
+      "path": "assets/images/education/popup-close.svg",
+      "size": 794,
+      "sha256": "b22b50b1a305fce5c9933a69161e454f67e92ef70a6f4b3d8a005d3e5fc457df"
+    },
+    {
+      "path": "assets/images/education/popup-registration.png",
+      "size": 306246,
+      "sha256": "f2d9886af78d47d08ed9fb2620922b32a4629cf321e1cdd39d2c0c12d28c45aa"
+    },
+    {
+      "path": "assets/images/education/popup-stop.svg",
+      "size": 722,
+      "sha256": "e64aa468807bacb3aeca7494f1c80b843d60212806f5d24924e0383a016b6497"
+    },
+    {
+      "path": "assets/images/education/program-advanced-icon.png",
+      "size": 12122,
+      "sha256": "f7a1751338df2077d6ace4c72875c86691f266c02bccdf3b88d1032d2be753fd"
+    },
+    {
+      "path": "assets/images/education/program-basic-icon.png",
+      "size": 8019,
+      "sha256": "74a182347c0d8959bb7891caa228091a7fa35e57814e4ff89d69bcf3951ad561"
+    },
+    {
+      "path": "assets/images/education/program-name-1669.svg",
+      "size": 783,
+      "sha256": "aeb67a02445a141d61b88662aa8787c753975b824916645f010907c78f71132b"
+    },
+    {
+      "path": "assets/images/education/program-note-1669.svg",
+      "size": 892,
+      "sha256": "473128fcd2a8bb81a788d3f32dcae0d0712d57739540a409dcfbd18e75ca84b9"
+    },
+    {
+      "path": "assets/images/education/quick-consult-1667.svg",
+      "size": 3270,
+      "sha256": "c3f2331c5ae6e5ce09c2de79b726db03dc4450a828af800405466e77c79cc560"
+    },
+    {
+      "path": "assets/images/education/quick-guide-1667.svg",
+      "size": 2485,
+      "sha256": "6287e914328ed8a4d98623d5f3ba23a42aaae20597d696d68c473864fdb48164"
+    },
+    {
+      "path": "assets/images/education/quick-status-1667.svg",
+      "size": 2836,
+      "sha256": "c2f4748940a3a20d4de64c8126051cee36e3fd6917a441043252ee9e1c5ac660"
+    },
+    {
+      "path": "assets/images/education/quick-system-1667.svg",
+      "size": 3572,
+      "sha256": "e677888081a6de9cb0171f70b2e44fe5afcad5ada02b7883687ef3f0622cc922"
+    },
+    {
+      "path": "assets/images/education/recovery/certification.svg",
+      "size": 1732,
+      "sha256": "a35fd653cd2df50c2e611b165d0a7c4b6ee7a79e2213bd3f8eaf49f01bffedf3"
+    },
+    {
+      "path": "assets/images/education/recovery/completed.svg",
+      "size": 491,
+      "sha256": "684f3d7c9e16f265f77978922185e0208c0712e3b1c0f0fa67b3c47c472ac224"
+    },
+    {
+      "path": "assets/images/education/recovery/line-completed.svg",
+      "size": 283,
+      "sha256": "ae56bb64115b5d751daf15f02ba2ba2be8479fd48291d5d2b21b99becda0ad87"
+    },
+    {
+      "path": "assets/images/education/recovery/line-pending.svg",
+      "size": 320,
+      "sha256": "63b11c894a1d34d2b7b1445b0441b09c27c31ee69df44a668a3a1c8cbc8cf480"
+    },
+    {
+      "path": "assets/images/education/search.svg",
+      "size": 934,
+      "sha256": "574a71b57ebc558f1d0b6b484b61019e354a7d6960b30e93378dad8b575e8998"
+    },
+    {
+      "path": "assets/images/education/signup/line-completed.svg",
+      "size": 295,
+      "sha256": "e74166b51a3849f1ec69eb318ad6c48ee1f1d522f331c7555b23199c73641e7d"
+    },
+    {
+      "path": "assets/images/education/signup/line-current.svg",
+      "size": 330,
+      "sha256": "7c780c2725bee552e3fadda603910ea037a9ccea69a1c47c5a293f848dc7b234"
+    },
+    {
+      "path": "assets/images/education/signup/line-pending.svg",
+      "size": 295,
+      "sha256": "94e8c962e16240afb5308515d7e9b2e0f3187c0dc96a0171fcef507d3dcc9118"
+    },
+    {
+      "path": "assets/images/education/step-arrow.svg",
+      "size": 455,
+      "sha256": "31afcfdefa617199446931d2a11cd8f2225eb4ef055d65317f16c64585085d2f"
+    },
+    {
+      "path": "assets/images/education/step-book.svg",
+      "size": 634,
+      "sha256": "b197d181d22c1a4b0f830823ae1aa1a99960ea75aab7df277811e7022075102b"
+    },
+    {
+      "path": "assets/images/education/step-calendar.svg",
+      "size": 697,
+      "sha256": "e3d0253de503cb489c9635d160a3fa07cd28522b279397e3af7c25b07699dd66"
+    },
+    {
+      "path": "assets/images/education/step-edit.svg",
+      "size": 593,
+      "sha256": "4d2552e090738be36eaa3dc05222ddc7d36d3dbf6a3e07c43ead0dc9001d7fe4"
+    },
+    {
+      "path": "assets/images/education/step-mail.svg",
+      "size": 781,
+      "sha256": "07400f0e2d867845913a6ed2a8a2c89565e89de093b7ce749c4dc516161f23fe"
+    },
+    {
+      "path": "assets/images/education/support-guide-message-1682.svg",
+      "size": 1153,
+      "sha256": "bbebfed44f6ebb102521b0f40d5fbfbe27fd37db9d6c00d855c1c56611851035"
+    },
+    {
+      "path": "assets/images/education/support-program-renewal.png",
+      "size": 10524,
+      "sha256": "f45112a06ef9044e75e7456346381777925ea5b41b75246bab8b9028eed1e421"
+    },
+    {
+      "path": "assets/images/english/about/org-2.svg",
+      "size": 253,
+      "sha256": "c3ced23992837066e8da08905e0b841190533135e19c0c4b1a208d5b59d70a01"
+    },
+    {
+      "path": "assets/images/english/about/org-3.svg",
+      "size": 253,
+      "sha256": "98380d85a3aae9f0626287ddbce76ec9bba5f7bdfae16982794509f3fc814ae6"
+    },
+    {
+      "path": "assets/images/english/about/org-4.svg",
+      "size": 253,
+      "sha256": "69e30346af5f1081497cb97dbb8b6473deccd6e77541a00785332aa3c6f2f1b1"
+    },
+    {
+      "path": "assets/images/english/about/org-5.svg",
+      "size": 273,
+      "sha256": "75897643a2ba834b2fd751823c6df986c8f95fd7cdede05a2d83858081091047"
+    },
+    {
+      "path": "assets/images/english/about/org-6.svg",
+      "size": 253,
+      "sha256": "846592fd684c1f43ef4ef8a0a17cd68aca60a857e0b174aa0b40ed89c6df6d3d"
+    },
+    {
+      "path": "assets/images/english/about/org-7.svg",
+      "size": 250,
+      "sha256": "3a7aa38c37e5b93ce30cff1af4e9fb494e9e6e4f18fe7a63a00f8138f622c770"
+    },
+    {
+      "path": "assets/images/english/about/org-8.svg",
+      "size": 253,
+      "sha256": "c34d9b9015b81db14f5449d98eb51a77af208bbd31a67404147be34b3e30cfd7"
+    },
+    {
+      "path": "assets/images/english/about/org-9.svg",
+      "size": 250,
+      "sha256": "331fb722c52a790c298287c83a2207b977e2629bade35f15f90bd2291f300b8a"
+    },
+    {
+      "path": "assets/images/english/brand.svg",
+      "size": 22524,
+      "sha256": "ff59fb2f843b9fa3ddf30dc612df15580cd615f80642dc38ceecd03e4b97ec42"
+    },
+    {
+      "path": "assets/images/english/customer-service.svg",
+      "size": 2339,
+      "sha256": "fe6c70c2c9db2d4654f52ed3928ca85624552fa1834b75dc4b1ab2c72228fda6"
+    },
+    {
+      "path": "assets/images/english/main-building.png",
+      "size": 1745107,
+      "sha256": "a8d9ae430be12659b982cabb4bbbcc02986b6f225f740e93271e75160fd55681"
+    },
+    {
+      "path": "assets/images/english/partner-court.png",
+      "size": 5769,
+      "sha256": "5a320d5e743db3f18f08ff794b48920acbfc1bc16e825ddda95fbb9f32b369cf"
+    },
+    {
+      "path": "assets/images/english/partner-hospice.png",
+      "size": 41958,
+      "sha256": "8eccb2831d4eea6b3e9d35ad0882ad4e4c24acd8cfa95f7b01d515ec1e7465c6"
+    },
+    {
+      "path": "assets/images/english/partner-ministry.svg",
+      "size": 1602,
+      "sha256": "bbbf709967ab7cbeae66e2ac2fe48f0b371c623560b730b44ec2085fe202e42a"
+    },
+    {
+      "path": "assets/images/english/partner-policy.svg",
+      "size": 2591,
+      "sha256": "51343dd31330c05eca56384823ecc56a7c64328e3b88fc6eb0e3196c05033a1b"
+    },
+    {
+      "path": "assets/images/information/advance-directive/access-equals-3397.svg",
+      "size": 454,
+      "sha256": "cdbe506aa28dcb1ce717e3069117a8390d1688ea0a347bc8098f0eeeb293133f"
+    },
+    {
+      "path": "assets/images/information/advance-directive/access-new-window-3397.svg",
+      "size": 1199,
+      "sha256": "3da41593ae88320db99dada1eaea0653675ad31f5c98d1db827b0825f9fb07c4"
+    },
+    {
+      "path": "assets/images/information/advance-directive/access-plus-3397.svg",
+      "size": 455,
+      "sha256": "0cbc243ad43610c1b891495b767feecb7c75969c75afeabfb1fce874131d6c5b"
+    },
+    {
+      "path": "assets/images/information/advance-directive/access-search-3397.svg",
+      "size": 901,
+      "sha256": "22021a12beaf69344b5c38249f7b7aec8701dbdbb77784b7044a5fdf093d1f18"
+    },
+    {
+      "path": "assets/images/information/advance-directive/access-task-3397.svg",
+      "size": 1155,
+      "sha256": "1426493d7aa00aec1bd4f72418b813c52a6a6d47b3ea8dcd26df72abc31f53c8"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-consult-1706.svg",
+      "size": 897,
+      "sha256": "1de4975b20886ebb3ddfdb92b111804efc09d6afa77a178087fd49dee0fc9ec6"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-decoration-1706.svg",
+      "size": 759,
+      "sha256": "7e022683ae5f227c1c48abad9739f4c015733481d0b0b30acf883f8ef3b45aab"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-form-back-1695.png",
+      "size": 1533324,
+      "sha256": "b9a4f1ea6221eeffe5ad7f463c7bb482452ad368a213b066b4e7b95c8f10cbee"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-form-example.png",
+      "size": 202654,
+      "sha256": "184087f9a7e172b898aa18789435eb34ec9ccaefbd050bdaed6de6c0b29118e0"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-form-front-1695.png",
+      "size": 1725379,
+      "sha256": "2a26c5894b5770a1423a41616978880eb05f4e4d124d86c638e054b509840115"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-register-1706.svg",
+      "size": 1017,
+      "sha256": "bcd35f926bea9c822ce1d75f51a4199733a798cd8dbb69481163edfd7e25ca3c"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-search-1706.svg",
+      "size": 879,
+      "sha256": "24e76d670980f78c1fb9df11daad6b12a6fe9a1c8a9d5f7c578e6bdbc251e7f4"
+    },
+    {
+      "path": "assets/images/information/advance-directive/advance-write-1706.svg",
+      "size": 991,
+      "sha256": "fbaadc4334a8ed6a39bcce6993e0fdd3a87446c30b59cf7a82119746a9123c35"
+    },
+    {
+      "path": "assets/images/information/advance-directive/process-consult.svg",
+      "size": 936,
+      "sha256": "546880f838cecddf2dcbcea1e70e488dfab8f6218152da4dd8fa8878fa0d6818"
+    },
+    {
+      "path": "assets/images/information/advance-directive/process-register.svg",
+      "size": 1048,
+      "sha256": "caf7ffdd8afc19124a48fdc0f5bffb490a8e3c9a0cbc33098fed35f7f17ebc22"
+    },
+    {
+      "path": "assets/images/information/advance-directive/process-search.svg",
+      "size": 911,
+      "sha256": "0d897049371c85abe2e80b3b75600ce9cb828dc075b34fb99f0b588a8ca972b0"
+    },
+    {
+      "path": "assets/images/information/advance-directive/process-write.svg",
+      "size": 1020,
+      "sha256": "f539f7cc18d2cfece26aff3634d1b4489e142528cc715563479ea416f572d7a6"
+    },
+    {
+      "path": "assets/images/information/advance-directive/registration-card-back-1700.png",
+      "size": 223862,
+      "sha256": "02b709ed8910c49c1253771fd7ca97641688d91a4bd7b288279c193da5506cf3"
+    },
+    {
+      "path": "assets/images/information/advance-directive/registration-card-front-1700.png",
+      "size": 74170,
+      "sha256": "aaade2ad4c23fc4b211a72e494ee5d12796d229c5f5a075688b0999def59ef59"
+    },
+    {
+      "path": "assets/images/information/agency/greeting-hero.png",
+      "size": 1986600,
+      "sha256": "31f9bfafe9e07a7192b6396a102c7341830170cbd6ef423d618ed67c554a1382"
+    },
+    {
+      "path": "assets/images/information/agency/lnb-external-link.svg",
+      "size": 1071,
+      "sha256": "6f051cb8140209e8acd9372415707b0f68a059fca0cd64724bd4e82030b383a3"
+    },
+    {
+      "path": "assets/images/information/brand.svg",
+      "size": 34202,
+      "sha256": "5a07610e660caf054d323cfb70c3129141decb558ec6ab301cc31861a922dab8"
+    },
+    {
+      "path": "assets/images/information/committee/chair.svg",
+      "size": 2160,
+      "sha256": "201cb255b5f52cfc4f796e3573a77736adaa036186224eaa2212f7eec274ed73"
+    },
+    {
+      "path": "assets/images/information/committee/delegation-agreement.png",
+      "size": 1664913,
+      "sha256": "d7adf2fee2bcca9fdf3f2a6d37897c33723d992d307e3131b47af5448dcce737"
+    },
+    {
+      "path": "assets/images/information/committee/login.svg",
+      "size": 1203,
+      "sha256": "9830dd7a42458a47d3984ca0604d11cd89ba5a80cf8b1ec4ef5d391ced289da7"
+    },
+    {
+      "path": "assets/images/information/committee/member.svg",
+      "size": 1320,
+      "sha256": "ea389df099dbe552e618539fd2cfbbd1ab18a946d0a619eb1150f173cf3602c4"
+    },
+    {
+      "path": "assets/images/information/committee/people.svg",
+      "size": 2242,
+      "sha256": "8f94a220e427f9a94e9072328e2cd84fcad335012c719d910003f230deec0b45"
+    },
+    {
+      "path": "assets/images/information/committee/register.svg",
+      "size": 1140,
+      "sha256": "5da2f2c4404cac2b6087a9fb2769da5cb4a2ae3b2494acc4fe39345baa690440"
+    },
+    {
+      "path": "assets/images/information/committee/review.svg",
+      "size": 1017,
+      "sha256": "9a69d61abd1bfab10927e4a86ff4f882fded794d170b8204c89f82756eb7deb3"
+    },
+    {
+      "path": "assets/images/information/committee/support.svg",
+      "size": 1620,
+      "sha256": "77a4c7e748179f18bc5c4fe08ed57b774b7ff06a5fef29ee81a01d5df21e31f5"
+    },
+    {
+      "path": "assets/images/information/committee/write.svg",
+      "size": 1020,
+      "sha256": "f539f7cc18d2cfece26aff3634d1b4489e142528cc715563479ea416f572d7a6"
+    },
+    {
+      "path": "assets/images/information/community/newsletter-01.png",
+      "size": 374815,
+      "sha256": "21532b99abb492a0122d347d8fd5c2a51ff621f84de7237bc4d986628542961d"
+    },
+    {
+      "path": "assets/images/information/community/newsletter-02.png",
+      "size": 9907931,
+      "sha256": "aa2a8f45490f3cc4eb96226878c74e916e925aa8e25179851e2b11c7e39ad4a3"
+    },
+    {
+      "path": "assets/images/information/community/newsletter-03.png",
+      "size": 16725573,
+      "sha256": "929dff8f20ac947df81ae57f12ff7aebffea16f6ba4592b1d85e0e82dbb23172"
+    },
+    {
+      "path": "assets/images/information/community/newsletter-04.png",
+      "size": 11581696,
+      "sha256": "aa9adac59baf9cee8eaa50c912e6ed71a704c3c77e669c6669fa0b221c06e7fd"
+    },
+    {
+      "path": "assets/images/information/community/newsletter-05.png",
+      "size": 12173329,
+      "sha256": "5bdad891c8d30b74b64a3f98e7ded9f18cd6e018949daf2001bfcd4b1beee506"
+    },
+    {
+      "path": "assets/images/information/community/newsletter-06.png",
+      "size": 20164327,
+      "sha256": "efd2799dc2907e5e8b630bcac02a57b50f4165bf3f4ebae906a29fd2b00f34e4"
+    },
+    {
+      "path": "assets/images/information/community/promotion-01.png",
+      "size": 579644,
+      "sha256": "6ad3bf214197cb08fd5bef4b3bb95a8fbf1da6fefc047bbe53284dd026ad0530"
+    },
+    {
+      "path": "assets/images/information/community/promotion-02.png",
+      "size": 518896,
+      "sha256": "a98370338ee1de260f7a50f5b87dc16cccd53a2afc9dbdd908b5a8073d1cc718"
+    },
+    {
+      "path": "assets/images/information/community/promotion-03.png",
+      "size": 555961,
+      "sha256": "f81120982841c9dc5f5d8a5bccb0257240f520a2769ef301ee65f873d24de4a9"
+    },
+    {
+      "path": "assets/images/information/community/promotion-04.png",
+      "size": 306246,
+      "sha256": "f2d9886af78d47d08ed9fb2620922b32a4629cf321e1cdd39d2c0c12d28c45aa"
+    },
+    {
+      "path": "assets/images/information/community/promotion-05.png",
+      "size": 549063,
+      "sha256": "98291998cb52d5d39ecd6367aca81f1602550a16fb87202db56d471cf5e65831"
+    },
+    {
+      "path": "assets/images/information/community/promotion-06.png",
+      "size": 529936,
+      "sha256": "d5bba4fc3af738f05946d0feab8e67beb7113ad53304d9673667595f8cda93a7"
+    },
+    {
+      "path": "assets/images/information/community/stat-chart-grid.svg",
+      "size": 859,
+      "sha256": "d07ed1eccc9955153c2ea24e616cd75c74eaf929e6258b7b4ea317bab6450ca9"
+    },
+    {
+      "path": "assets/images/information/community/stat-legend-female.svg",
+      "size": 232,
+      "sha256": "94d4dcda10ac14bbbcc2dea7614669d9dd44e07c641989866aeed1eef681b0de"
+    },
+    {
+      "path": "assets/images/information/community/stat-legend-male.svg",
+      "size": 232,
+      "sha256": "c4b722fdaedc0b3d765f12f9a82aaa269401d2dd08591bfb90ec001095b35151"
+    },
+    {
+      "path": "assets/images/information/community/stat-legend-total.svg",
+      "size": 232,
+      "sha256": "62377ddb0a2c0d4ceac049ba0f3155e43c51afb4322138e2e8488f5b7372999f"
+    },
+    {
+      "path": "assets/images/information/community/video-library-01.png",
+      "size": 132846,
+      "sha256": "965b9d98c78de9a12e382ffa0e04420a03b0a8ab3eccbc23b46813c755b09842"
+    },
+    {
+      "path": "assets/images/information/community/video-library-02.png",
+      "size": 528745,
+      "sha256": "4459b348d434ad9b018a6231eb49ca3d317d703eac21f9e028a8e11145c8e4d5"
+    },
+    {
+      "path": "assets/images/information/community/video-library-03.png",
+      "size": 1445556,
+      "sha256": "f65a6a6fb17749671d4fb491524191258c21f4dc6bd6a12537707499c64479f9"
+    },
+    {
+      "path": "assets/images/information/community/video-library-04.png",
+      "size": 1644569,
+      "sha256": "f023029fc06d7f9fe42d310fa9c61e9a9d9e3affbcbffe4029b3a7324e24f2c0"
+    },
+    {
+      "path": "assets/images/information/community/video-library-05.png",
+      "size": 388685,
+      "sha256": "5ff8b978c1641d0079664c2e846bd247e954d3a60c848bcb7bf311f6cfd993c3"
+    },
+    {
+      "path": "assets/images/information/community/video-library-06.png",
+      "size": 719536,
+      "sha256": "d74face94eb3b961d555d33bf6f54cbeb5d79d164516c4003f348a880896cd2c"
+    },
+    {
+      "path": "assets/images/information/flag.svg",
+      "size": 3279,
+      "sha256": "212b3540afe34693797fce7b49edfe26e3a236d418e940476ac67e936173513e"
+    },
+    {
+      "path": "assets/images/information/globe.svg",
+      "size": 2355,
+      "sha256": "9110bba042b2a736125726e6cedfdd69a6f6b89ae08c2e327e5cb3e0a78f6123"
+    },
+    {
+      "path": "assets/images/information/home/advance-20260918.svg",
+      "size": 1532,
+      "sha256": "8ef5cac4f044de99bda714f38fe104efc1d2c254fb0ccc2058961aeacf2b6a68"
+    },
+    {
+      "path": "assets/images/information/home/advance.svg",
+      "size": 1504,
+      "sha256": "8bbce6982b746c2c4b8536d219131f2218d88b4f1761a61a7350a84bc9d68ce8"
+    },
+    {
+      "path": "assets/images/information/home/banner-controls.svg",
+      "size": 3397,
+      "sha256": "6d0f0adf1edf3ab954095ffd7c181849261dcb8a7e7ff20de3dd479fc3820e0a"
+    },
+    {
+      "path": "assets/images/information/home/board-more-20260918.svg",
+      "size": 729,
+      "sha256": "34a3c23212b4c3ed511747937f16fe99ddbd9de704e2f4592ea3f48bde1a6286"
+    },
+    {
+      "path": "assets/images/information/home/committee-20260918.svg",
+      "size": 1058,
+      "sha256": "79422c3a43481fbab3cdf4fd8f34e5f4bd396078a7071963fbfbb5c2ef4a943f"
+    },
+    {
+      "path": "assets/images/information/home/committee.svg",
+      "size": 1001,
+      "sha256": "57786856e9f7556960e0508fe87f474566fc2187461f649bb3615a652aa13721"
+    },
+    {
+      "path": "assets/images/information/home/contracts-20260918.svg",
+      "size": 1690,
+      "sha256": "17bcc0755b2cb600d1278a70cb0bc55aac2cac092729abafce81cb197c4a1e12"
+    },
+    {
+      "path": "assets/images/information/home/contracts.svg",
+      "size": 1521,
+      "sha256": "20e6ff8922f4c1f947cc36c97c4a62431ee67219dae7bbc34d4fd90c60387dbe"
+    },
+    {
+      "path": "assets/images/information/home/doctor-20260918.svg",
+      "size": 1434,
+      "sha256": "bda44d697618b541195190240b5e87ad0d1f0ede32bb1ef7e235592ed016405a"
+    },
+    {
+      "path": "assets/images/information/home/doctor.svg",
+      "size": 1431,
+      "sha256": "5855ba6393e88c05ad98a75e611448d6ad5572954a0ebb1501679465150cfd6e"
+    },
+    {
+      "path": "assets/images/information/home/home-banner.png",
+      "size": 1998622,
+      "sha256": "90903b3d0a5c5102512ea44a7c65f6f2bfc0786083ce5fe4dbd063a8d8e7a49d"
+    },
+    {
+      "path": "assets/images/information/home/institution-20260918.svg",
+      "size": 1898,
+      "sha256": "a9acc75f5542255e457bc425f7a01431403d59184709fe4d40f19db0cd3aa5fb"
+    },
+    {
+      "path": "assets/images/information/home/institution.svg",
+      "size": 1867,
+      "sha256": "abc1b80ea4b104ce796311cba54446921ccb130d515af4b1778d58c554b026d0"
+    },
+    {
+      "path": "assets/images/information/home/map.svg",
+      "size": 942,
+      "sha256": "04196706b72fbf7f40ba45c86a34f12772dab213247574d02e5395b6db39cdb0"
+    },
+    {
+      "path": "assets/images/information/home/mobile/advance.svg",
+      "size": 1538,
+      "sha256": "4a2cfa9c0e1dc0e3a70e3586fd9371d11f3e27e8a1898aea23f0dd78123debb0"
+    },
+    {
+      "path": "assets/images/information/home/mobile/committee.svg",
+      "size": 1149,
+      "sha256": "cc3ea6ad67b476fd9dac0ecc40a86264dd19f35ae0c4bdcf083866ca9239c7d6"
+    },
+    {
+      "path": "assets/images/information/home/mobile/contracts.svg",
+      "size": 1716,
+      "sha256": "a808674c0e2748efb65e1e700cc41a3fda59bc2216da4602c482eb21011add26"
+    },
+    {
+      "path": "assets/images/information/home/mobile/doctor.svg",
+      "size": 1404,
+      "sha256": "4a7d5300962f9fd7672a04c103b7db7daa8eefacca59bc5a67590293f19b8bc1"
+    },
+    {
+      "path": "assets/images/information/home/mobile/finder-arrow16-20260928.svg",
+      "size": 686,
+      "sha256": "1b714156fcc11885f91ec54bd1667fa4b2bad49628621b30535af5fba8a0ac98"
+    },
+    {
+      "path": "assets/images/information/home/mobile/finder-map16-20260928.svg",
+      "size": 933,
+      "sha256": "2991fc8a22bcea097440b2fae91e4697440a1073eead66cab2c3cbee97322ce4"
+    },
+    {
+      "path": "assets/images/information/home/mobile/finder-map20-20260928.svg",
+      "size": 937,
+      "sha256": "40ad5d8cbd355c3f6779a47474ae888c55d007d42d8967bb9951d8d97ef1f952"
+    },
+    {
+      "path": "assets/images/information/home/mobile/finder-search16-20260928.svg",
+      "size": 1010,
+      "sha256": "67d435ee32ec374069957876df4103c95658b57f23774fc48585bdc368bde8ca"
+    },
+    {
+      "path": "assets/images/information/home/mobile/institution.svg",
+      "size": 1814,
+      "sha256": "1b2f3aa3a028ea51199831a4bcd412c5eb49c83dd3654d7e579168a62e171d90"
+    },
+    {
+      "path": "assets/images/information/home/mobile/notice-info.svg",
+      "size": 1090,
+      "sha256": "178d51ce53f59bd94cf5e9fef32980fec925be8dc463df394de1249ea2db3057"
+    },
+    {
+      "path": "assets/images/information/home/mobile/system.svg",
+      "size": 816,
+      "sha256": "9091ac4cf41815d5979332eee2fdb231303d00c84cc031a17f4ce8c5087865ca"
+    },
+    {
+      "path": "assets/images/information/home/more.svg",
+      "size": 736,
+      "sha256": "960375d426dcfb5dc1878a60ce59efe6224f8cb0becb0137547e70a9073a7aa1"
+    },
+    {
+      "path": "assets/images/information/home/promo-advance.png",
+      "size": 294432,
+      "sha256": "37cc28631d811740123f31806f18e7ddf3d8954157d0984b586b98e080383422"
+    },
+    {
+      "path": "assets/images/information/home/promo-new.png",
+      "size": 297636,
+      "sha256": "4fbb5a67d782471876215e1e5ae21e9780d7437efa04553145f5bd3abc5bc04e"
+    },
+    {
+      "path": "assets/images/information/home/statistics-more-20260918.svg",
+      "size": 688,
+      "sha256": "ba841fea536c22cf2f6a7254715978af582b6ccfd86f8ac4b45146261f4736d3"
+    },
+    {
+      "path": "assets/images/information/home/system-20260918.svg",
+      "size": 797,
+      "sha256": "e60f4ff0d835a85a819db8070ea1838666a4f25f882155d9401e1ced5ce4bd90"
+    },
+    {
+      "path": "assets/images/information/home/system.svg",
+      "size": 643,
+      "sha256": "33f29361e257adec9c4b267aec390dce9742134b87358e2829d993976d0ef9d7"
+    },
+    {
+      "path": "assets/images/information/menu.svg",
+      "size": 947,
+      "sha256": "a1e21d5475a16aa50d61ba46b9da2fa84428a2a4a48539440d7f5f38bdd1c72f"
+    },
+    {
+      "path": "assets/images/information/popups/directive-registration-card.png",
+      "size": 74170,
+      "sha256": "aaade2ad4c23fc4b211a72e494ee5d12796d229c5f5a075688b0999def59ef59"
+    },
+    {
+      "path": "assets/images/information/popups/popup-checkbox-selected.svg",
+      "size": 360,
+      "sha256": "87a8ffed08a7ab8d963d64ff49876e31317c7f41adcc99318e419f6705f4b220"
+    },
+    {
+      "path": "assets/images/information/popups/popup-chip-check.svg",
+      "size": 384,
+      "sha256": "3e668f8bd68bec311d0e28541609981755a45eea8eaa6652830fca30653ed85b"
+    },
+    {
+      "path": "assets/images/information/popups/popup-common-cert.svg",
+      "size": 2514,
+      "sha256": "98bb196dc97cd740139af4169e300016397b55a2515871e78fd4fa80e3e7edcc"
+    },
+    {
+      "path": "assets/images/information/popups/popup-document.svg",
+      "size": 1385,
+      "sha256": "79dfcf84ddf6471592ad748aa3b05ab32ed473716bdb6566bb3de46556de713f"
+    },
+    {
+      "path": "assets/images/information/popups/popup-financial-cert.svg",
+      "size": 1764,
+      "sha256": "124dfe31ca39c24f9c2702fe43433ad1f117422d48f9a3f36d1fa5f3c22bb204"
+    },
+    {
+      "path": "assets/images/information/popups/popup-phone.svg",
+      "size": 1388,
+      "sha256": "4063c6719ba32efb7f8ec37c1f26da71e0c6f4c1693d73b5a6a847a47177b51e"
+    },
+    {
+      "path": "assets/images/information/popups/popup-reset.svg",
+      "size": 1005,
+      "sha256": "eb3ec72eeebd19f8053c2c5a4fccdd4d8dd4e4f193dc3a695d6bc2a2cfad6e98"
+    },
+    {
+      "path": "assets/images/information/popups/popup-select-arrow.svg",
+      "size": 490,
+      "sha256": "ee5547e458d2182935d03c5c9e809da4373b70a59bbc5af402509fafdc701d49"
+    },
+    {
+      "path": "assets/images/information/popups/popup-shortcut.svg",
+      "size": 765,
+      "sha256": "ed09ea65c2c87e9c8ef563d1cab35b341454d33aef31ff6a0da9a601f6b3204b"
+    },
+    {
+      "path": "assets/images/information/popups/step-complete.svg",
+      "size": 491,
+      "sha256": "883e03aa17fd1355b70bd2529c9d4a4de3a0cdf4088be5d9574f4c2c6195884c"
+    },
+    {
+      "path": "assets/images/information/popups/step-line-before.svg",
+      "size": 283,
+      "sha256": "bec4fd462ffde15605f7a7aa32a8536f4a8d4d2cb6ca755976cdb9a1f8666e15"
+    },
+    {
+      "path": "assets/images/information/popups/step-line-complete.svg",
+      "size": 283,
+      "sha256": "ee7a07d668907d3f590d35a178351cb19822b5b665518e97b8cedc0a4a4570fb"
+    },
+    {
+      "path": "assets/images/information/professional/assignments-627.svg",
+      "size": 1347,
+      "sha256": "269a86c35433415795169367b5003f947ddc22c8cf17b8cdc7f52b74e7b1aec9"
+    },
+    {
+      "path": "assets/images/information/professional/clipboard-tick.svg",
+      "size": 1017,
+      "sha256": "9a69d61abd1bfab10927e4a86ff4f882fded794d170b8204c89f82756eb7deb3"
+    },
+    {
+      "path": "assets/images/information/professional/dying-assessment-blood-bottle-624.svg",
+      "size": 1548,
+      "sha256": "339d0fb8df61d289ac72cf137052eb27ddff4c4c05e81b98457d9609a3668cb4"
+    },
+    {
+      "path": "assets/images/information/professional/dying-assessment-form.png",
+      "size": 71283,
+      "sha256": "b11921ec0888ac74377d9c1156b89101e6c2d8aa803847770a6f540537d17838"
+    },
+    {
+      "path": "assets/images/information/professional/dying-assessment-medicine-624.svg",
+      "size": 1282,
+      "sha256": "41ddba81c229d063dc91b2c29cc6934ba63f34877e34daa6dc6cc380d10e3659"
+    },
+    {
+      "path": "assets/images/information/professional/dying-assessment-note-624.svg",
+      "size": 1349,
+      "sha256": "c4165cf621aba450c28d42e514714d13182d8ab6d69ce1b395006a97714a1e27"
+    },
+    {
+      "path": "assets/images/information/professional/flow-connector-fork.svg",
+      "size": 277,
+      "sha256": "5dbd4bc5408cd7f1ea11f61f03cf0a84f26d461599c8e3b6abdc0e5a5ee926c4"
+    },
+    {
+      "path": "assets/images/information/professional/flow-connector-left.svg",
+      "size": 284,
+      "sha256": "469ef1753a569108c1b6886559bba40adcad74060efb4cb9d76fa379ac1d954f"
+    },
+    {
+      "path": "assets/images/information/professional/flow-line-short.svg",
+      "size": 250,
+      "sha256": "7d8219617beca1d25bdae74bd10cb757ffb44f9d96a78253a54eb73eec07d4a4"
+    },
+    {
+      "path": "assets/images/information/professional/folder-cloud.svg",
+      "size": 1140,
+      "sha256": "7e3061a04291222de8c77903dc51b87d1e876c23f4bd187bc5b0aeed4ae6cdce"
+    },
+    {
+      "path": "assets/images/information/professional/medical-guidelines-preview.png",
+      "size": 1582661,
+      "sha256": "03775e79f4cda3a074075c0c271d37682dcdcaec6456d0a7eed1bda14ff3914a"
+    },
+    {
+      "path": "assets/images/information/professional/patient-intent-consensus-form.png",
+      "size": 342677,
+      "sha256": "d45ac08c6dc61f7f51eed0b3405c717c0ff39732c25b09a71e35727af73ba3c1"
+    },
+    {
+      "path": "assets/images/information/professional/patient-intent-directive-form.png",
+      "size": 637892,
+      "sha256": "0dd10a3780688552e16035adaae7437b469613cd0af5f9f15f25f88a85b78859"
+    },
+    {
+      "path": "assets/images/information/professional/patient-intent-family-form.png",
+      "size": 335234,
+      "sha256": "cb0b2b6c7caaff976864de6c5356a7519ff44557451c43e1726eedacd2086079"
+    },
+    {
+      "path": "assets/images/information/professional/people.svg",
+      "size": 2242,
+      "sha256": "8f94a220e427f9a94e9072328e2cd84fcad335012c719d910003f230deec0b45"
+    },
+    {
+      "path": "assets/images/information/professional/profile-two-users.svg",
+      "size": 1428,
+      "sha256": "e79a63f454db5c97596f36bc57a45926147214d93c069baac95c7f43d5db93ca"
+    },
+    {
+      "path": "assets/images/information/professional/record-report-form.png",
+      "size": 203230,
+      "sha256": "be14ca6e3d5846d6fa6993eae0a0d63589a4ec0c9755cf0415d7679e58b5f811"
+    },
+    {
+      "path": "assets/images/information/professional/step-equals-plain.svg",
+      "size": 469,
+      "sha256": "6a12ed5e584ab8d151a9d16f9d353502509b57bde160e8105b0bf077b4cc5569"
+    },
+    {
+      "path": "assets/images/information/professional/step-equals.svg",
+      "size": 461,
+      "sha256": "489e976e8aa91e15c47d013d8a9f2e761e6527ce9a107832fe3ed2af396468aa"
+    },
+    {
+      "path": "assets/images/information/professional/step-plus.svg",
+      "size": 462,
+      "sha256": "685acf5a0f3bb6edd306a2116dd32a285f90a1822d03b34a37af6a6080f90b33"
+    },
+    {
+      "path": "assets/images/information/professional/treatment-plan-form.png",
+      "size": 1862573,
+      "sha256": "f4b4cb6d666bc111cd4b37c06ca9bf04f465811805fe07441b0cfe9c81a1be88"
+    },
+    {
+      "path": "assets/images/information/professional/user-edit-627.svg",
+      "size": 1404,
+      "sha256": "f5458d268fe983301f9c8b6432014b035bd43079b472e10afc877450e51d329c"
+    },
+    {
+      "path": "assets/images/information/professional/user-tick.svg",
+      "size": 1450,
+      "sha256": "c2e12fb96ffd55519ea00b8557a4c603722a6f684807f0b452b9eb1fe9b7ef71"
+    },
+    {
+      "path": "assets/images/information/registrar/standard-guide-cover-1702.png",
+      "size": 104924,
+      "sha256": "3798792c7f8dee8eaed755ef92e656726d8716e463e52d1f4e2183a34720698b"
+    },
+    {
+      "path": "assets/images/information/registrar/standard-guide-form-1702.png",
+      "size": 93039,
+      "sha256": "e6336bbb07f4b9e64f93cf768915914822901242cd3072a52efa8ed878c72961"
+    },
+    {
+      "path": "assets/images/information/registrar/standard-guide-overview-1702.png",
+      "size": 67899,
+      "sha256": "43abc50d7c0163d431662840734ae2cb5002acdb3e71352bbd6e69602689f92f"
+    },
+    {
+      "path": "assets/images/information/search.svg",
+      "size": 1011,
+      "sha256": "cd0dce77383b6a97fba1a9cbf95277c54750e3df4d3013a9b47ada392e0fcdf1"
+    },
+    {
+      "path": "assets/images/information/stat-down.svg",
+      "size": 335,
+      "sha256": "6903e933d3607de2ec141ea9261a63cd5da35a053499e6c8ab43b90604cb9171"
+    },
+    {
+      "path": "assets/images/information/stat-up.svg",
+      "size": 341,
+      "sha256": "e612723444ec6f964f09cf7603cd191098657031fe75643d8457daf854a55923"
+    },
+    {
+      "path": "assets/images/information/system/arrow-right.svg",
+      "size": 693,
+      "sha256": "ed1199ddb4a2d6746af4ef5a99ef1c9f86010aa8917645683179dd94787d43a7"
+    },
+    {
+      "path": "assets/images/information/system/confirmation-directive.png",
+      "size": 740477,
+      "sha256": "956d70fd2e03bea210f15b7b2a011cab47fe00113c6425f42d96d2b1ec990465"
+    },
+    {
+      "path": "assets/images/information/system/confirmation-family-agreement.png",
+      "size": 755773,
+      "sha256": "c597c7dfd43c8d551fb04060fc0c8f922a82886f50fab0b4efc5ca416a7e4f11"
+    },
+    {
+      "path": "assets/images/information/system/confirmation-family-statement.png",
+      "size": 868100,
+      "sha256": "f27c88b6769f5ab025f08c6126705701f9eb558abef67575cc1f77ed2c5ea556"
+    },
+    {
+      "path": "assets/images/information/system/confirmation-plan.png",
+      "size": 889285,
+      "sha256": "37f4dd19b88a4c86bd6b7aa23d9eafbc6ebeb48bd85b8a37e2893147b75252ed"
+    },
+    {
+      "path": "assets/images/information/system/download.svg",
+      "size": 1172,
+      "sha256": "f6bc39b33897013c5479fb2637a87a617cb341a24505b29d32132ce255417be6"
+    },
+    {
+      "path": "assets/images/information/system/flow-arrow-620.svg",
+      "size": 309,
+      "sha256": "e1dbec8690aa753ca390e54dda8a8e6e0f4fc96f37ee71381496527fc3fcc1b4"
+    },
+    {
+      "path": "assets/images/information/system/flow-capacity-fork-620.svg",
+      "size": 617,
+      "sha256": "813b0818ab66cf4727738415d359df7c623ed96d8aa820cbeaeaa3274ac39b74"
+    },
+    {
+      "path": "assets/images/information/system/flow-chat.svg",
+      "size": 2515,
+      "sha256": "fbd2350039c99bbda478d434a23cd7fa45ab9072b506711b0db446ff98af120b"
+    },
+    {
+      "path": "assets/images/information/system/flow-check-circle.svg",
+      "size": 2011,
+      "sha256": "f682b2e62ad18fff7bc3cb9e19478ecc6c2317a2c74d9ee7caa34e5645f4cdf1"
+    },
+    {
+      "path": "assets/images/information/system/flow-connector-fork-short.svg",
+      "size": 277,
+      "sha256": "a7bcb821d0ba347e28b6c5d95e59207a408b30ba6b537e73056b2b25cd7470db"
+    },
+    {
+      "path": "assets/images/information/system/flow-connector-right-long.svg",
+      "size": 285,
+      "sha256": "151d208fdf69862e3702626a1fdfebe726ecf668ebb0eb33af5beeee061d6da3"
+    },
+    {
+      "path": "assets/images/information/system/flow-directive-arrow-620.svg",
+      "size": 309,
+      "sha256": "7c825d8da88d1248ab5e7139bbbc597952fc5c08637e90f9e1abba44f1225535"
+    },
+    {
+      "path": "assets/images/information/system/flow-doctor-patient.svg",
+      "size": 2251,
+      "sha256": "5f8d1b522f6c0cc284b02a9393b61e43e576e3da36b272f488c3bf9865357023"
+    },
+    {
+      "path": "assets/images/information/system/flow-documents-fork-620.svg",
+      "size": 551,
+      "sha256": "ec60d0a27876aaed755acbbf8bc928e664871373a5813ae8fd69e74e40fbb6a2"
+    },
+    {
+      "path": "assets/images/information/system/flow-elbow-left-620.svg",
+      "size": 258,
+      "sha256": "1764d814a709e454bccd1444b825d5b366c8d90c957e12af91d625421ce40ad8"
+    },
+    {
+      "path": "assets/images/information/system/flow-family-group.svg",
+      "size": 2299,
+      "sha256": "6fb2f04fe427e749a3558f29904a48ce8271df2d2ee2fda73e6636fdfbf0b225"
+    },
+    {
+      "path": "assets/images/information/system/flow-heartbeat.svg",
+      "size": 2853,
+      "sha256": "d4c8655ed46a343416cbd766de8978dd115ce948e2e1d9fdce59fa4c557b2331"
+    },
+    {
+      "path": "assets/images/information/system/flow-horizontal-620.svg",
+      "size": 227,
+      "sha256": "db83a189b33be69c41832430d0730a242dfe7d5f2dad787b71a7ae7b0de221b4"
+    },
+    {
+      "path": "assets/images/information/system/flow-horizontal-short-620.svg",
+      "size": 255,
+      "sha256": "7a46bad5e0494ae7027b89b0943a03e32581563889436663bd5d75c936a9747f"
+    },
+    {
+      "path": "assets/images/information/system/flow-line-capacity.svg",
+      "size": 253,
+      "sha256": "cc9c22fb2c0c614d2ee2f1cbb92558c8a67a49c31f3f374149df0df18ee94fa5"
+    },
+    {
+      "path": "assets/images/information/system/flow-line-inference.svg",
+      "size": 256,
+      "sha256": "20e40a982d6ce1d1a42d101bafea95ee90c7eb2a2b5c8d358424c85c7bd20260"
+    },
+    {
+      "path": "assets/images/information/system/flow-message.svg",
+      "size": 2857,
+      "sha256": "f5720149b35a0e06f33c59e487cac1cf43e85e945fa352034d28b8a986e176d6"
+    },
+    {
+      "path": "assets/images/information/system/flow-no-form-arrow-620.svg",
+      "size": 329,
+      "sha256": "fe5afdd28cc71a5d720170fffd5d3335a52675797c7fd88a11bdfd23a5b74a15"
+    },
+    {
+      "path": "assets/images/information/system/flow-note-pencil.svg",
+      "size": 1670,
+      "sha256": "4cf0aa6763489fddd34de681262929819872b84e4575a0ee0d76a414c12a3fad"
+    },
+    {
+      "path": "assets/images/information/system/flow-signature.svg",
+      "size": 2550,
+      "sha256": "c6dd47f9a5be2d6c7f6c38039368295c1c156d44337ed9c4cc8fe0ac35b092f4"
+    },
+    {
+      "path": "assets/images/information/system/flow-start-arrow-620.svg",
+      "size": 309,
+      "sha256": "e1dbec8690aa753ca390e54dda8a8e6e0f4fc96f37ee71381496527fc3fcc1b4"
+    },
+    {
+      "path": "assets/images/information/system/flow-stem-620.svg",
+      "size": 227,
+      "sha256": "b9f090cf08fa771adb843b6a7e7eb0af1397e6a76872bd3717c15c7a716c3e46"
+    },
+    {
+      "path": "assets/images/information/system/flow-two-doctors.svg",
+      "size": 2054,
+      "sha256": "cbb95894bb95a638ff3dcb1a778b8dd104a5865b8cb7bf1c5a5ad5302817cc25"
+    },
+    {
+      "path": "assets/images/information/system/flow-two-family.svg",
+      "size": 1565,
+      "sha256": "e61b9916103d2acbec078bce885b45b163797a6cb453c33896f8640f148756f0"
+    },
+    {
+      "path": "assets/images/information/system/flow-user-sound.svg",
+      "size": 3080,
+      "sha256": "75e56c8a5b35fcacb115a9015e0b413fd0fc4d023a9eca29eefee57d1895e16f"
+    },
+    {
+      "path": "assets/images/information/system/governance-line-branches.svg",
+      "size": 246,
+      "sha256": "e73f301cc74b9f44bc1f969978bdebe951581e8a959c68bf48ff973c0eb9006b"
+    },
+    {
+      "path": "assets/images/information/system/governance-line-committee.svg",
+      "size": 253,
+      "sha256": "8d7d0dc54f4bbdc151ab0af2133bd9be956a6645f7336bd5b266e57b3c8e1201"
+    },
+    {
+      "path": "assets/images/information/system/governance-line-vertical.svg",
+      "size": 230,
+      "sha256": "444b55c0e92a10a8818e94e434e3be189ffefa03c2e83143bd33d16aeb669c18"
+    },
+    {
+      "path": "assets/images/information/system/governance-mobile-line-branches.svg",
+      "size": 247,
+      "sha256": "c30694b5fd714e50a422a7164ec8f5027a271917e44fd0a824b547acd243d4bc"
+    },
+    {
+      "path": "assets/images/information/system/governance-mobile-line-committee.svg",
+      "size": 253,
+      "sha256": "595d08a4c94aeaa98a7f1cc58878593ea330c118dbf3e03bff8ecd09a5d24229"
+    },
+    {
+      "path": "assets/images/information/system/governance-mobile-line-vertical.svg",
+      "size": 224,
+      "sha256": "2ffd7b11f37507c5d91bcca7510373a66bcf12b879b08763013f33f73ebb8c40"
+    },
+    {
+      "path": "assets/images/information/system/intro-cardiogram-623.svg",
+      "size": 1073,
+      "sha256": "3ea3a079e328299d3b77cc0b1bc79759e590f40419a380a567061dd042d6411e"
+    },
+    {
+      "path": "assets/images/information/system/intro-hospital-625.svg",
+      "size": 1702,
+      "sha256": "12db72e382cb046f3c82a264910662c76d0552cb0a0c75d6d18fcb113e07ac23"
+    },
+    {
+      "path": "assets/images/information/system/intro-medical-file-623.svg",
+      "size": 1473,
+      "sha256": "2c5fb5c63506f6b53a8a0094441e8ced4d3381cee806103710aaaae4d68d9d2d"
+    },
+    {
+      "path": "assets/images/information/system/intro-orbit-inner-623.svg",
+      "size": 262,
+      "sha256": "2dc6ed8854ece7fa091d707f29a9a09627631ed2d3552850411ac50de106b16a"
+    },
+    {
+      "path": "assets/images/information/system/intro-orbit-middle-623.svg",
+      "size": 262,
+      "sha256": "0433ac1cb1f821eaeb61b208f0e913b275db3781e06e656c0b5ffab62363d5a8"
+    },
+    {
+      "path": "assets/images/information/system/intro-orbit-outer-623.svg",
+      "size": 262,
+      "sha256": "e61d246367edffc0ff85beeb49053576fb6a8eb7c5069efb60f02a8d972bf977"
+    },
+    {
+      "path": "assets/images/information/system/intro-safe-623.svg",
+      "size": 2220,
+      "sha256": "608c173f1649154da9dfcde74a792f3100790801e87052d45a0c20f6bdb2db3f"
+    },
+    {
+      "path": "assets/images/information/system/intro-wave-623.svg",
+      "size": 436,
+      "sha256": "e37cc3b1a71909cceead22bea7fc6d6edf9d043f155306256b32649ddde20e9f"
+    },
+    {
+      "path": "assets/images/information/system/key-family-decision.png",
+      "size": 165464,
+      "sha256": "71f1fbad83fb413692efff61685a74f4419bafc4a9fee3a0a4d7767e030a019a"
+    },
+    {
+      "path": "assets/images/information/system/key-patient-assessment.png",
+      "size": 165956,
+      "sha256": "589ad560b28a66e08825bf3dfdf184f2d539cec0fe1a19c1258551c2916783de"
+    },
+    {
+      "path": "assets/images/information/system/key-withhold-withdraw.png",
+      "size": 155684,
+      "sha256": "3c7ab998a1fd20bab09176e12312a9b4f52d4e7542b5ae7b35fa0c465a0fca6b"
+    },
+    {
+      "path": "assets/images/information/system/legal-pagination-ellipsis-3357.svg",
+      "size": 897,
+      "sha256": "4d632d11af3800d57583c97ab825b6bb8d07535adc216125a801c1a332fd4a44"
+    },
+    {
+      "path": "assets/images/information/system/legal-pagination-next-3357.svg",
+      "size": 688,
+      "sha256": "2fdf15cc8bf32cf74429ed6c3eb30b3b63c1410ac9a0b54f1a1c77c21081533d"
+    },
+    {
+      "path": "assets/images/information/system/legal-pagination-prev-3357.svg",
+      "size": 682,
+      "sha256": "34649a823b2b004650bec474fc6092f83cec8a8f44b4fe09ffe33cdf5c0b991b"
+    },
+    {
+      "path": "assets/images/information/system/ministry-logo.png",
+      "size": 6701,
+      "sha256": "363a30f538bcf2c3ca74da95e0462a28b39fdd87fb526c0ca5183626935402c6"
+    },
+    {
+      "path": "assets/images/information/system/open-new-window.svg",
+      "size": 1206,
+      "sha256": "227d5701b4713e8ce6baa33534369866df11c95cefe5f2ced3e100c8c3b312ef"
+    },
+    {
+      "path": "assets/images/information/system/pagination-ellipsis.svg",
+      "size": 904,
+      "sha256": "b84849b18f17a4500bd09f7eea5c1e1c7b4d465fe3d437436c62e1b4f9960e46"
+    },
+    {
+      "path": "assets/images/information/system/pagination-prev.svg",
+      "size": 695,
+      "sha256": "2251d79748528bc696637510d5391a221001fcd33d50d0fb8dbee02b7004abc2"
+    },
+    {
+      "path": "assets/images/information/system/search.svg",
+      "size": 1017,
+      "sha256": "f2f7bbdf8cefb3dabaac1b68a17d8eca1905f15a3e776174eeba5b82f1ff7a29"
+    },
+    {
+      "path": "assets/images/information/system/terms-cardiogram.svg",
+      "size": 1088,
+      "sha256": "c8f9a92ae88e03a799babfaa9f67fea35c48cd382e9be31894ebf2cb60071d9d"
+    },
+    {
+      "path": "assets/images/information/system/terms-first-aid-kit.svg",
+      "size": 1059,
+      "sha256": "50da310b50b0bb8a6723bd114c01732446c98f869c9be4deb71370129e631b97"
+    },
+    {
+      "path": "assets/images/information/system/terms-hospital-02.svg",
+      "size": 1401,
+      "sha256": "bb1bce663f0bdd9a44ac2216e59fd99bbd095c7c8a8f75cfbdb3a653971f0871"
+    },
+    {
+      "path": "assets/images/information/system/terms-medicine-02.svg",
+      "size": 928,
+      "sha256": "47a0f2ff1f32ab57ffd05765740f37ec6063f435fccc89b9b8cabf4542a10acb"
+    },
+    {
+      "path": "assets/images/information/system/withhold-agreement.svg",
+      "size": 1189,
+      "sha256": "3c7a817df2a17fec02f4c6bd3c396b29ac4b6747338ce0f09c08d6ed6f664b63"
+    },
+    {
+      "path": "assets/images/information/system/withhold-assignments.svg",
+      "size": 1438,
+      "sha256": "6bcefe4053ba7cb7e3220344ea73597daa4e65514766727ca28b140afcfc9fc2"
+    },
+    {
+      "path": "assets/images/information/system/withhold-blood-bottle.svg",
+      "size": 1605,
+      "sha256": "98882daa339ecf3eeba367c41f2a6bf70bad0a2a60a0293e5a324842d22862f8"
+    },
+    {
+      "path": "assets/images/information/system/withhold-family.svg",
+      "size": 1163,
+      "sha256": "4985f2dd6b63ddb9aaf7121cc172b7168bad596ff26baf4000d53975a42c7882"
+    },
+    {
+      "path": "assets/images/information/system/withhold-healtcare.svg",
+      "size": 1232,
+      "sha256": "3ac438f5961da02f2fa81d1f4ffc5ba1943fc944b16aaf02693c50925775f7fe"
+    },
+    {
+      "path": "assets/images/information/system/withhold-medical-file.svg",
+      "size": 1531,
+      "sha256": "6d7b1172e8ce030ab369e7e763f300c2dfe96e1798de4caaeaac5ec5e6a5589d"
+    },
+    {
+      "path": "assets/images/information/system/withhold-medicine.svg",
+      "size": 1289,
+      "sha256": "8e12466faf271406d35fac3217f0aec4d31495c2948f17ec1b50247ce680e42e"
+    },
+    {
+      "path": "assets/images/information/treatment-plan/process-check.svg",
+      "size": 1415,
+      "sha256": "d23eebfe1823208bd58a94df6905e5a298b2e8ee0b76b9dc674326301892626e"
+    },
+    {
+      "path": "assets/images/information/treatment-plan/process-notify.svg",
+      "size": 1166,
+      "sha256": "8098a9a82b1d3c3ab39c6a2a68c14e59cc96492d24aaacd1492dcc6314143f78"
+    },
+    {
+      "path": "assets/images/information/treatment-plan/treatment-form-example.png",
+      "size": 145795,
+      "sha256": "bc4579a16b4630239e4ebd31135363d65bf3fd27579cff4c98655c4a48d80461"
+    },
+    {
+      "path": "assets/images/information/treatment-plan/treatment-hero.png",
+      "size": 2006196,
+      "sha256": "8256590790b0c3d4794c7c1e355f8806d1300a83b3d1e18dc4d57f97d246438f"
+    },
+    {
+      "path": "assets/js/classroom.js",
+      "size": 1311,
+      "sha256": "e65571e91ab5b5761d10970ffd7a3575a19fe14bb57a9cb39e0b3d04b603ad66"
+    },
+    {
+      "path": "assets/js/education-account.js",
+      "size": 8266,
+      "sha256": "49dc24892a4c413d87238eb8dc325b9589d20b2908dc7b24d19bb97fd8b842bb"
+    },
+    {
+      "path": "assets/js/education-all-menu.js",
+      "size": 7896,
+      "sha256": "ac0a8553c8bfd2d3354d9ba74dfc5f746cba7dd8410e6ffc8d56345a0d622203"
+    },
+    {
+      "path": "assets/js/education-gnb.js",
+      "size": 8666,
+      "sha256": "34a84f92e61fd5619543def469a6d9630996c81da60814d37a2a2243d2aa7a62"
+    },
+    {
+      "path": "assets/js/education-home-mobile.js",
+      "size": 17537,
+      "sha256": "98fe38b3565f3efbe32469048b1f699f66bb1755fdd326751b2fb944ddd887d5"
+    },
+    {
+      "path": "assets/js/education-portal.js",
+      "size": 17531,
+      "sha256": "4c90530607bb9de24263413348dd7dfb7b451a8e0183f0ed4a80beeec48db280"
+    },
+    {
+      "path": "assets/js/education-recovery.js",
+      "size": 3631,
+      "sha256": "e5c04c08f6962dcbd8a092ec65829e006c75267f14486d1219839f077d69c0ba"
+    },
+    {
+      "path": "assets/js/education-signup.js",
+      "size": 3845,
+      "sha256": "28f3899cc0bcb92264d425d4f63045bef545d94d6e90177c453b5199075f6dbe"
+    },
+    {
+      "path": "assets/js/education-subpage.js",
+      "size": 3475,
+      "sha256": "98d5647ccab06eb2687c8337426d5e2b73cb1368c37c25be85fc170bf1090075"
+    },
+    {
+      "path": "assets/js/education-user.js",
+      "size": 1398,
+      "sha256": "bf954e949a9983b463eb108e86d7f6b90892989837d6ea914cf2795efeac1ec2"
+    },
+    {
+      "path": "assets/js/elearn-course.js",
+      "size": 2216,
+      "sha256": "746ed47acebff5d095c3de0970334dec3931f37aac49265c598ba86c6272db77"
+    },
+    {
+      "path": "assets/js/information-advance-directive-institutions.js",
+      "size": 2025,
+      "sha256": "97587db9236fe69ee6bcb83f0c5c2cda7f0912891844e8d975cda5820cae0766"
+    },
+    {
+      "path": "assets/js/information-all-menu-mobile.js",
+      "size": 13747,
+      "sha256": "ef559540623ee39b10cf155c4b5acf822ca2613b7b63cc19bae7e79c5a8447dc"
+    },
+    {
+      "path": "assets/js/information-directive-popups.js",
+      "size": 5574,
+      "sha256": "c754a8b914cbd6f51f58c9e812c21dca515b078b4ed17bb8c364d77036165ed6"
+    },
+    {
+      "path": "assets/js/information-english-shell.js",
+      "size": 5790,
+      "sha256": "0f32eed7781c266996a0c9218075ad62ce96f6e6e8e67ad11824db19e97ef6f7"
+    },
+    {
+      "path": "assets/js/information-english.js",
+      "size": 7519,
+      "sha256": "051c7621317c7344fc4153c07708a4478fe2d34ca6e6f66cb8457d9a1b2cf659"
+    },
+    {
+      "path": "assets/js/information-gnb.js",
+      "size": 11169,
+      "sha256": "7ff3827b18761f7504fa862b843da59671df4db36c4a0b59a7a46fa695fa202d"
+    },
+    {
+      "path": "assets/js/information-home-mobile.js",
+      "size": 4234,
+      "sha256": "91ee5c842e210958861482db312bdf5aa9618bf155ce310469fd43e5b507332e"
+    },
+    {
+      "path": "assets/js/information-home.js",
+      "size": 1716,
+      "sha256": "a2209917641a81b9cc74985ed671e2a64d2f05bb636b01c580de4b3676d36bd4"
+    },
+    {
+      "path": "assets/js/information-monthly-statistics-05.js",
+      "size": 562,
+      "sha256": "908c6c9457f3e4383efdc5579347a49d86f21e0b9769bcdcbf76801ab28e1f6d"
+    },
+    {
+      "path": "assets/js/information-record-popups.js",
+      "size": 11101,
+      "sha256": "aae7d2a6552e2ead4cecb49bc05ae028a9f8975592f1904512aacebfcbeca1f0"
+    },
+    {
+      "path": "assets/js/information-record-results.js",
+      "size": 2733,
+      "sha256": "66855353014a28bf84de463403401b89bd10c448a2a206c4d1baab2ab345939a"
+    },
+    {
+      "path": "assets/js/information-search.js",
+      "size": 5339,
+      "sha256": "d94d6a7bf16231d52dbf4f7e544aa2c96d7880ba5b8be165d41d3f0cb5b2eea6"
+    },
+    {
+      "path": "assets/js/information-shell.js",
+      "size": 8493,
+      "sha256": "443966aa202f8b8761f558dcf66bc8505a5a0de02841a71ebe3b06dbabc270a1"
+    },
+    {
+      "path": "assets/js/information-statistics-tabs.js",
+      "size": 686,
+      "sha256": "058de6fbdf682ecbb5330634557c172bdbd08e7ab4cea6308e6d184882018903"
+    },
+    {
+      "path": "assets/js/information-system-key-content.js",
+      "size": 2524,
+      "sha256": "dd9dea10aecfa1db9417b92c890c685ed1b634ca6710ef79124e1dc57aa0952a"
+    },
+    {
+      "path": "assets/js/information-treatment-plan-institutions.js",
+      "size": 2000,
+      "sha256": "06a88763e77296d42f2094dd31e8c48a26a836214a210a9203245d23f6973ce4"
+    },
+    {
+      "path": "assets/js/information-video-library.js",
+      "size": 1776,
+      "sha256": "fa4c818dac8fa0594077cb120121666dfdd8f62724332896aa2245f31843914a"
+    },
+    {
+      "path": "assets/js/information-withhold-withdraw-confirmation-02.js",
+      "size": 850,
+      "sha256": "ecc70cfebc7ccd08717dc6de91b346e8f4b025179ee47b480f23fadd3b7de090"
+    },
+    {
+      "path": "assets/js/krds-text-dropdown.js",
+      "size": 16177,
+      "sha256": "9b435fcfa28839ba7ec60f8def8f2f782bd53b4fe29f45e2e2944a60661f2e07"
+    },
+    {
+      "path": "assets/js/portal-footer.js",
+      "size": 6415,
+      "sha256": "a00833f2737fcde8f9823889c593cec1b3c57cda238755857332feb720396de3"
+    },
+    {
+      "path": "assets/js/portal-responsive.js",
+      "size": 6364,
+      "sha256": "bbb0e8865f725a768e69d22d495d6733faf28b7608b645fa351837a853c1b152"
+    },
+    {
+      "path": "assets/js/portal-table-mobile.js",
+      "size": 8394,
+      "sha256": "912499da48fe3956faa0193a72eb94022a975322279fb2669803e0e3c5a5821a"
+    },
+    {
+      "path": "assets/js/publishing-list.js",
+      "size": 19049,
+      "sha256": "0bdfc1b2bda2e8fa56cdd6b184fda7980e744abf529db5ced5c3c4f518e098a6"
+    },
+    {
+      "path": "assets/js/system-authority.js",
+      "size": 2701,
+      "sha256": "ff7e3031a220567b0a4f6bb7f7076d3f7500859e8357304652aa55524856d597"
+    },
+    {
+      "path": "assets/js/ui.js",
+      "size": 16028,
+      "sha256": "539cfff2b8f7e4a48d30f4024eedec121b5c1b303f6bd30dd63d67898e720637"
+    },
+    {
+      "path": "classroom-curriculum.html",
+      "size": 5399,
+      "sha256": "a37fb6d3c7e313129e35c4ccf3a90f52ba5cc87480aed4c024f1ef1fef617718"
+    },
+    {
+      "path": "classroom-exam.html",
+      "size": 5453,
+      "sha256": "59f311b00254414d223faaa750132b3c8e6441573822aebea273f79096bc5a19"
+    },
+    {
+      "path": "classroom-home.html",
+      "size": 5816,
+      "sha256": "30798346d242a1ce45ebaca0440af3d99d21904527895caf6e56b900079c07ec"
+    },
+    {
+      "path": "classroom-material.html",
+      "size": 6264,
+      "sha256": "f81f85368fe09cda58f0cb5d255c002e0e8a24b1cc0c54055b301696efd55a98"
+    },
+    {
+      "path": "classroom-notice.html",
+      "size": 6092,
+      "sha256": "16eec12f1358259f51cea467590e7c6ed7ee7e5ee50395f17134375774f2240c"
+    },
+    {
+      "path": "classroom-offline-home.html",
+      "size": 4360,
+      "sha256": "2795ed3bb0cdca566de458507773bdf301eec7a4b9b6c5b8f2760d938693162c"
+    },
+    {
+      "path": "classroom-offline-material.html",
+      "size": 4799,
+      "sha256": "2b0502cf8f3bfa9b8e6af62d50d8b212562e68d5ff61ebf4113b76efbe02d5eb"
+    },
+    {
+      "path": "classroom-offline-notice.html",
+      "size": 4539,
+      "sha256": "886646d8bb179a50bdd1a02c94f46196e88868dc5d17cfca6210181f5bfd609c"
+    },
+    {
+      "path": "classroom-offline-qa.html",
+      "size": 4814,
+      "sha256": "b84e3401940817e5b5285173ea8806f3c3d8eab5ac6e15f422b35af0d934c53c"
+    },
+    {
+      "path": "classroom-qa.html",
+      "size": 6282,
+      "sha256": "84e51731b8f982cd101bf12da0624c6f287993e02bbff139caf557c11fe57d46"
+    },
+    {
+      "path": "classroom-survey.html",
+      "size": 5395,
+      "sha256": "d3ec0f0f3479e8a5e3eee23f5c30c6b42f4048de4211e269cc75a58051a9de72"
+    },
+    {
+      "path": "consult.html",
+      "size": 36366,
+      "sha256": "80c330d2a6c1051c05b2c23e9e289947e908432a452f1bfbc889747665017650"
+    },
+    {
+      "path": "education-agency.html",
+      "size": 4561,
+      "sha256": "6d9abd36483f2b6bf782ff7774d1a71b770e54962d64e898a78347959017b232"
+    },
+    {
+      "path": "education-course-basic.html",
+      "size": 6332,
+      "sha256": "e4f59ac926b46bfbea2ba9f49f43395cdd548aa609178da89d1f35e2b64f4ff2"
+    },
+    {
+      "path": "education-course-care.html",
+      "size": 5723,
+      "sha256": "fd67effad2eb08f51c7c285e8f52717983d584842c8e483c96163332d7b39dd5"
+    },
+    {
+      "path": "education-course-counseling.html",
+      "size": 5710,
+      "sha256": "024ef2c71b854c9bfa647f5469d52edbf2bfd762558269aa2dfaf6693b343be5"
+    },
+    {
+      "path": "education-course-medical.html",
+      "size": 5787,
+      "sha256": "8ab13c5c05fbd63143670a42a6a127b33b539293e9fbea2f98f797ec1256ea61"
+    },
+    {
+      "path": "education-course-privacy.html",
+      "size": 5863,
+      "sha256": "c2d7bf9c1ebbe97b00982d5646f3e177006a977bb7efc526eddf6947b785734b"
+    },
+    {
+      "path": "education-course-vulnerable.html",
+      "size": 5705,
+      "sha256": "c25e18f9ac11d694cda50952f05bd2f6d1e2cc2c7abf023d920a20f0bbf98bef"
+    },
+    {
+      "path": "education-directions.html",
+      "size": 2840,
+      "sha256": "76da963f8e6b9ad8ba5fd0d9bf866d7843e5fe985ef8ad0408c202b3ccbcffa9"
+    },
+    {
+      "path": "education-elearning-medical.html",
+      "size": 8715,
+      "sha256": "1ac68bc42f075318ea7da7d67f015482390e9347f93135090a22ebbbd70b2029"
+    },
+    {
+      "path": "education-elearning-overview.html",
+      "size": 10969,
+      "sha256": "19f2f0ca0f235dfd9e2645799bbd3c04d035fa6fe58e9c8ecd408b6a84e9b489"
+    },
+    {
+      "path": "education-elearning-public.html",
+      "size": 8573,
+      "sha256": "325ac1da8e475a8421e320c325261397c2069b801277b24b54e2d427f5726497"
+    },
+    {
+      "path": "education-elearning-registered.html",
+      "size": 8689,
+      "sha256": "05a1e3d3604f1d73110c54b3d6626999fe7d61a0aabe5bb3aac654a209b42c2c"
+    },
+    {
+      "path": "education-find-id.html",
+      "size": 3621,
+      "sha256": "a1ae3eb78435f0d34c982937187d51874658b771812cfe585363c8b9d93eafd0"
+    },
+    {
+      "path": "education-find-password-reset.html",
+      "size": 5911,
+      "sha256": "7a394bfe1d1bb419afc6348c30003bdecaf9a1c035a0f0ed241b9f7aa4e4b43c"
+    },
+    {
+      "path": "education-find-password-verify.html",
+      "size": 5013,
+      "sha256": "41ac79ddfb3d6b621bd57a68b557ba2584b7cffb273cd2a1250ce32275fbc4e6"
+    },
+    {
+      "path": "education-find-password.html",
+      "size": 5510,
+      "sha256": "b03c1625044c38dface2ef5da135b4947210098d2a68feccff40cda37336cfe5"
+    },
+    {
+      "path": "education-index.html",
+      "size": 738,
+      "sha256": "c820048fd81f0cf45355727aecf0e6ccc17d168b0abd68a9113ee130016ca6cc"
+    },
+    {
+      "path": "education-login.html",
+      "size": 4779,
+      "sha256": "66eacda8d05b633353a497a4f1795367a6eddcc15702c050da89d4632cb9496b"
+    },
+    {
+      "path": "education-medical-course-basic.html",
+      "size": 7603,
+      "sha256": "196eafd0ce61ae72f2b4f0dcbd9ad103106d6dda1629bafff6a6f871dcb2bff4"
+    },
+    {
+      "path": "education-medical-course-committee.html",
+      "size": 7023,
+      "sha256": "d5ac57efab9d8f392d7d8805700ee9113d568ba9958e6b312d94b457644615db"
+    },
+    {
+      "path": "education-medical-course-doctor.html",
+      "size": 7663,
+      "sha256": "45a8c8462a6441ede8dfd4a9a0428ceb67454dc344d3db8bc37d8b61fa1202a0"
+    },
+    {
+      "path": "education-medical-course-documentation.html",
+      "size": 7362,
+      "sha256": "91fcfcd1e0a0b75cbf3878c458f1a486127d1e73ce6e69ee46f810fce45d0630"
+    },
+    {
+      "path": "education-medical-course-nurse.html",
+      "size": 7206,
+      "sha256": "7daf3dacb6c7735d2381ae1e3433421737ef2eef31949af13bbe9601fe211738"
+    },
+    {
+      "path": "education-medical-course-practice.html",
+      "size": 7208,
+      "sha256": "afa610675771887846887b9c168c2384d820f9a4c832ed0fefef62ec8daea692"
+    },
+    {
+      "path": "education-medical-overview.html",
+      "size": 10223,
+      "sha256": "c0d020a821fb6a76cd63afaa664650b5f382be0d507fe9a2b3da8624444517c9"
+    },
+    {
+      "path": "education-medical-schedule.html",
+      "size": 8486,
+      "sha256": "ae56d2104bf789ab7aba9f54ca992e59bea1a02ac245e2a3e6c704ea94696e47"
+    },
+    {
+      "path": "education-my-courses-learning.html",
+      "size": 4693,
+      "sha256": "66cc624717f63e3486223e5ae887d7bff7453b526e0a1e910ed046163de3381a"
+    },
+    {
+      "path": "education-my-courses-review.html",
+      "size": 4688,
+      "sha256": "5a3d2e813f2c43ea898b8728c4246b020eb87335ae9f9804a31d0c4806335f64"
+    },
+    {
+      "path": "education-my-courses-waiting.html",
+      "size": 4701,
+      "sha256": "5cbf10b85cbef40ebd066393d8924577f22f8809ac3a6e0ee51610afccfc7e0a"
+    },
+    {
+      "path": "education-my-history.html",
+      "size": 5417,
+      "sha256": "61cda545e3786a9c43d299390ffb2ea58dc66724f7859049a224a9848720c7d7"
+    },
+    {
+      "path": "education-my-profile.html",
+      "size": 3374,
+      "sha256": "a09288eee984e2333961b89c623c8b625c9082878f393f917d9fb75c097e9d48"
+    },
+    {
+      "path": "education-overview.html",
+      "size": 9475,
+      "sha256": "358093a2ae0bd7daeb4f85e7525f7f1c3e5826e0d5c16cdbbbccc96c8e1af954"
+    },
+    {
+      "path": "education-portal.html",
+      "size": 28519,
+      "sha256": "c8c3d3b92c1fe9179334ce911ca52eae76890eeb35a80a610dc3e5a38f7fda01"
+    },
+    {
+      "path": "education-schedule-curriculum.html",
+      "size": 3132,
+      "sha256": "31fb6480f83b625037b66b0862777e69c350c78b531c68ed3b9c1997534d5955"
+    },
+    {
+      "path": "education-schedule-detail.html",
+      "size": 3975,
+      "sha256": "fbdc67db25b7863b37b1d485f0ff6256ddc223b1925e6ecb65a4cbb3e30428a3"
+    },
+    {
+      "path": "education-schedule.html",
+      "size": 6885,
+      "sha256": "d59ddd93ff5e776c86b760bc5594583bd41036103b94229c0897346e246af17c"
+    },
+    {
+      "path": "education-signup-agreement.html",
+      "size": 43347,
+      "sha256": "5d86a2dd8c128f6acbb23cf136b23d949b94320f2183e69cb1720a0b05cbe569"
+    },
+    {
+      "path": "education-signup-complete.html",
+      "size": 3148,
+      "sha256": "3d7af67dd6d74e10bc72f8aa149a064ecd537fceca4f409d572f2623a6d97d1f"
+    },
+    {
+      "path": "education-signup-profile.html",
+      "size": 10529,
+      "sha256": "c725fa2a2f1d3456a722008ddeed63ded98f045791455ff718b705d50f35efda"
+    },
+    {
+      "path": "education-sitemap.html",
+      "size": 4183,
+      "sha256": "f88ffe716101f1249473dfdb91288029690bf9ed69de9bb85b0f5df0faf03883"
+    },
+    {
+      "path": "education-support-consult-write.html",
+      "size": 4405,
+      "sha256": "11503be7926e927a64ef748799b2a69467175fd564d27efd9a64f9b55e7b0621"
+    },
+    {
+      "path": "education-support-consult.html",
+      "size": 6266,
+      "sha256": "3d0584e0e4c93e67f8601e3f582ea288b140fa5866609cf3159dffd112c52812"
+    },
+    {
+      "path": "education-support-extra.html",
+      "size": 4085,
+      "sha256": "57fca302ab05b7e17af6efc9577ec69e75a461f57f137ba9f76b9dee863d53d0"
+    },
+    {
+      "path": "education-support-guide.html",
+      "size": 17986,
+      "sha256": "1623d81f3db930364ad17047a995ac67eefb94946007023fde46104065dd0be2"
+    },
+    {
+      "path": "education-support-material.html",
+      "size": 9829,
+      "sha256": "dd3c200ad278a11d00c9ee9be5476b4fbcf88f1d2b962af6155f0c14009485ad"
+    },
+    {
+      "path": "education-support-notice.html",
+      "size": 11611,
+      "sha256": "f9db343b10e62544f48a2799d2b00d5a8ab471261799772158a2ef604e569ceb"
+    },
+    {
+      "path": "education-terms.html",
+      "size": 31623,
+      "sha256": "7cbee0cc89dbe0d1b231c956b1283341aef25c7cbc6592324cd1c7f9586e3173"
+    },
+    {
+      "path": "education-withdraw.html",
+      "size": 3013,
+      "sha256": "06fbf5602377592c60dd4a23abd4f349aa0666517bcdf7d4ba57c4889205943b"
+    },
+    {
+      "path": "elearn-class-material.html",
+      "size": 41293,
+      "sha256": "f0f8ef9412790576f97e5115a94d4425047d96fc1e485c2e4b18ad7d74aa29bd"
+    },
+    {
+      "path": "elearn-content.html",
+      "size": 39270,
+      "sha256": "3e421633f027769b5b1b39299d146a8f68d6c4a7a6d3d390b9ae09c9a00a1bb8"
+    },
+    {
+      "path": "elearn-course.html",
+      "size": 42672,
+      "sha256": "0b04764f3072ff84e91e9d5c778093a29d9daa5056de3259a3198b97c542e46e"
+    },
+    {
+      "path": "elearn-enrollment.html",
+      "size": 39221,
+      "sha256": "6624ca05036ab7188c1ac2eec177c1bcf1c6249060409cd77ab9f42092495c3a"
+    },
+    {
+      "path": "elearn-exam.html",
+      "size": 41377,
+      "sha256": "d2b08cb5e40e196c20015f1f81a133d11cad64f89aea203a93b26b5b87451038"
+    },
+    {
+      "path": "elearn-notice.html",
+      "size": 41334,
+      "sha256": "b91ca00ae733d4bfd5b095092aa6f5cee0ca06b52ee996af139f3607632d1f32"
+    },
+    {
+      "path": "elearn-operation.html",
+      "size": 41060,
+      "sha256": "f001b8000b855d445cbf04b10c4c57e63cfe23b4d7ff31902b5feafece076d53"
+    },
+    {
+      "path": "elearn-qa.html",
+      "size": 46576,
+      "sha256": "9919afad03b0524d0c1b3aa0bf2a1716057dec568ae1f2801faf57c7b287fee4"
+    },
+    {
+      "path": "elearn-schedule.html",
+      "size": 24407,
+      "sha256": "a02eda22d71d85b24d9a543153ca0e38aaf8fdb98c0b81cccb4f410d2cd78616"
+    },
+    {
+      "path": "elearn-session.html",
+      "size": 45134,
+      "sha256": "6e5c34bec8033ba65248cc35d47c18f2af2a82a9b470ee4ef9a3030915bdb626"
+    },
+    {
+      "path": "elearn-survey.html",
+      "size": 39456,
+      "sha256": "5c085fc86e15c86a4050ad34936890f485ea77ef15d674c3226a6eed9ee951bd"
+    },
+    {
+      "path": "extra.html",
+      "size": 38005,
+      "sha256": "9e00263ff6339cfcafdcc95ebf70f0688b642133aa09e2419330753f989c0251"
+    },
+    {
+      "path": "faq.html",
+      "size": 36997,
+      "sha256": "b06875f8c8b84ccdf85983fa9a18384eb611507ee5c2f1886972ce95a12c611b"
+    },
+    {
+      "path": "favicon.svg",
+      "size": 312,
+      "sha256": "e5d93de463decaaf81c9938fe25eab6e3a4fe488704aca1141a69c9da7c015b6"
+    },
+    {
+      "path": "index.html",
+      "size": 532,
+      "sha256": "463eba9a6bcc07c7d62670a8379fcbf592ee4d4b038e2fdf6666d15e78efcd1d"
+    },
+    {
+      "path": "information-advance-directive-access-use.html",
+      "size": 9546,
+      "sha256": "5330d828dd187f87f7e355457c48e178945171d0d45b539ad0a29ab1b36b3ec1"
+    },
+    {
+      "path": "information-advance-directive-institutions.html",
+      "size": 17720,
+      "sha256": "d8080ccfc6f5ba63b202d3831c486115e4a00428c8fca8315e7c64bce7e31f93"
+    },
+    {
+      "path": "information-advance-directive-overview.html",
+      "size": 8573,
+      "sha256": "e29f1c8be7c8c11af75672256ed7b91cce2e902ae98b7f34302231bfbf95144a"
+    },
+    {
+      "path": "information-advance-directive-precautions.html",
+      "size": 6778,
+      "sha256": "43bc9b7dca02d1e0cf002758350330fea11564f21074f75d0818489984f7033f"
+    },
+    {
+      "path": "information-advance-directive-video.html",
+      "size": 21485,
+      "sha256": "6dc29ef2115eb30e6e9a06e55a93b49a700302ba15f68982414be32dd1c9c8bf"
+    },
+    {
+      "path": "information-agency-greeting-02.html",
+      "size": 3971,
+      "sha256": "ca4762fc22c6c695db2b65de21e1e57dd9abffcb2fae0cc07d7da6828f24c2cb"
+    },
+    {
+      "path": "information-agency-greeting.html",
+      "size": 4936,
+      "sha256": "b6ea607ed2f1979fedeeac004856fcfd5acec9d6dcc4ee2a248a9499afdc7560"
+    },
+    {
+      "path": "information-english-about-greeting.html",
+      "size": 4738,
+      "sha256": "c61e0d069b269079204b480ae4dfeb9a7a99a1e2d9a13021f5175bc7239e2c24"
+    },
+    {
+      "path": "information-english-about-introduction.html",
+      "size": 6997,
+      "sha256": "c39d1d92a32caac8fb7eed99375721208b8603dad436815abd95fe250bd76f4d"
+    },
+    {
+      "path": "information-english-about-location.html",
+      "size": 3622,
+      "sha256": "3aa3a7d97636e0d081c729021b3bc84f24a54877e165a5fec65cf638ea7c7fd4"
+    },
+    {
+      "path": "information-english-advance-directives-how-to-write.html",
+      "size": 6306,
+      "sha256": "f851d145379e3dd75e29810419604f91a434c1896ae2dd267c29e12592fee045"
+    },
+    {
+      "path": "information-english-advance-directives.html",
+      "size": 9798,
+      "sha256": "a21090dc8fbda5a58c821a1d55d0aeeb54b76f6a101e93a7a66d76be1c9c3627"
+    },
+    {
+      "path": "information-english-contents.html",
+      "size": 9197,
+      "sha256": "4322e934ce33de242567c62cf117f7adc09c33ce0e93fcad21126bacf098cd3f"
+    },
+    {
+      "path": "information-english-laws.html",
+      "size": 2887,
+      "sha256": "8f26c787e91a7e34615c997c92b8424603b6399c6934de5761eb6a4337ecf6d3"
+    },
+    {
+      "path": "information-english-overview.html",
+      "size": 5359,
+      "sha256": "094908b7f10c0f4eea7e58d1a95bad74034a235cd1340debdb73f055fca89f4e"
+    },
+    {
+      "path": "information-english-system.html",
+      "size": 6162,
+      "sha256": "092185d40ec43e7d37e5917b17dda8218c76b0376168445d6b3584144ba8513f"
+    },
+    {
+      "path": "information-english-terms.html",
+      "size": 6408,
+      "sha256": "614720d64c231edf7d8291f8325b8c6b6335dd47f769fe5d798ef34c126aa6d8"
+    },
+    {
+      "path": "information-english-treatment-plans-how-to-prepare.html",
+      "size": 4302,
+      "sha256": "9a34a345794f932001e9e7b7bcd85abe769626aeb862e23de0176db5b989922f"
+    },
+    {
+      "path": "information-english-treatment-plans.html",
+      "size": 8735,
+      "sha256": "557e471dc7548110d2575b7e54c90fbed2877f4e523de935ef51bd25f7f85165"
+    },
+    {
+      "path": "information-english-withhold-withdraw-confirmation.html",
+      "size": 5728,
+      "sha256": "5f0db9d0293e6d198de56bbc25ea527f34e4ec374ead208113d2e9028f892ea2"
+    },
+    {
+      "path": "information-english-withhold-withdraw-procedure.html",
+      "size": 10739,
+      "sha256": "396baa8f066b3c06d0163161e1b528fe28d82a380c097c3b9e657050814bf2ef"
+    },
+    {
+      "path": "information-english-withhold-withdraw-requirements.html",
+      "size": 5093,
+      "sha256": "49aa18cb5524f9cf1ab33233e4a3c3af7565d98bc4bca585420edcce8c5a8292"
+    },
+    {
+      "path": "information-english.html",
+      "size": 3200,
+      "sha256": "43e515eb84a5d17ef4d53fdcebd2047f4651da3c555ae528e1ad27d5f6b79a04"
+    },
+    {
+      "path": "information-ethics-committee-delegation.html",
+      "size": 10606,
+      "sha256": "553cc7a52268fc9b12e780a867d71aec227d3682a65544e829e5a0229afe4cea"
+    },
+    {
+      "path": "information-ethics-committee-public.html",
+      "size": 13743,
+      "sha256": "6e65feb05cfa75aec3f9233642b1671034c8ee68320d68969f4d99473160bf0b"
+    },
+    {
+      "path": "information-ethics-committee-registration.html",
+      "size": 10095,
+      "sha256": "027d77705f4eb4d6ec2c91fb2593e3644a1c45ea16c4ec929c8ee75e5432c0a8"
+    },
+    {
+      "path": "information-ethics-committee-requirements.html",
+      "size": 9368,
+      "sha256": "916baa781e7df37ee37534832db1fb1790368cb54629567fab3fadf2c90bf05c"
+    },
+    {
+      "path": "information-ethics-committee-roles.html",
+      "size": 10875,
+      "sha256": "acecf5e3fed26d9a15e4c19875de0bb9e062275a0fba2ecae517c59eb6ae05f9"
+    },
+    {
+      "path": "information-faq.html",
+      "size": 9002,
+      "sha256": "8c306ab3c6f303492e2d8d5530c329e06c15edbcc61471e7536b424f5e8156b8"
+    },
+    {
+      "path": "information-index.html",
+      "size": 738,
+      "sha256": "c820048fd81f0cf45355727aecf0e6ccc17d168b0abd68a9113ee130016ca6cc"
+    },
+    {
+      "path": "information-media-trends.html",
+      "size": 7107,
+      "sha256": "b00b5ea9a1a4a37cdc8fa2c6e9604aada41bf1058c7927480929ccffb8c76dce"
+    },
+    {
+      "path": "information-monthly-statistics-02.html",
+      "size": 5746,
+      "sha256": "239cfd4d1187b37070a0348356b5bb682c9fec23df6faeffa3bdebadfc4a8d64"
+    },
+    {
+      "path": "information-monthly-statistics-03.html",
+      "size": 12411,
+      "sha256": "19e06534b8287cb49e6035c2da24c3e18aa077b10bd69e7754a784c0533b080c"
+    },
+    {
+      "path": "information-monthly-statistics-04.html",
+      "size": 11600,
+      "sha256": "53112eed84f9cffd95b82155b28a4433d2760a67c798bcecf285adeca7e1a9d6"
+    },
+    {
+      "path": "information-monthly-statistics-05.html",
+      "size": 13019,
+      "sha256": "1db29dc9bc27cf4794d78199acda5d9ff1c9b933679159f051c0d86ee4ba4e2d"
+    },
+    {
+      "path": "information-monthly-statistics.html",
+      "size": 5387,
+      "sha256": "0f0a7eb9b4b1d942fe723ef8f8bce94d6e0d76da8088f1da10957d5a7dccb5d4"
+    },
+    {
+      "path": "information-newsletter.html",
+      "size": 8140,
+      "sha256": "4a48b7ca66be61c510b4aef501678c31854c835b9bec426bb42fd394d23d9ce0"
+    },
+    {
+      "path": "information-notice-detail.html",
+      "size": 4993,
+      "sha256": "cef82c623459237d5a705f6cda53c4f1959643d8114db353c63ca9e6a11d94c6"
+    },
+    {
+      "path": "information-notice.html",
+      "size": 8191,
+      "sha256": "c204f69e83cc15e8a04a52f66a3a25d7cca68a9143bfc8133acc24c2e5b71feb"
+    },
+    {
+      "path": "information-popup-attachments-04.html",
+      "size": 11319,
+      "sha256": "9ed1cf644f7823ab03123ed04580b6f3672ab3b3f28b9b444840e0dd306f7d17"
+    },
+    {
+      "path": "information-popup-complete-05.html",
+      "size": 1953,
+      "sha256": "ef8c41d28b5ed69936aff9f2b176d38642da4f057851e3541b49e7302f1e46b6"
+    },
+    {
+      "path": "information-popup-directive-card.html",
+      "size": 3169,
+      "sha256": "46c94b1d9428d2afc38723ecdaa60853ecbb2fae8eecf2435ee365588ec17356"
+    },
+    {
+      "path": "information-popup-directive-lookup.html",
+      "size": 4039,
+      "sha256": "9632f9f9720a32d94122f77063e3c32e0ebce82e62a866fe4b5f187ab43587ad"
+    },
+    {
+      "path": "information-popup-directive-withdraw-apply.html",
+      "size": 5284,
+      "sha256": "3b0f94d616e5c71def964bf0516d42d69c2eddf5eb65f0ea0d248a2f3d94a138"
+    },
+    {
+      "path": "information-popup-directive-withdraw-guide.html",
+      "size": 5143,
+      "sha256": "81aa4dbcf168824d7d8ee75477d6cbfea7f8f01101e4da5ea1b8172a2e1fe3ae"
+    },
+    {
+      "path": "information-popup-identity-check.html",
+      "size": 3476,
+      "sha256": "e1e7998b32539123c424627fb445efb30079b2cc3b682bdb2676e054b7573b8c"
+    },
+    {
+      "path": "information-popup-mobile-wallet-04.html",
+      "size": 11394,
+      "sha256": "34f7278ae06c9d6bf1931b316d2a25cfddee1a646fa2565a6391075bb2d732cf"
+    },
+    {
+      "path": "information-popup-record-apply-01.html",
+      "size": 8030,
+      "sha256": "b9fddfc6d8b4366d0ec8459e26fe30c9145939ba79b37b24904be41e19979cc5"
+    },
+    {
+      "path": "information-popup-record-apply-02.html",
+      "size": 5374,
+      "sha256": "75060f74d940cf6c256dee82191381e7526fad50a22982c846774289d16dcbee"
+    },
+    {
+      "path": "information-popup-record-result-approved.html",
+      "size": 5308,
+      "sha256": "28c39edfd7eea5d36ca03860fbd15b47050836007798cb89aa2d5fdbc1a41e4b"
+    },
+    {
+      "path": "information-popup-record-result-check.html",
+      "size": 3573,
+      "sha256": "9d7684a9d1650c66d17811bed450c5ebc142535f44bd861bac3ca41c3c2302c4"
+    },
+    {
+      "path": "information-popup-record-result-rejected.html",
+      "size": 3840,
+      "sha256": "f736f9095ccef873e9d71ce6e1470bddff14ff15301990f759355733a401d499"
+    },
+    {
+      "path": "information-popup-record-result-supplement.html",
+      "size": 4124,
+      "sha256": "397cb990506407e113cc5a958679d23942b2e70753add0d5e3eb5a61b40c796d"
+    },
+    {
+      "path": "information-popup-record-view-03.html",
+      "size": 5865,
+      "sha256": "016b57105b0f1119a83c6ba95044b089d86d17e8fb9280378f63516647549e19"
+    },
+    {
+      "path": "information-portal.html",
+      "size": 17164,
+      "sha256": "b92421f9dd02d479910ad3e0dfacbe9e31740d9c320609a4c8bba79dc92f9936"
+    },
+    {
+      "path": "information-professional-decision-process.html",
+      "size": 29171,
+      "sha256": "9662fcc86f9e1e2a50ec889faefd06fd9f99e8c1bcdbd43ac85caaaada7b2255"
+    },
+    {
+      "path": "information-professional-dying-assessment.html",
+      "size": 15452,
+      "sha256": "e1f126313eb11eb25af65ed577d30f78567802b47d1176e33e414e8181854939"
+    },
+    {
+      "path": "information-professional-guidelines.html",
+      "size": 7688,
+      "sha256": "edc906974a08679be60359c3d5047b14d775308a278a90feef45968d0f0930ac"
+    },
+    {
+      "path": "information-professional-patient-intent-consensus.html",
+      "size": 24925,
+      "sha256": "7d6d5babc5ced4df45f5af9e248d534427bff066cb6a3a9f5524e3cb0384344e"
+    },
+    {
+      "path": "information-professional-patient-intent-family.html",
+      "size": 23277,
+      "sha256": "a4d1349b8f1422c126eceee82445293e0a949ae7fc76c7c7d999e0a7aea92dca"
+    },
+    {
+      "path": "information-professional-patient-intent.html",
+      "size": 23816,
+      "sha256": "47ae2f50fdc12dfb0dec12f6de57aa0c2771b820e554f572674c3bf8d7f806cb"
+    },
+    {
+      "path": "information-professional-record-report.html",
+      "size": 12946,
+      "sha256": "c01f378155fd54a7a94bc7de489fc54222a21aa6e9cd14ba20b40e5ac2bffbce"
+    },
+    {
+      "path": "information-professional-treatment-plan.html",
+      "size": 19156,
+      "sha256": "61c27fcf2089b75ef458a3fd0620073c787c6800304d76072a73714360e35ecc"
+    },
+    {
+      "path": "information-professional-video.html",
+      "size": 11032,
+      "sha256": "318602f32bceab6d62fa53579276bde8c99c311e734ca95979ec57977c4d7d40"
+    },
+    {
+      "path": "information-professional-withhold-withdraw.html",
+      "size": 12302,
+      "sha256": "902c692cd45f9b72a1619c89af24a6d2b6a4c2b0c01a3f2b1863ad74b8211fde"
+    },
+    {
+      "path": "information-promotion.html",
+      "size": 7931,
+      "sha256": "848bfef878766ca843f66f56e238422e3a4d3b4b61ff9ea393cde3fd065764e8"
+    },
+    {
+      "path": "information-qna.html",
+      "size": 9726,
+      "sha256": "0ad073dea4901a3d53195a5381d25ecd4afc996ba86f4c539698764338842105"
+    },
+    {
+      "path": "information-record-access-apply.html",
+      "size": 5666,
+      "sha256": "3cfeebacc24378b7af09a4742ef4b19c521af7b9ac2d76725348646129e72a44"
+    },
+    {
+      "path": "information-registrar-criteria.html",
+      "size": 9629,
+      "sha256": "ad129cfbdbefa6853db5cbeec4421a0d6b20b8a402e697b70201e895de1076cd"
+    },
+    {
+      "path": "information-registrar-guidelines.html",
+      "size": 6944,
+      "sha256": "a0689149dffa6d33ade4b8f9fc970232d20a123b63d53b29fcbe9ddcb65f8794"
+    },
+    {
+      "path": "information-registrar-procedure.html",
+      "size": 15469,
+      "sha256": "66cf35db8c46066eb48f49b80825f886349ad2fbf586664623ad53c058b2531b"
+    },
+    {
+      "path": "information-registrar-roles.html",
+      "size": 9419,
+      "sha256": "e563c33dc3d059aeca313ece1fa59b57f68de799c50661add989c8c5e25167cc"
+    },
+    {
+      "path": "information-resources.html",
+      "size": 7554,
+      "sha256": "423325599f5c783042dc0e776c7463f9cb4363261c3e96f2ef2471096778a2db"
+    },
+    {
+      "path": "information-search.html",
+      "size": 19668,
+      "sha256": "b09759e77d9109f88cbc79039e2aa7ddb11aeb86cfe7ad6cf1fec4f86f4b4d75"
+    },
+    {
+      "path": "information-sitemap.html",
+      "size": 8168,
+      "sha256": "6164765c6d368557ec1dd376d3afda55e8f67bbdec088d18e55edf8103a74062"
+    },
+    {
+      "path": "information-system-governance.html",
+      "size": 7018,
+      "sha256": "2dadc0a82ac795f73116cd5d60cd869ae031861b41d9f0d9e786026e48e3153a"
+    },
+    {
+      "path": "information-system-key-content.html",
+      "size": 9791,
+      "sha256": "3063ceb423ffc1621de280eeae89fa74cdcf81bc5da9d02e3fe8b91e6d1725bd"
+    },
+    {
+      "path": "information-system-legal-resources.html",
+      "size": 8292,
+      "sha256": "d4ea97d061892b6a1e455e457bde5e27cadfebe91355070647957c2ef9e10c7e"
+    },
+    {
+      "path": "information-system-overview.html",
+      "size": 5809,
+      "sha256": "662b4906767212eea21b1b46f804eac4f9c9af6696f1b99a9aaebebd3635139c"
+    },
+    {
+      "path": "information-system-purpose.html",
+      "size": 3018,
+      "sha256": "8a3131ad551ee3a4c847a92ca290a6d8459814e3320eacd32fd7752670b36de8"
+    },
+    {
+      "path": "information-system-terms.html",
+      "size": 7200,
+      "sha256": "17d38a3e5dd2f03b09cf77aeebbbe64248aec4431c2b749173e2bbc1bb49b504"
+    },
+    {
+      "path": "information-terms.html",
+      "size": 29708,
+      "sha256": "7df5fb8a54367f4a01899b1a67b17cfec001a37dd43e711536a3ae27a76f6db0"
+    },
+    {
+      "path": "information-treatment-plan-access-use.html",
+      "size": 5333,
+      "sha256": "e3527c4bf3774c67bd174467fca9e26ad97ba5b9235f578bae7150a5790b862a"
+    },
+    {
+      "path": "information-treatment-plan-institutions-02.html",
+      "size": 5252,
+      "sha256": "567c7e70257128a338627b1bb186f81c959297f7b71e7ec40da3f776a47e039c"
+    },
+    {
+      "path": "information-treatment-plan-institutions.html",
+      "size": 14502,
+      "sha256": "4e3967066c7b4b7ea42a2121c8986dc5f72de4108b12cc02f02cce525252aa4f"
+    },
+    {
+      "path": "information-treatment-plan-overview.html",
+      "size": 7575,
+      "sha256": "d8ef3081c97760c46cd0cbaa1b2a4dff395fe91627dea1df033fc65c5554b4b5"
+    },
+    {
+      "path": "information-treatment-plan-precautions.html",
+      "size": 3942,
+      "sha256": "95846944b2bd7d48314be1ac07fb66433ad192812e410bdd38f0cd03a7d8960a"
+    },
+    {
+      "path": "information-treatment-plan-video.html",
+      "size": 4318,
+      "sha256": "ea1ac8b2974804e1df5fb19e7c279ddbaf445fca11ef3f1a8d18ede724519048"
+    },
+    {
+      "path": "information-video-library.html",
+      "size": 12867,
+      "sha256": "322740198d294fb7dda7152f0898e8d7ab13b900a5a3f1a38bde03fd4c570bf8"
+    },
+    {
+      "path": "information-withhold-withdraw-confirmation-02.html",
+      "size": 13909,
+      "sha256": "8f9a758a3ccc7257a7a911e4fa203be832c7b9830279d1e37fc89aaf329888fd"
+    },
+    {
+      "path": "information-withhold-withdraw-confirmation.html",
+      "size": 6392,
+      "sha256": "a72a25dc9c7b8f165bd49aa226aef952a2c35f48b9c37241cc0b0a7c07bc16e3"
+    },
+    {
+      "path": "information-withhold-withdraw-requirements.html",
+      "size": 5636,
+      "sha256": "88f3628957b26f3c03cee0b17f83cb9e3a5b32b49d3319c681173553ec131013"
+    },
+    {
+      "path": "material.html",
+      "size": 33568,
+      "sha256": "b413cee8914cd66111fb90f313ce9562b53d0a53624c6cc7e938d8505831713b"
+    },
+    {
+      "path": "member.html",
+      "size": 40333,
+      "sha256": "75fda67ed8911df9e7027cbfebee654463202b13d02028e498c019fc920f65b4"
+    },
+    {
+      "path": "notice.html",
+      "size": 35107,
+      "sha256": "793f0cd7c3ebbed08d3cf265d9a30fea1c3a782685bb3795051377bb48177435"
+    },
+    {
+      "path": "popup.html",
+      "size": 37528,
+      "sha256": "aa2a9df41f5ca08b2edfd7f6a2300a7520e266e42526841c8b35bc9cd67faa8a"
+    },
+    {
+      "path": "portal-main.html",
+      "size": 20308,
+      "sha256": "92572c589f1d0211b416d41e4b33938bc5f2f05561cc9397f1f195a696e3292b"
+    },
+    {
+      "path": "publishing-list.html",
+      "size": 5719,
+      "sha256": "75036082c9c2fc259e5c844cdd899229b89843507af8e859b2ce15a0f7356e13"
+    },
+    {
+      "path": "reference/guides/ADMIN_TABLE_GUIDE_KO.md",
+      "size": 7867,
+      "sha256": "98e34a3fa4f6c3e7cdbcdae9b7b28632144d09015fdf8d2d40f6f7f1d726acce"
+    },
+    {
+      "path": "reference/guides/INFORMATION_CONTENT_GUIDE_KO.md",
+      "size": 12756,
+      "sha256": "4ebe1267a07a8c4161f1b29be048aa6990a5e7f7be4ffdf5e00057d030d7609f"
+    },
+    {
+      "path": "reference/guides/MOBILE_IMPLEMENTATION_KO.md",
+      "size": 21495,
+      "sha256": "b6e51f8bc77517890b871c6c71a13184edecdc1e085f45fbc62addc1587474d5"
+    },
+    {
+      "path": "reference/guides/PORTAL_TABLE_GUIDE_KO.md",
+      "size": 30631,
+      "sha256": "12cd8eb4d6255bea1fe491809472d8e57fc0db3a4933205af1b22933ef01dddc"
+    },
+    {
+      "path": "reference/guides/RESPONSIVE_GUIDE_KO.md",
+      "size": 9278,
+      "sha256": "2f1d9429c1c42b6e4e4cc7ac169a3e647f753f9245afb270451a8c6a433a5b61"
+    },
+    {
+      "path": "reference/unused-images/common/directive-document.svg",
+      "size": 1289,
+      "sha256": "467d3d0517dea32ff026847ab03f3d852b8214d3e4389dd42c763dd50ced8245"
+    },
+    {
+      "path": "reference/unused-images/common/directive-download.svg",
+      "size": 1140,
+      "sha256": "27f27184db9214fafb042bc0c1ba48676c593e03042ad413c4e6b6bb493d1b4d"
+    },
+    {
+      "path": "reference/unused-images/common/directive-share.svg",
+      "size": 1633,
+      "sha256": "c6c1f83c539184061a6e41176bb1e05ca8761e26f950b469d994be28882c5477"
+    },
+    {
+      "path": "reference/unused-images/common/faq-chevron-up.svg",
+      "size": 673,
+      "sha256": "57a2752baefc1c172a3d7ae8039d26b7141ba88248677374eff8672ada5c5ffb"
+    },
+    {
+      "path": "reference/unused-images/common/footer-accessibility.svg",
+      "size": 72346,
+      "sha256": "cfee3c17d62d9f85b222f99e860681c19979a3bd614fc28fd23bd9cfd79b501a"
+    },
+    {
+      "path": "reference/unused-images/common/footer-eprivacy.svg",
+      "size": 779007,
+      "sha256": "e810735f9e597678ff68da12f77f919f9ba58b3c4a9e567c52d25e253a271752"
+    },
+    {
+      "path": "reference/unused-images/common/footer-social-blog.svg",
+      "size": 2687,
+      "sha256": "bb0fc2d7f7fbe43b2f8e1e46d0697d460769abd352aec464fcc74925109f1433"
+    },
+    {
+      "path": "reference/unused-images/common/footer-social-facebook.svg",
+      "size": 1011,
+      "sha256": "9e161dea85c2f644f9f6c050227289b4d082969c126f9f765f15dda8b9c4b895"
+    },
+    {
+      "path": "reference/unused-images/common/footer-social-instagram.svg",
+      "size": 3909,
+      "sha256": "859197e51e2f85e2c38edac7db43dd1f774e2a492c7754cb412a30f53078b57b"
+    },
+    {
+      "path": "reference/unused-images/common/footer-social-x.svg",
+      "size": 853,
+      "sha256": "7b239bd79c514c569591d5a611b5d5d9aaeea3162525b751803a052627bcfcc1"
+    },
+    {
+      "path": "reference/unused-images/common/footer-social-youtube.svg",
+      "size": 1126,
+      "sha256": "098fcd8cbbee8c5513782308e75c513ff78ead62345c89b70938f80a7ed846b6"
+    },
+    {
+      "path": "reference/unused-images/education/agency-intro-hero.jpg",
+      "size": 253660,
+      "sha256": "102dec83f8623de331a63ce13992327c2d2200d96c4b6d0776a4904abcf80652"
+    },
+    {
+      "path": "reference/unused-images/education/contact-inquiry.svg",
+      "size": 1277,
+      "sha256": "b0cea781daa6a79e3edcb2815f0e1d76f253f678054bebe11c233ad03da2628e"
+    },
+    {
+      "path": "reference/unused-images/education/elearning-overview-banner.png",
+      "size": 1190966,
+      "sha256": "de71a79ec9134ccfd389e36ea50643f1fd52605e2896cacab5c0b617c0c76258"
+    },
+    {
+      "path": "reference/unused-images/education/mobile/quick-consult.svg",
+      "size": 2275,
+      "sha256": "91ffb2420e495ebd6b5f70b4405083bf6c4e71bd06b127cd979bb06e6fda60ce"
+    },
+    {
+      "path": "reference/unused-images/education/mobile/quick-faq.svg",
+      "size": 3073,
+      "sha256": "ed1def5581c313b1eedfad447bd8e3dc22834e1d360741ed48a707e4d36ec6cb"
+    },
+    {
+      "path": "reference/unused-images/education/mobile/quick-status.svg",
+      "size": 2172,
+      "sha256": "23b9b24c6f3159fe40a5e88d820fbac034f99abceeb3e4012b94035d31042aa4"
+    },
+    {
+      "path": "reference/unused-images/education/mobile/quick-system.svg",
+      "size": 3019,
+      "sha256": "bddea4daa7c40877914a5c3582e6e85fa34783703386c55c721480a8ac3b9b0f"
+    },
+    {
+      "path": "reference/unused-images/education/overview-hero.png",
+      "size": 45183,
+      "sha256": "bda5adae3006286594b4d375c3f61ceaedd0ed1cc8f9058774dd5fc38505d621"
+    },
+    {
+      "path": "reference/unused-images/education/program-note.svg",
+      "size": 473,
+      "sha256": "2af44e36757c90c999e070065ae61c495c66c8e88f43c5f07964dc3367cad60d"
+    },
+    {
+      "path": "reference/unused-images/education/quick-consult.svg",
+      "size": 2765,
+      "sha256": "39dc71f49614e6b999b2b2bc10be91af68973c3b58eb0e7f24c83eb7392747ca"
+    },
+    {
+      "path": "reference/unused-images/education/quick-faq.svg",
+      "size": 3361,
+      "sha256": "2bdaced96ae40caa86a87f9b932cc4145c61c42889ebbe16e0eba575da35acce"
+    },
+    {
+      "path": "reference/unused-images/education/quick-status.svg",
+      "size": 2445,
+      "sha256": "24c83c146bf9314869859933a854e81b9df41a66e0924a002b337e5d0a379267"
+    },
+    {
+      "path": "reference/unused-images/education/quick-system.svg",
+      "size": 3340,
+      "sha256": "5c0ed981c1590945f5647d7dfb63b8bb3460ba75d37b647f70ccbc8c6fa71bf8"
+    },
+    {
+      "path": "reference/unused-images/information/advance-directive/advance-hero.png",
+      "size": 1969525,
+      "sha256": "16ffe93d396bf0ec1e788984545b464798b82bd3cbb51e31f648e7dc6ef91a6a"
+    },
+    {
+      "path": "reference/unused-images/information/advance-directive/advance-intro-illustration-621.png",
+      "size": 10498,
+      "sha256": "65455d49bcad02619aee72431e9a1cd628b990785ec51259abc9b221cad26cb1"
+    },
+    {
+      "path": "reference/unused-images/information/advance-directive/advance-intro-illustration.png",
+      "size": 11743,
+      "sha256": "81d57833da9a6fb52deefc4dce49fa80f47cf52c1a5b93d13d4ca6b15946135f"
+    },
+    {
+      "path": "reference/unused-images/information/committee/committee-intro.png",
+      "size": 1383893,
+      "sha256": "030f6b627754fe458be5d476d9956d580f41e14fd9d402df42933dd6e2f8bbea"
+    },
+    {
+      "path": "reference/unused-images/information/professional/decision-connectors.svg",
+      "size": 854,
+      "sha256": "fa0d4309e8ec29063503b752b4872c2fc0adeb3de51bcc93c35f36e17b730ab7"
+    },
+    {
+      "path": "reference/unused-images/information/professional/hospital.svg",
+      "size": 1226,
+      "sha256": "06dbf7d348394cb5e33e7c319b109abe0f95cd9fcc201cd2702455209d410db2"
+    },
+    {
+      "path": "reference/unused-images/information/professional/user-remove.svg",
+      "size": 1684,
+      "sha256": "6ec2511265da0c70220f8578a0cd8d4c45f3ea78356e0e3494454678e4da62e2"
+    },
+    {
+      "path": "reference/unused-images/information/registrar/guidelines.png",
+      "size": 1337437,
+      "sha256": "a8cc3e33c28ab1bb4ba07b27df0dc88d4c49f34d99be3dd84a80b0efa6ac8dd5"
+    },
+    {
+      "path": "reference/unused-images/information/system/background-purpose-photo.png",
+      "size": 2295915,
+      "sha256": "97137e5153bba1bd5dfb457c68a63c346008a869983eb3d319a17eedadd2d0e8"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-connector-fork-617.svg",
+      "size": 274,
+      "sha256": "6c6ae3841630398671cf4dc32aa6518f84b29f3fa4a451ff4be38aee8e80fbed"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-connector-fork-short-617.svg",
+      "size": 274,
+      "sha256": "7a5679ae2980381309fd5e489a97f6fd631bc7d119435ef1a5e72e207a736cb4"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-connector-left-617.svg",
+      "size": 281,
+      "sha256": "e2ad5667ebbf85ada7674feade1523555d3d52aff05151cddf8cbd0804fbc2cd"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-connector-right-long-617.svg",
+      "size": 282,
+      "sha256": "8b44d9b3527151f57883a5df7cb6ba7c1ca5f3bef8216edfd7b2787d263a1ae4"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-line-capacity-617.svg",
+      "size": 250,
+      "sha256": "0fb30c93e104acdabe7a6173685b6a00bbf5544b3471c05ff7ce49767bc4d59c"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-line-inference-617.svg",
+      "size": 253,
+      "sha256": "4ecb319e92064330f93cb998f97b716409a2f1aa8a878c396f06123d37e8fe53"
+    },
+    {
+      "path": "reference/unused-images/information/system/flow-line-short-617.svg",
+      "size": 247,
+      "sha256": "f6c06a17b44520f530465a39dfc559df82f9820b7231c83af6757f5d3c604595"
+    },
+    {
+      "path": "reference/unused-images/information/system/key-withdrawal-intro.png",
+      "size": 1383893,
+      "sha256": "030f6b627754fe458be5d476d9956d580f41e14fd9d402df42933dd6e2f8bbea"
+    },
+    {
+      "path": "reference/unused-images/information/system/medical-reflection-diagram-621.svg",
+      "size": 1828,
+      "sha256": "951fdec9474b7fa061e7ae0a598f236a31ad831328d41fec2892720f4aa494f9"
+    },
+    {
+      "path": "reference/unused-images/information/system/medical-reflection-diagram.svg",
+      "size": 1868,
+      "sha256": "c039addd1b950d742dbe2ebe081c561c281c26af76010792e59129f127b03579"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-aids.svg",
+      "size": 1075,
+      "sha256": "ad7ea0e1d12dbfd2a06515b11c51fd876e69d519d715a9d89950ff7b2ba213f6"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-dying-patient.png",
+      "size": 629995,
+      "sha256": "b10e3bbc797bd1db2ce43d6bb48e4df2ba6c82bcf51dfadc4804f8349bf14468"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-hospice-care.png",
+      "size": 557677,
+      "sha256": "994c00835fe0baac249259570eb63558968819a853f31115c124cf66e761389a"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-hospice-circle.svg",
+      "size": 487,
+      "sha256": "c63e2680e7676e364d89ce7acd57ad43b97ab4d158348bf10f790235a6a29441"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-life-sustaining-treatment.png",
+      "size": 616691,
+      "sha256": "4719871fbaff8c8c08f2bd42325c2dc9253d99fdae25c02cea8e63f210c61e84"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-terminal-patient.png",
+      "size": 789038,
+      "sha256": "66ebe4ba5b59acbd6817ec5761369ba2d32adaadbb6361d103b22686b3ef60dc"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-withdrawing-treatment.png",
+      "size": 676883,
+      "sha256": "5d4291a7750cd7d0daabe8022a4e953a534edb6ed3079d0ea2fa23261d10ebe1"
+    },
+    {
+      "path": "reference/unused-images/information/system/terms-withholding-treatment.png",
+      "size": 600265,
+      "sha256": "bc5de288266b778a8fe78a1890236caffccc7f16afa0c6d55d6e5c92b011ee92"
+    },
+    {
+      "path": "reference/unused-images/information/system/withhold-doctor.svg",
+      "size": 1461,
+      "sha256": "4c4bc4f20e3cde8435813d626ee847257daaef96e3c67136feaa3a6c9368925c"
+    },
+    {
+      "path": "stats-completion.html",
+      "size": 49009,
+      "sha256": "5e4b0c988f49b456192a9b7600adadcdc8e4addd273cdc628fa626ec76728552"
+    },
+    {
+      "path": "stats-history.html",
+      "size": 43826,
+      "sha256": "bf3a4491a78b2e00e628c4913d7898ef6b6781a512753cd59fa4ca9fa1bed033"
+    },
+    {
+      "path": "system-authority.html",
+      "size": 31457,
+      "sha256": "ebc1a264f1681f464475e50a0f062ed364f988968163933aeeb4abd88a30e993"
+    },
+    {
+      "path": "system-code.html",
+      "size": 34950,
+      "sha256": "d272a7fbb4e9f5811458dbed59fbe67ddc652e651f1507ccd631d567b9d39b73"
+    },
+    {
+      "path": "system-menu.html",
+      "size": 28611,
+      "sha256": "038f4bf3f26a35411492cea081d6f13a2f79f01f9bdc88d2dddd7f0df54fe69a"
+    },
+    {
+      "path": "system-role-menu.html",
+      "size": 12748,
+      "sha256": "cf74f5b17453cb322c996fcef00965ce5472c69f3827b76bd8e3f6b498067336"
+    }
+  ]
+}

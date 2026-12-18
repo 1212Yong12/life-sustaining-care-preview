@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="사전연명의료의향서 철회신청 퍼블리싱 시연">
+  <title>사전연명의료의향서 철회신청</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/information-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-directive-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="information-popup-page directive-popup-page">
+  <article class="info-popup-frame" aria-labelledby="popup-title">
+    <header class="info-popup-header"><h1 id="popup-title">사전연명의료의향서 철회</h1></header>
+    <form class="info-popup-body" method="dialog" autocomplete="off" data-withdraw-apply>
+      <h2 class="directive-section-heading">사전연명의료의향서 철회신청</h2>
+      <div class="popup-table-wrap"><table class="popup-table"><caption class="sr-only">철회 대상 등록정보 디자인 예시</caption><thead><tr><th scope="col">등록자</th><th scope="col">등록기관</th></tr></thead><tbody><tr><td>임선화</td><td>희망등록기간4</td></tr></tbody></table></div>
+      <fieldset class="directive-reasons">
+        <legend>철회사유</legend>
+        <div class="directive-reasons__box">
+          <div class="directive-reasons__list">
+            <label><input class="directive-check" type="checkbox" value="0" data-withdraw-reason><span>숙고 후 재작성 희망</span></label>
+            <label><input class="directive-check" type="checkbox" value="1" data-withdraw-reason><span>가족반대</span></label>
+            <label><input class="directive-check" type="checkbox" value="2" data-withdraw-reason><span>종교적 사유</span></label>
+            <label><input class="directive-check" type="checkbox" value="3" data-withdraw-reason><span>심리적 불안함</span></label>
+            <label><input class="directive-check" type="checkbox" value="4" data-withdraw-reason id="withdraw-other" aria-controls="withdraw-other-field" aria-expanded="false"><span>기타</span></label>
+          </div>
+          <div class="directive-other" id="withdraw-other-field" hidden>
+            <label for="withdraw-other-text" class="sr-only">기타 철회사유</label>
+            <textarea id="withdraw-other-text" maxlength="100" placeholder="기타를 체크시 사유를 입력해주세요." aria-describedby="withdraw-other-count" disabled></textarea>
+            <p class="directive-other__count" id="withdraw-other-count"><span data-other-count>0</span>/100</p>
+          </div>
+        </div>
+      </fieldset>
+      <div class="popup-button-row"><a class="popup-button" href="information-popup-directive-withdraw-guide.html">취소</a><button class="popup-button popup-button--primary" type="submit" data-certificate-open aria-haspopup="dialog" aria-controls="directive-certificate">확인</button></div>
+      <p class="directive-status" role="status" aria-live="polite" data-demo-status></p>
+    </form>
+  <dialog class="directive-certificate" id="directive-certificate" aria-label="전자서명 인증서 선택 (퍼블리싱 시연)" aria-describedby="certificate-demo-help">
+    <div class="directive-certificate__close-row"><button class="directive-certificate__close" type="button" data-certificate-close aria-label="인증서 선택 닫기"><img src="assets/images/common/all-menu-mobile-close.svg" width="24" height="24" alt=""></button></div>
+    <p class="sr-only" id="certificate-demo-help">시연용 인증서 선택 화면입니다. 실제 전자서명이나 철회 처리는 실행되지 않습니다.</p>
+    <div class="popup-auth-list">
+      <button class="popup-auth-card" type="button" data-certificate-method="공동 인증서"><img src="assets/images/information/popups/popup-common-cert.svg" width="40" height="40" alt=""><strong>공동 인증서</strong><img src="assets/images/information/popups/popup-shortcut.svg" width="24" height="24" alt=""></button>
+      <button class="popup-auth-card" type="button" data-certificate-method="금융 인증서"><img src="assets/images/information/popups/popup-financial-cert.svg" width="40" height="40" alt=""><strong>금융 인증서</strong><img src="assets/images/information/popups/popup-shortcut.svg" width="24" height="24" alt=""></button>
+    </div>
+    <p class="directive-status" role="status" aria-live="polite" data-certificate-status></p>
+  </dialog>
+  </article>
+  <script src="assets/js/information-directive-popups.js?v=20260913-directive1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

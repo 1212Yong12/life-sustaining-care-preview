@@ -1,0 +1,78 @@
+/* Figma 620:2620: Korean procedure diagram only.
+   Use exported solid connectors and preserve the diagram's branch geometry. */
+.withhold-flow-page--revised .system-flow {
+  --flow-line: #58616a;
+  --flow-text: #2d2d2d;
+  --flow-subtle: #464c53;
+  --flow-teal: #006072;
+  --flow-mint: #e6f5f4;
+  --flow-gray: #f0f0f0;
+}
+
+/* The Figma diagram is 895px inside an 894px content area. */
+.withhold-flow-page--revised .system-flow__viewport {
+  width: calc(100% + 1px);
+  margin-inline: -0.5px;
+}
+
+.withhold-flow-page--revised .system-flow__chart { width: 895px; height: 764px; }
+.withhold-flow-page--revised .system-flow__node { background: var(--flow-gray); color: var(--flow-text); }
+.withhold-flow-page--revised .system-flow__node--teal { background: var(--flow-teal); color: #fff; }
+.withhold-flow-page--revised .system-flow__node--mint { background: var(--flow-mint); }
+.withhold-flow-page--revised .system-flow__node--outline { padding: 16px; background: #fff; border-color: var(--flow-line); }
+.withhold-flow-page--revised .system-flow__download-button { border-color: var(--flow-line); }
+.withhold-flow-page--revised .system-flow__node strong { font-size: 15px; line-height: 23px; }
+.withhold-flow-page--revised .system-flow__node--large strong { font-size: 15px; font-weight: 700; line-height: 23px; }
+.withhold-flow-page--revised .system-flow__node small { font-size: 15px; line-height: 23px; }
+.withhold-flow-page--revised .system-flow__node--patient .system-flow__form,
+.withhold-flow-page--revised .system-flow__node .system-flow__description { font-size: 15px; line-height: 23px; }
+.withhold-flow-page--revised .system-flow__condition { color: var(--flow-subtle); font-size: 15px; line-height: 23px; }
+.withhold-flow-page--revised .system-flow__note { color: var(--flow-subtle); }
+
+.withhold-flow-page--revised .system-flow__node--patient { left: 267px; top: 0; width: 363px; height: 146px; }
+.withhold-flow-page--revised .system-flow__node--preference { left: 267px; top: 170px; width: 363px; height: 142px; }
+.withhold-flow-page--revised .system-flow__node--plan-check { left: 1px; top: 352px; width: 200px; height: 90px; }
+.withhold-flow-page--revised .system-flow__node--directive-check { left: 217px; top: 352px; width: 200px; height: 90px; }
+.withhold-flow-page--revised .system-flow__node--capacity-no-form { left: 587px; top: 352px; width: 200px; height: 90px; }
+.withhold-flow-page--revised .system-flow__node--capacity-directive { left: 217px; top: 480px; width: 200px; height: 109px; }
+.withhold-flow-page--revised .system-flow__node--plan-write { left: 479px; top: 480px; width: 200px; height: 109px; }
+.withhold-flow-page--revised .system-flow__node--inference { left: 695px; top: 480px; width: 200px; height: 109px; }
+.withhold-flow-page--revised .system-flow__node--patient-confirm { left: 1px; top: 625px; width: 200px; height: 139px; }
+.withhold-flow-page--revised .system-flow__node--doctors-confirm { left: 217px; top: 625px; width: 200px; height: 139px; }
+.withhold-flow-page--revised .system-flow__node--family-statement { left: 479px; top: 625px; width: 200px; height: 139px; }
+.withhold-flow-page--revised .system-flow__node--family-agreement { left: 695px; top: 625px; width: 200px; height: 139px; }
+
+.withhold-flow-page--revised .system-flow__condition--has-form { left: 176px; top: 299px; }
+.withhold-flow-page--revised .system-flow__condition--no-form { left: 702px; top: 299px; }
+.withhold-flow-page--revised .system-flow__condition--capacity-yes { left: 547px; top: 457px; }
+.withhold-flow-page--revised .system-flow__condition--capacity-no { left: 804px; top: 457px; }
+.withhold-flow-page--revised .system-flow__condition--directive-yes { left: 69px; top: 602px; }
+.withhold-flow-page--revised .system-flow__condition--directive-no { left: 326px; top: 602px; }
+.withhold-flow-page--revised .system-flow__condition--inference-yes { left: 547px; top: 602px; }
+.withhold-flow-page--revised .system-flow__condition--inference-no { left: 804px; top: 602px; }
+
+.withhold-flow-page--revised .system-flow__connector {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.withhold-flow-page--revised .system-flow__connector img { display: block; flex: 0 0 auto; max-width: none; }
+.withhold-flow-page--revised .system-flow__connector--start { left: 444.5px; top: 146.5px; width: 10px; height: 23px; }
+.withhold-flow-page--revised .system-flow__connector--capacity { left: 312.5px; top: 443.5px; width: 10px; height: 36px; }
+.withhold-flow-page--revised .system-flow__connector--has-form { left: 209px; top: 241px; width: 58px; height: 88px; }
+.withhold-flow-page--revised .system-flow__connector--has-form img { transform: translate(-0.25px, -0.25px) rotate(-90deg); }
+.withhold-flow-page--revised .system-flow__connector--no-form { left: 630px; top: 240.5px; width: 58px; height: 1px; }
+.withhold-flow-page--revised .system-flow__connector--no-form img { transform: rotate(-90deg); }
+.withhold-flow-page--revised .system-flow__connector--no-form-arrow { left: 682.5px; top: 240.5px; width: 10px; height: 111px; }
+.withhold-flow-page--revised .system-flow__connector--documents { left: 96.5px; top: 328.5px; width: 225px; height: 23px; }
+.withhold-flow-page--revised .system-flow__connector--no-form-capacity { left: 574.5px; top: 440px; width: 225px; height: 39.5px; }
+.withhold-flow-page--revised .system-flow__connector--directive-result { left: 97px; top: 585px; width: 225px; height: 39.5px; }
+.withhold-flow-page--revised .system-flow__connector--family-result { left: 575px; top: 585px; width: 225px; height: 39.5px; }
+.withhold-flow-page--revised .system-flow__connector-line { position: absolute; left: 111.5px; top: -91px; width: 1px; height: 216px; transform: rotate(90deg); }
+.withhold-flow-page--revised .system-flow__connector-stem { position: absolute; left: 159.5px; top: 0; width: 1px; height: 17px; }
+.withhold-flow-page--revised .system-flow__connector-arrow { position: absolute; top: 16.5px; width: 10px; height: 23px; }
+.withhold-flow-page--revised .system-flow__connector-arrow--left { left: -0.5px; }
+.withhold-flow-page--revised .system-flow__connector-arrow--right { left: 214.5px; }

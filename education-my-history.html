@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>수강 이력 조회 | 교육포털</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260831-info-utility2">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/education-table-guide.css?v=20260914-table-head1">
+  <link rel="stylesheet" href="assets/css/portal-footer.css?v=20260917-footer-pc2">
+  <link rel="stylesheet" href="assets/css/education-subpage.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/education-user.css?v=20260831-filter-result-gap40">
+
+  <link rel="stylesheet" href="assets/css/education-all-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-mobile.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/education-mobile-menu.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+  <link rel="stylesheet" href="assets/css/portal-tablet.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/education-my-history.css?v=20260929-mobile2">
+</head>
+<body data-portal-table-policy class="subpage-body portal-user-page page-my-history" data-primary="myclass">
+  <main id="main-content" class="subpage-shell">
+    <aside class="side-nav">
+      <h2>나의강의실</h2>
+      <nav aria-label="나의강의실 메뉴">
+        <a href="education-my-courses-waiting.html">교육 수강 현황</a>
+        <a class="is-active" href="education-my-history.html" aria-current="page">수강 이력 조회</a>
+        <a href="education-my-profile.html">개인정보 확인</a>
+      </nav>
+    </aside>
+
+    <article class="subpage-content">
+      <p class="breadcrumb"><span>홈</span><span>나의강의실</span><span>교육수강현황</span></p>
+      <h1>수강 이력 조회</h1>
+
+      <form class="user-filter user-filter--history-guide" data-user-filter>
+        <div class="history-filter-fields">
+          <label class="user-filter__field">교육연도
+            <select name="year"><option>전체</option><option>2026</option><option>2025</option></select>
+          </label>
+          <label class="user-filter__field">과정구분
+            <select name="courseType"><option>전체</option><option>집합교육</option><option>이러닝</option></select>
+          </label>
+          <label class="user-filter__field">수료여부
+            <select name="completion"><option>전체</option><option>수료</option><option>미수료</option></select>
+          </label>
+          <label class="user-filter__field user-filter__field--course-name">과정명
+            <input name="courseName" type="search" placeholder="과정명을 입력하세요.">
+          </label>
+        </div>
+        <div class="user-filter__actions">
+          <button class="button button--primary" type="submit">검색</button>
+          <button class="button" type="reset">초기화</button>
+        </div>
+      </form>
+      <p class="sr-only" data-filter-status aria-live="polite"></p>
+
+      <section class="result-section history-result-section" aria-label="수강 이력 결과">
+        <p class="history-board-hint">표를 좌우로 밀어 전체 내용을 확인하세요.</p>
+        <div class="user-table-wrap history-board-scroll" role="region" aria-label="수강 이력 목록. 좌우로 스크롤할 수 있습니다." tabindex="0">
+          <table class="user-table user-table--history-guide" data-mobile-table="fit">
+            <caption class="sr-only">수강 이력 목록</caption>
+            <colgroup>
+              <col><col><col><col><col><col><col><col>
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">번호</th>
+                <th scope="col">과정구분</th>
+                <th scope="col">교육대상</th>
+                <th scope="col">과정명</th>
+                <th scope="col">기수</th>
+                <th scope="col">교육기간</th>
+                <th scope="col">수료여부</th>
+                <th scope="col">수료증</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="empty-cell" colspan="8"><span class="history-empty-message">학습 이력이 없습니다.</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <script src="assets/js/education-gnb.js?v=20260916-device1"></script>
+  <script src="assets/js/education-subpage.js?v=20260913-footer1"></script>
+  <script src="assets/js/education-user.js?v=20260829"></script>
+  <script src="assets/js/portal-footer.js?v=20260917-footer-pc2" data-portal="education" defer></script>
+  <script src="assets/js/education-all-menu.js?v=20260916-device1" defer></script>
+  <script src="assets/js/education-home-mobile.js?v=20260916-device1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

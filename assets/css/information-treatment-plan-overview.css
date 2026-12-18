@@ -1,0 +1,227 @@
+/* 연명의료계획서란 — Figma 449:4498. Reuses the shared document components. */
+.treatment-plan-page .document-page {
+  padding-bottom: 0;
+}
+
+.treatment-plan-page .info-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.treatment-plan-page .document-page .info-page-title {
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.treatment-plan-page .document-hero {
+  position: relative;
+  min-height: 360px;
+  margin-bottom: 40px;
+  padding: 88px 48px 84px;
+  justify-content: flex-start;
+  gap: 16px;
+  overflow: hidden;
+  border-radius: 12px;
+  isolation: isolate;
+}
+
+.treatment-plan-page .document-hero__photo {
+  position: absolute;
+  top: calc(50% + .5px);
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: calc(100% + 23.076px);
+  transform: translateY(-50%);
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.treatment-plan-page .document-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, .2);
+  pointer-events: none;
+}
+
+.treatment-plan-page .document-hero h2 {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  margin: 0;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 60px;
+  letter-spacing: 1px;
+}
+
+.treatment-plan-page .document-hero p {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  margin: 0;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.treatment-plan-page .document-summary {
+  margin: 0 0 12px;
+  color: var(--info-subtle);
+  font-size: 17px;
+  line-height: 26px;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.treatment-plan-page .document-inline-button {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 64px;
+  min-height: 40px;
+  padding: 7px 12px;
+  gap: 4px;
+  border-radius: 6px;
+  color: var(--info-text);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.treatment-plan-page .document-inline-button img {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+.treatment-plan-page .document-section {
+  margin-top: 40px;
+}
+
+.treatment-plan-page .document-section > h2 {
+  margin: 0 0 24px;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+}
+
+.treatment-plan-page .document-process {
+  margin: 0;
+  padding: 40px 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  border: 1px solid #d8d8d8;
+  border-radius: 12px;
+  list-style: none;
+}
+
+.treatment-plan-page .document-process li:nth-child(n) {
+  min-width: 0;
+  min-height: 114px;
+  padding: 0;
+  justify-content: flex-start;
+  gap: 24px;
+  border: 0;
+}
+
+.treatment-plan-page .document-process__icon {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+}
+
+.treatment-plan-page .document-process__label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+
+.treatment-plan-page .document-process small,
+.treatment-plan-page .document-process strong {
+  color: #2d2d2d;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.treatment-plan-page .document-process small {
+  font-weight: 500;
+}
+
+.treatment-plan-page .document-process__arrow {
+  position: absolute;
+  top: 47px;
+  right: -20px;
+  width: 20px;
+  height: 20px;
+}
+
+.treatment-plan-page .document-form-preview {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 40px 16px;
+  border: 1px solid #d8d8d8;
+  border-radius: 12px;
+}
+
+.treatment-plan-page .document-form-preview__image {
+  position: relative;
+  width: 720px;
+  max-width: 100%;
+  aspect-ratio: 720 / 1270;
+  overflow: hidden;
+}
+
+.treatment-plan-page .document-form-preview__image img {
+  position: absolute;
+  top: -6.4%;
+  left: -8.84%;
+  display: block;
+  width: 117.68%;
+  max-width: none;
+  height: 113.07%;
+}
+
+@media (width < 760px) {
+  .treatment-plan-page .document-hero {
+    padding: 40px 24px;
+    justify-content: center;
+  }
+
+  .treatment-plan-page .document-hero h2 {
+    font-size: clamp(24px, 5vw, 32px);
+    line-height: 1.5;
+  }
+
+  .treatment-plan-page .document-hero__break {
+    display: none;
+  }
+
+  .treatment-plan-page .document-process {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 24px 16px;
+  }
+
+  .treatment-plan-page .document-process__arrow {
+    top: auto;
+    right: calc(50% - 10px);
+    bottom: -30px;
+    transform: rotate(90deg);
+  }
+
+  .treatment-plan-page .document-form-preview {
+    padding: 24px 12px;
+  }
+}

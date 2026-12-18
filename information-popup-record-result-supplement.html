@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="기록열람 신청 결과 자료보완 요청 팝업 퍼블리싱 예시">
+  <title>기록열람 신청 결과 · 자료보완 요청</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/information-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-record-results.css?v=20260921-figma630">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="information-popup-page record-result-page" data-result-state="supplement">
+  <article class="info-popup-frame" aria-labelledby="popup-title">
+    <header class="info-popup-header"><h1 id="popup-title">기록열람 신청 결과</h1></header>
+    <div class="info-popup-body">
+      <section class="popup-title-stepper" aria-labelledby="result-heading">
+        <h2 id="result-heading" class="popup-page-title">기록열람신청결과</h2>
+        <ul class="popup-copy-list result-deadline">
+          <li>이 결과 페이지는 결과 통보 메일 발송 시점부터 24시간 동안만 열람할 수 있습니다.</li>
+          <li>기한이 지나면 결과를 확인할 수 없으며, 기록 열람을 다시 신청하셔야 합니다.</li>
+        </ul>
+      </section>
+      <div class="result-overview">
+        <section class="result-banner result-banner--supplement" aria-label="신청 처리 상태 예시"><span class="result-state-icon"><img src="assets/images/common/record-result-exclamation.svg" width="40" height="40" alt=""></span><h3>자료보완 요청을 확인하세요.</h3></section>
+        <table class="popup-table result-summary-table" data-table-layout="form">
+          <caption class="sr-only">기록열람 신청 접수정보 (디자인 예시)</caption>
+          <colgroup><col class="result-summary-label"><col></colgroup>
+          <tbody>
+            <tr><th scope="row">대상환자</th><td>홍길동 (760411)</td></tr>
+            <tr><th scope="row">답변일시</th><td>2026-08-28 10:05</td></tr>
+            <tr><th scope="row">신청일시</th><td>2026-08-26 14:20</td></tr>
+            <tr><th scope="row">접수번호</th><td>2026-0000123</td></tr>
+            <tr><th scope="row">신청내용</th><td><button class="result-document-button result-document-button--primary" type="button" data-result-unavailable="신청서식">신청서식 확인</button></td></tr>
+          </tbody>
+        </table>
+        <section class="result-reason" aria-labelledby="result-reason-title"><h3 id="result-reason-title">처리사유</h3><p>[자료보완요청] 제출서류 확인<br>- 열람을 요청하는 사람의 신분증 사본<br>- 가족관계증명서 등 해당 환자의 가족임을 증명할 수 있는 서류1<br><br>추가로 문의가 필요하신 경우 서식을 작성하신 기관에 확인하시거나 국립연명의료관리기관(1855-0075)으로<br class="result-desktop-break">연락주시기바랍니다.</p></section>
+      </div>
+      <div class="popup-button-row"><button class="popup-button" type="button" data-result-close>닫기</button><a class="popup-button popup-button--primary" href="information-popup-attachments-04.html">수정하기</a></div>
+      <p class="result-demo-status" role="status" aria-live="polite" data-result-status></p>
+    </div>
+  </article>
+  <script src="assets/js/information-record-results.js?v=20260914-clean-preview1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

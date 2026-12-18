@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="모바일 신분증과 전자문서지갑으로 제출서류를 확인하는 기록열람 신청 팝업">
+  <title>4단계 제출서류 | 모바일 신분증·전자문서지갑</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/information-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-record-popups.css?v=20260921-figma633">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="information-popup-page record-popup-page" data-record-step="4">
+  
+  <article class="info-popup-frame" aria-labelledby="popup-title">
+    <header class="info-popup-header"><h1 id="popup-title">기록열람 신청</h1></header>
+    <form class="info-popup-body" method="dialog" autocomplete="off" data-record-form>
+      <div class="popup-title-stepper">
+        <h2 class="popup-page-title">4단계 제출서류</h2>
+        <div class="popup-progress" role="group" aria-label="기록열람 신청 진행 단계">
+          <div class="popup-progress__step"><div class="popup-progress__track"><span class="popup-progress__marker"><img src="assets/images/information/popups/step-complete.svg" alt="완료" width="20" height="20"></span><img class="popup-progress__line" src="assets/images/information/popups/step-line-complete.svg" alt=""></div><div class="popup-progress__label"><small>1단계</small><strong>신청인</strong></div></div>
+          <div class="popup-progress__step"><div class="popup-progress__track"><span class="popup-progress__marker"><img src="assets/images/information/popups/step-complete.svg" alt="완료" width="20" height="20"></span><img class="popup-progress__line" src="assets/images/information/popups/step-line-complete.svg" alt=""></div><div class="popup-progress__label"><small>2단계</small><strong>대상환자</strong></div></div>
+          <div class="popup-progress__step"><div class="popup-progress__track"><span class="popup-progress__marker"><img src="assets/images/information/popups/step-complete.svg" alt="완료" width="20" height="20"></span><img class="popup-progress__line" src="assets/images/information/popups/step-line-complete.svg" alt=""></div><div class="popup-progress__label"><small>3단계</small><strong>열람기록신청</strong></div></div>
+          <div class="popup-progress__step" aria-current="step"><div class="popup-progress__track"><span class="popup-progress__marker is-current" aria-label="현재 단계"></span></div><div class="popup-progress__label"><small>4단계</small><strong>제출서류</strong></div></div>
+        </div>
+      </div>
+      <section class="popup-form-section" aria-labelledby="documents-title">
+        <div class="popup-section-head"><h2 id="documents-title">제출서류</h2><p>2가지 서류를 각각 원하는 방법으로 제출 · 조합에 제약 없음</p></div>
+        <div class="popup-document-list">
+          <section class="popup-document-item" aria-labelledby="document-one-title">
+            <div class="popup-document-title"><span class="badge">서류1</span><strong id="document-one-title">신청인 신분증 (필수)</strong><small>열람을 요청하는 사람의 신분 확인</small></div>
+            <div class="popup-submit-tabs" role="tablist" aria-label="신청인 신분증 제출 방법" data-document-tabs="identity">
+              <button id="identity-file-tab" type="button" role="tab" aria-controls="identity-file-panel" aria-selected="false" tabindex="-1" data-method="file"><img src="assets/images/information/popups/popup-chip-check.svg" width="16" height="16" alt="">파일첨부</button>
+              <button id="identity-alternative-tab" type="button" role="tab" aria-controls="identity-alternative-panel" aria-selected="true" tabindex="0" data-method="alternative"><img src="assets/images/information/popups/popup-chip-check.svg" width="16" height="16" alt="">모바일 신분증</button>
+            </div>
+            <div id="identity-file-panel" class="popup-upload-card" role="tabpanel" aria-labelledby="identity-file-tab" hidden>
+              <div><h3>신분증사본</h3><p>주민등록증·운전면허증 등 사본 첨부</p></div>
+              <label class="popup-drop-area" data-file-zone="identity"><span data-file-caption>첨부파일 AREA</span><span class="sr-only">신분증사본 시연용 파일 선택 (PDF, JPG, PNG, 10MB 이하 · 전송 없음)</span><input type="file" accept=".pdf,.jpg,.jpeg,.png" data-record-file="identity"></label>
+              <div class="record-file-actions" hidden><span data-file-result></span><button type="button" data-file-remove="identity">삭제</button></div>
+            </div>
+            <div id="identity-alternative-panel" class="record-mobile-panels" role="tabpanel" aria-labelledby="identity-alternative-tab">
+              <div class="record-auth-entry" data-auth-state="pending">
+                <div class="record-auth-tabs" role="tablist" aria-label="모바일 신분증 인증 방식">
+                  <button id="identity-push-tab" type="button" role="tab" aria-controls="identity-push-panel" aria-selected="true" tabindex="0" data-auth-method="push">PUSH</button>
+                  <button id="identity-qr-tab" type="button" role="tab" aria-controls="identity-qr-panel" aria-selected="false" tabindex="-1" data-auth-method="qr">QR</button>
+                </div>
+                <div id="identity-push-panel" class="record-auth-push" role="tabpanel" aria-labelledby="identity-push-tab">
+                  <p>모바일 신분증 앱으로 인증해 주세요.</p>
+                  <button class="record-push-request" type="button" data-record-push>PUSH 요청하기</button>
+                  <p class="record-push-status" role="status" aria-live="polite" data-auth-push-status hidden></p>
+                </div>
+                <div id="identity-qr-panel" class="popup-qr-card" role="tabpanel" aria-labelledby="identity-qr-tab" hidden>
+                  <div class="popup-qr-area" aria-label="QR 연동 위치 예시 · 실제 QR코드 아님">QR호출AREA</div>
+                  <div class="popup-qr-copy"><strong>142초</strong><p>이내에 모바일 신분증 앱으로 QR코드를 촬영해 주세요.</p><button class="popup-retry" type="button" data-record-retry><img src="assets/images/information/popups/popup-reset.svg" width="16" height="16" alt="">재시도</button></div>
+                </div>
+              </div>
+              <div class="record-auth-result" data-auth-state="success" hidden><h3><span class="record-status-icon"><img src="assets/images/common/record-success.svg" width="20" height="20" alt=""></span>인증을 완료하였습니다.<span class="sr-only"> (디자인 상태 예시, 실제 인증 아님)</span></h3></div>
+              <div class="record-auth-result record-auth-result--failure" data-auth-state="failure" hidden><h3><span class="record-status-icon"><img src="assets/images/common/record-danger.svg" width="20" height="20" alt=""></span>인증실패하였습니다.<span class="sr-only"> (디자인 상태 예시)</span></h3><p>모바일 신분증 인증을 완료하지 못했습니다. 다시 시도해 주세요.</p></div>
+            </div>
+          </section>
+          <section class="popup-document-item" aria-labelledby="document-two-title">
+            <div class="popup-document-title"><span class="badge">서류2</span><strong id="document-two-title">가족관계 증명 서류 (필수)</strong><small>가족관계증명서 등 해당 환자의 가족임을 증명하는 서류</small></div>
+            <div class="popup-submit-tabs" role="tablist" aria-label="가족관계 증명 서류 제출 방법" data-document-tabs="family">
+              <button id="family-file-tab" type="button" role="tab" aria-controls="family-file-panel" aria-selected="false" tabindex="-1" data-method="file"><img src="assets/images/information/popups/popup-chip-check.svg" width="16" height="16" alt="">파일첨부</button>
+              <button id="family-alternative-tab" type="button" role="tab" aria-controls="family-alternative-panel" aria-selected="true" tabindex="0" data-method="alternative"><img src="assets/images/information/popups/popup-chip-check.svg" width="16" height="16" alt="">전자문서지갑</button>
+            </div>
+            <div id="family-file-panel" class="popup-upload-card" role="tabpanel" aria-labelledby="family-file-tab" hidden>
+              <div><h3>가족관계 증명 서류</h3><p>가족관계증명서 등 사본 첨부</p></div>
+              <label class="popup-drop-area" data-file-zone="family"><span data-file-caption>첨부파일 AREA</span><span class="sr-only">가족관계 증명 서류 시연용 파일 선택 (PDF, JPG, PNG, 10MB 이하 · 전송 없음)</span><input type="file" accept=".pdf,.jpg,.jpeg,.png" data-record-file="family"></label>
+              <div class="record-file-actions" hidden><span data-file-result></span><button type="button" data-file-remove="family">삭제</button></div>
+            </div>
+            <div id="family-alternative-panel" class="popup-wallet-card" role="tabpanel" aria-labelledby="family-alternative-tab"><label class="popup-field"><span>문서열람번호</span><input type="text" inputmode="numeric" maxlength="20" pattern="[0-9]+" data-wallet-number value="7950123"></label></div>
+          </section>
+        </div>
+        <a class="popup-required-card" href="information-record-access-apply.html" target="_blank" rel="noopener" data-record-guide><img src="assets/images/information/popups/popup-document.svg" alt="" width="40" height="40"><strong><em>(필수확인)</em> 신청서식 내용 확인하기</strong><img src="assets/images/information/popups/popup-shortcut.svg" alt="" width="24" height="24"><p>원활한 신청을 위해 관련 법정 서식과 유의사항을 먼저 확인해 주세요.</p></a>
+        <p class="popup-legal">「호스피스 · 완화의료 및 임종과정에 있는 환자의 연명의료결정에 관한 법률」 제33조 및 같은 법 시행규칙 제25조에 따라 위와 같이 연명의료중단등결정 또는 그 이행에 관한 기록의 열람을 신청합니다.</p>
+      </section>
+      <div class="popup-button-row"><a class="popup-button" href="information-popup-record-view-03.html">이전</a><button class="popup-button popup-button--primary" type="submit" data-record-submit disabled>신청</button></div>
+      <p class="record-demo-status" role="status" aria-live="polite" data-record-status></p>
+    </form>
+  </article>
+  <script src="assets/js/information-record-popups.js?v=20260921-figma633" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

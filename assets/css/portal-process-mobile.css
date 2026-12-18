@@ -1,0 +1,106 @@
+/* Figma 1706:460 — shared linear process rows. This is not a progress tracker
+   or a conditional (+/=) diagram. Opt in only equivalent ordered procedures. */
+@media (width < 760px) {
+  body :is(.document-process.professional-process, .document-process, .steps, .elearning-steps).mobile-process-list {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 24px;
+    gap: 16px;
+    border: 1px solid #d8d8d8;
+    border-radius: 12px;
+    background: #fff;
+    overflow: visible;
+    list-style: none;
+  }
+
+  body .mobile-process-list > :is(li, .step, .elearning-step):nth-child(n) {
+    display: grid;
+    grid-template-columns: 24px max-content minmax(0, 1fr);
+    align-items: start;
+    justify-content: stretch;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0 0 16px;
+    gap: 4px 8px;
+    border: 0;
+    border-bottom: 1px dashed #d8d8d8;
+    text-align: left;
+  }
+  body .mobile-process-list > :is(li, .step, .elearning-step):last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  body .mobile-process-list :is(.document-process__arrow, .professional-step-connector, .step-arrow, .elearning-step-arrow) { display: none; }
+  body .mobile-process-list :is(.document-process__label, .professional-step-copy, .professional-step-copy > .professional-stack) { display: contents; }
+
+  body .mobile-process-list > :is(li, .step, .elearning-step) > :is(img:not(.document-process__arrow), .committee-step-icon, .registrar-step-icon, .professional-icon) {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    min-width: 0;
+    margin: 0;
+    object-fit: contain;
+  }
+  body .mobile-process-list :is(.committee-step-icon, .registrar-step-icon, span.professional-icon) img { width: 24px; height: 24px; object-fit: contain; }
+
+  body .mobile-process-list :is(small, b, strong, .professional-step-copy p, .professional-step-copy .professional-stack p, .step > span, .elearning-step > span),
+  body .mobile-process-list > :is(.step, .elearning-step):nth-child(n) > :is(b, span) {
+    min-width: 0;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    color: #2d2d2d;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    letter-spacing: 0;
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: anywhere;
+  }
+  body .mobile-process-list :is(small, b, .professional-step-copy p:first-child),
+  body .mobile-process-list > :is(.step, .elearning-step):nth-child(n) > b {
+    position: relative;
+    grid-column: 2;
+    grid-row: 1;
+    padding-right: 9px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  body .mobile-process-list :is(small, b, .professional-step-copy p:first-child)::after {
+    content: '';
+    position: absolute;
+    top: 4px;
+    right: 0;
+    width: 1px;
+    height: 16px;
+    background: #d8d8d8;
+  }
+  body .mobile-process-list :is(strong, .professional-step-copy p:nth-child(2), .step > span:first-of-type, .elearning-step > span) { grid-column: 3; grid-row: 1; }
+  body .mobile-process-list :is(.professional-step-copy p:nth-child(n+3), .step > span:nth-of-type(n+2), .course-step-details, .medical-course-step-details, .medical-step-details) { grid-column: 3; }
+  body .mobile-process-list :is(.course-step-details, .medical-course-step-details, .medical-step-details) { min-width: 0; width: auto; margin: 0; padding-left: 16px; font-size: 15px; line-height: 24px; text-align: left; }
+  body .mobile-process-list .step :is(.course-step-details, .medical-course-step-details, .medical-step-details) li { font-weight: 400; }
+  body .mobile-process-list br { display: none; }
+
+  /* The e-learning wrapper already owns the border and includes a footnote. */
+  body.elearning-overview .elearning-steps-card { padding: 24px; }
+  body.elearning-overview .mobile-process-list.elearning-steps { padding: 0; border: 0; border-radius: 0; }
+
+  /* Exact 24px exports for the four Figma steps; desktop originals are kept. */
+  body .mobile-process-list img[src$='/process-consult.svg'] { content: url('../images/information/advance-directive/advance-consult-1706.svg'); }
+  body .mobile-process-list img[src$='/process-write.svg'] { content: url('../images/information/advance-directive/advance-write-1706.svg'); }
+  body .mobile-process-list img[src$='/process-register.svg'] { content: url('../images/information/advance-directive/advance-register-1706.svg'); }
+  body .mobile-process-list img[src$='/process-search.svg'] { content: url('../images/information/advance-directive/advance-search-1706.svg'); }
+}

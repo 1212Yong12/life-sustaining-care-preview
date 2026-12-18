@@ -1,0 +1,155 @@
+/* Figma LNB menu component: 1depth, 2depth and 3depth spacing. */
+.lnb {
+  padding: 30px 16px;
+  border-right: 1px solid #d8d8d8;
+}
+
+/* Shared title spacing for management-page sidebars. */
+.lnb > h1 {
+  width: 192px;
+  margin: 0 auto 16px;
+  padding: 0 0 10px;
+  border-bottom: 1px solid #2d2d2d;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#lnb-menu > .lnb-menu-list {
+  width: 208px;
+  gap: 0;
+}
+
+#lnb-menu > .lnb-menu-list > li {
+  width: 100%;
+}
+
+#lnb-menu > .lnb-menu-list > li > a,
+#lnb-menu > .lnb-menu-list > .lnb-static {
+  display: flex;
+  width: 100%;
+  min-height: 43px;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  padding: 10px 8px;
+  border-radius: 6px;
+  color: #2d2d2d;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+#lnb-menu > .lnb-menu-list > li > a.is-active,
+#lnb-menu > .lnb-menu-list > li > a.is-parent-active {
+  background: #f0f0f0;
+}
+
+#lnb-menu > .lnb-menu-list > li > a::before,
+#lnb-menu > .lnb-menu-list > .lnb-static::before {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  background: url("../images/admin/lnb/folder_close.svg") center / 16px 14px no-repeat;
+  content: "";
+  speak: never;
+}
+
+#lnb-menu > .lnb-menu-list > li > a.is-active::before,
+#lnb-menu > .lnb-menu-list > li > a.is-parent-active::before,
+#lnb-menu > .lnb-menu-list > li > a[aria-expanded="true"]::before {
+  background-image: url("../images/admin/lnb/folder_open.svg");
+}
+
+#lnb-menu .lnb-arrow {
+  width: 16px;
+  height: 16px;
+  margin-left: auto;
+  flex: 0 0 16px;
+}
+
+#lnb-menu .lnb-submenu {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+  padding: 10px 8px 10px 12px;
+}
+
+#lnb-menu .lnb-submenu > li > a,
+#lnb-menu .lnb-submenu > li > span {
+  display: block;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #717171;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#lnb-menu .lnb-submenu > li > a:hover,
+#lnb-menu .lnb-submenu > li > a:focus,
+#lnb-menu .lnb-submenu > li > a.is-active {
+  background: transparent;
+  color: #2d2d2d;
+  font-weight: 600;
+}
+
+#lnb-menu .lnb-submenu--three-depth {
+  gap: 12px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+#lnb-menu .lnb-submenu--three-depth > li:not(:first-child) + li {
+  margin-top: -4px;
+}
+
+#lnb-menu .lnb-subgroup,
+#lnb-menu .lnb-system-subgroup {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#lnb-menu .lnb-subgroup > strong,
+#lnb-menu .lnb-system-subgroup-title strong {
+  color: #2d2d2d;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+#lnb-menu .lnb-subgroup > div,
+#lnb-menu .lnb-system-subgroup-list {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 4px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background: #f8f8f8;
+}
+
+#lnb-menu .lnb-subgroup a,
+#lnb-menu .lnb-subgroup span,
+#lnb-menu .lnb-system-subgroup-list span {
+  padding: 0;
+  background: transparent;
+  color: #717171;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#lnb-menu .lnb-system-leaf {
+  color: #717171;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}

@@ -1,0 +1,212 @@
+/* Figma 431:1986 — 배경 및 목적. 공통 셸을 유지한 페이지 전용 스타일. */
+.system-background-page .info-subpage-shell {
+  min-height: 0;
+}
+
+.system-background-page .info-page-title {
+  letter-spacing: 1px;
+}
+
+.system-background-page .system-background-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 360px;
+  margin-bottom: 40px;
+  padding: 43px 48px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e6f5f4;
+}
+
+.system-background-page .system-background-hero__photo {
+  /* Exact Figma mask bytes, embedded so the extracted file:// package needs no CORS request. */
+  --hero-photo-mask: url("data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjUyMCIgaGVpZ2h0PSIzNjAiIHZpZXdCb3g9IjAgMCA1MjAgMzYwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCBpZD0iUmVjdGFuZ2xlIDE5NzM3IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjM2MCIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzBfNCkiLz4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQwX2xpbmVhcl8wXzQiIHgxPSIyODguNSIgeTE9IjE4MCIgeDI9IjYzIiB5Mj0iMTgwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CjxzdG9wIHN0b3AtY29sb3I9IiNFRUY1RjQiLz4KPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSJ3aGl0ZSIgc3RvcC1vcGFjaXR5PSIwIi8+CjwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KPC9zdmc+Cg==");
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 520px;
+  height: 360px;
+  overflow: hidden;
+  -webkit-mask: var(--hero-photo-mask) center / 100% 100% no-repeat;
+  mask: var(--hero-photo-mask) center / 100% 100% no-repeat;
+  mask-mode: alpha;
+  pointer-events: none;
+}
+
+.system-background-page .system-background-hero__photo img {
+  position: absolute;
+  top: -96px;
+  left: -740px;
+  display: block;
+  width: 1289.118px;
+  max-width: none;
+  height: 552.383px;
+  object-fit: cover;
+}
+
+.system-background-page .system-background-hero__text {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 441px;
+  max-width: 100%;
+}
+
+.system-background-page .system-background-hero h2 {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  color: #1d1d1d;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  word-break: keep-all;
+}
+
+.system-background-page .system-background-hero h2 em {
+  color: var(--info-primary);
+  font-style: normal;
+}
+
+.system-background-page .system-background-hero p,
+.system-background-page .system-background-meaning__copy {
+  margin: 0;
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+.system-background-page .system-background-meaning {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.system-background-page .system-background-meaning h2 {
+  margin: 0;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+}
+
+.system-background-page .system-background-meaning__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.system-background-page .system-background-meaning p {
+  margin: 0;
+}
+
+.system-background-page .system-background-meaning__conclusion {
+  color: #2d2d2d;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1001px) and (max-width: 1199px) {
+  .system-background-page .system-background-hero {
+    padding-inline: 32px;
+  }
+
+  .system-background-page .system-background-hero__photo {
+    opacity: .2;
+  }
+}
+
+@media (width < 760px) {
+  .system-background-page .system-background-hero {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0;
+  }
+
+  .system-background-page .system-background-hero__text {
+    width: 100%;
+    padding: 32px 24px;
+  }
+
+  .system-background-page .system-background-hero h2 {
+    width: 100%;
+    font-size: 32px;
+    letter-spacing: 0;
+  }
+
+  .system-background-page .system-background-hero__photo {
+    position: relative;
+    order: 1;
+    width: 100%;
+    height: 240px;
+    -webkit-mask: none;
+    mask: none;
+  }
+
+  .system-background-page .system-background-hero__photo img {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-position: 85% center;
+  }
+
+  .system-background-page .system-background-hero p br,
+  .system-background-page .system-background-meaning br {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .system-background-page .system-background-hero h2 {
+    font-size: 28px;
+  }
+}
+
+/* Figma 522:5794 — tablet content. The header/footer and page shell are shared. */
+@media (min-width: 760px) and (width < 1024px) {
+  .system-background-page .system-background-hero {
+    flex-direction: row;
+    align-items: center;
+    min-height: 360px;
+    margin-bottom: 48px;
+    padding: 43px 48px;
+  }
+  .system-background-page .system-background-hero__text { width: 441px; padding: 0; }
+  .system-background-page .system-background-hero h2 { width: 100%; font-size: 40px; letter-spacing: 1px; }
+  .system-background-page .system-background-hero p,
+  .system-background-page .system-background-meaning__copy { line-height: 26px; }
+  .system-background-page .system-background-meaning h2 { line-height: 38px; }
+  .system-background-page .system-background-meaning__conclusion { line-height: 29px; }
+  .system-background-page .system-background-hero__photo {
+    position: absolute;
+    top: 0;
+    left: calc(100% - 362px);
+    right: auto;
+    width: 520px;
+    height: 360px;
+    opacity: 1;
+    -webkit-mask: var(--hero-photo-mask) center / 100% 100% no-repeat;
+    mask: var(--hero-photo-mask) center / 100% 100% no-repeat;
+  }
+  .system-background-page .system-background-hero__photo img {
+    top: -96px;
+    left: -740px;
+    width: 1289.118px;
+    height: 552.383px;
+    object-position: center;
+  }
+  .system-background-page .system-background-hero p br,
+  .system-background-page .system-background-meaning br { display: initial; }
+}

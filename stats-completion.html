@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>등록기관 전체 교육수료 현황 · 국립연명의료관리기관 교육포털</title>
+    <link rel="stylesheet" href="assets/css/admin-common.css">
+    <link rel="stylesheet" href="assets/css/semantic-navigation.css">
+    <link rel="stylesheet" href="assets/css/forms.css?v=20260916-breakpoints1">
+    <link rel="stylesheet" href="assets/css/buttons.css">
+    <link rel="stylesheet" href="assets/css/modal.css">
+    <link rel="stylesheet" href="assets/css/profile-menu.css">
+    <link rel="stylesheet" href="assets/css/lnb-menu.css?v=20260908-lnb-spacing1">
+    <link rel="stylesheet" href="assets/css/admin-table-guide.css?v=20260918-tables1">
+  </head>
+  <body data-static-page="stats-completion" class="admin-table-layout">
+    <a class="skip-link" href="#common-main">본문 바로가기</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/admin/logo-symbol.svg" alt="">
+          <span>국립연명의료관리기관<br>교육포털</span>
+        </a>
+        <button class="mobile-menu" type="button" aria-controls="common-lnb" aria-expanded="false">통계관리 메뉴</button>
+        <nav class="primary-nav" aria-label="주요 메뉴">
+          <ul class="primary-nav__list">
+            <li>
+              <a data-section="common" href="notice.html" class="">공통</a>
+            </li>
+            <li>
+              <a data-section="elearn" href="elearn-schedule.html" class="">이러닝</a>
+            </li>
+            <li>
+              <a data-section="offline" href="#">오프라인교육</a>
+            </li>
+            <li>
+              <a data-section="ontact" href="#">온택트교육</a>
+            </li>
+            <li>
+              <a data-section="stats" href="stats-history.html" class="is-active">통계관리</a>
+            </li>
+            <li>
+              <a data-section="system" href="system-code.html">시스템관리</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="profile" type="button" aria-label="사용자 메뉴 열기" aria-controls="profile-menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <img src="assets/images/admin/TOP_drop_down.svg" alt="">
+          </button>
+          <div id="profile-menu" class="profile-menu" role="menu" aria-label="사용자 메뉴" hidden="hidden">
+            <a class="profile-menu__item" href="#" role="menuitem">
+              <img src="assets/images/admin/common/profile-user.svg" alt="">
+              <span>관리자</span>
+            </a>
+            <button class="profile-menu__item" type="button" role="menuitem">
+              <img src="assets/images/admin/common/profile-logout.svg" alt="">
+              <span>로그아웃</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="common-layout">
+      <aside id="common-lnb" class="lnb" aria-label="통계관리 메뉴">
+        <h1 id="lnb-title">통계관리</h1>
+        <nav id="lnb-menu">
+          <ul class="lnb-menu-list">
+            <li class="lnb-group">
+              <a href="stats-history.html" data-key="stats-history" class="" aria-expanded="false">
+                <span>교육이력</span>
+                <img class="lnb-arrow" src="assets/images/admin/lnb/down.svg" alt="">
+              </a>
+            </li>
+            <li class="lnb-group">
+              <a href="stats-completion.html" data-key="stats-completion" class="is-parent-active" aria-expanded="true">
+                <span>등록기관통계</span>
+                <img class="lnb-arrow" src="assets/images/admin/lnb/up.svg" alt="">
+              </a>
+              <ul class="lnb-submenu lnb-submenu--stats">
+                <li>
+                  <span>전체통계검색</span>
+                </li>
+                <li>
+                  <a href="stats-completion.html" data-key="stats-completion" class="is-active">등록기관 교육 전체 수료 현황</a>
+                </li>
+                <li>
+                  <span>교육 과정별 교육 수료 현황</span>
+                </li>
+                <li>
+                  <span>활동 중인 상담자 교육 수료 현황</span>
+                </li>
+              </ul>
+            </li>
+            <li class="lnb-static">
+              <span>의료기관통계</span>
+            </li>
+            <li class="lnb-static">
+              <span>만족도통계</span>
+            </li>
+            <li class="lnb-static">
+              <span>홈페이지접속통계</span>
+            </li>
+            <li class="lnb-static">
+              <span>접속로그</span>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <main id="common-main" class="common-main">
+        <div id="admin-page" data-page="stats-completion">
+          <header class="page-title">
+            <h2 id="page-heading">등록기관 전체 교육수료 현황</h2>
+          </header>
+          <div class="completion-page">
+            <section class="completion-section">
+              <div class="stats-table-toolbar">
+                <select class="krds-select krds-control--small" aria-label="조회 연도">
+                  <option>2025</option>
+                  <option>2024</option>
+                  <option>2023</option>
+                </select>
+                <button class="outline-button" type="button">조회</button>
+                <button class="outline-button" type="button">엑셀다운</button>
+              </div>
+              <div class="admin-table-wrap">
+                <table class="admin-table completion-table completion-table--overall">
+                  <colgroup>
+                    <col style="width:10%">
+                    <col style="width:4.5%"><col style="width:5.5%"><col style="width:8%">
+                    <col style="width:4.5%"><col style="width:5.5%"><col style="width:8%">
+                    <col style="width:4.5%"><col style="width:5.5%"><col style="width:8%">
+                    <col style="width:4.5%"><col style="width:5.5%"><col style="width:8%">
+                    <col style="width:4.5%"><col style="width:5.5%"><col style="width:8%">
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th rowspan="2">등록기관 유형</th>
+                      <th colspan="3">2021</th>
+                      <th colspan="3">2022</th>
+                      <th colspan="3">2023</th>
+                      <th colspan="3">2024</th>
+                      <th colspan="3">2025</th>
+                    </tr>
+                    <tr>
+                      <th>기관 수</th>
+                      <th>수료자 수</th>
+                      <th>평균수료 인원</th>
+                      <th>기관 수</th>
+                      <th>수료자 수</th>
+                      <th>평균수료 인원</th>
+                      <th>기관 수</th>
+                      <th>수료자 수</th>
+                      <th>평균수료 인원</th>
+                      <th>기관 수</th>
+                      <th>수료자 수</th>
+                      <th>평균수료 인원</th>
+                      <th>기관 수</th>
+                      <th>수료자 수</th>
+                      <th>평균수료 인원</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">공공기관</td>
+                      <td class="table-align-right" data-label="2021 · 기관 수">3</td>
+                      <td class="table-align-right" data-label="2021 · 수료자 수">973</td>
+                      <td class="table-align-right" data-label="2021 · 평균수료 인원">324.33</td>
+                      <td class="table-align-right" data-label="2022 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2023 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2024 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2025 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 평균수료 인원">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">비영리법인 또는 단체</td>
+                      <td class="table-align-right" data-label="2021 · 기관 수">30</td>
+                      <td class="table-align-right" data-label="2021 · 수료자 수">535</td>
+                      <td class="table-align-right" data-label="2021 · 평균수료 인원">17.83</td>
+                      <td class="table-align-right" data-label="2022 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2023 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2024 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2025 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 평균수료 인원">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">의료기관</td>
+                      <td class="table-align-right" data-label="2021 · 기관 수">75</td>
+                      <td class="table-align-right" data-label="2021 · 수료자 수">300</td>
+                      <td class="table-align-right" data-label="2021 · 평균수료 인원">4</td>
+                      <td class="table-align-right" data-label="2022 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2023 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2024 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2025 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 평균수료 인원">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">지역보건의료기관</td>
+                      <td class="table-align-right" data-label="2021 · 기관 수">98</td>
+                      <td class="table-align-right" data-label="2021 · 수료자 수">483</td>
+                      <td class="table-align-right" data-label="2021 · 평균수료 인원">4.93</td>
+                      <td class="table-align-right" data-label="2022 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2023 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2024 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2025 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 평균수료 인원">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">노인복지관</td>
+                      <td class="table-align-right" data-label="2021 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2021 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2021 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2022 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2023 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2024 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2025 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 평균수료 인원">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">합계</td>
+                      <td class="table-align-right" data-label="2021 · 기관 수">206</td>
+                      <td class="table-align-right" data-label="2021 · 수료자 수">2291</td>
+                      <td class="table-align-right" data-label="2021 · 평균수료 인원">11.12</td>
+                      <td class="table-align-right" data-label="2022 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2022 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2023 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2023 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2024 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2024 · 평균수료 인원">-</td>
+                      <td class="table-align-right" data-label="2025 · 기관 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 수료자 수">-</td>
+                      <td class="table-align-right" data-label="2025 · 평균수료 인원">-</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="completion-visual completion-visual--overall" role="img" aria-label="기관 수|수료자 수 연도별 수료 현황 차트">
+                <div class="completion-legend">
+                  <span>
+                    <i class="legend-dot legend-dot--1"></i>기관 수</span>
+                  <span>
+                    <i class="legend-dot legend-dot--2"></i>수료자 수</span>
+                </div>
+                <div class="completion-axis">
+                  <span>2021</span>
+                  <span>2022</span>
+                  <span>2023</span>
+                  <span>2024</span>
+                  <span>2025</span>
+                </div>
+                <div class="completion-bars">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+                <div class="completion-line">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+            </section>
+            <section class="completion-section">
+              <h3>등록기관 유형별 교육 수료 현황</h3>
+              <div class="stats-table-toolbar">
+                <select class="krds-select krds-control--small" aria-label="조회 연도">
+                  <option>2025</option>
+                  <option>2024</option>
+                  <option>2023</option>
+                </select>
+                <button class="outline-button" type="button">조회</button>
+                <button class="outline-button" type="button">엑셀다운</button>
+              </div>
+              <div class="admin-table-wrap">
+                <table class="admin-table completion-table completion-table--year">
+                  <colgroup>
+                    <col style="width:23.140496%">
+                    <col span="5" style="width:12.396694%">
+                    <col style="width:14.876033%">
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th rowspan="2">등록기관 유형</th>
+                      <th colspan="5">연도</th>
+                      <th rowspan="2">합계</th>
+                    </tr>
+                    <tr>
+                      <th>2021</th>
+                      <th>2022</th>
+                      <th>2023</th>
+                      <th>2024</th>
+                      <th>2025</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">공공기관</td>
+                      <td class="table-align-right" data-label="연도 · 2021">973</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">973 (42.47 %)</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">비영리법인 또는 단체</td>
+                      <td class="table-align-right" data-label="연도 · 2021">535</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">535 (23.35 %)</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">의료기관</td>
+                      <td class="table-align-right" data-label="연도 · 2021">300</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">300 (13.09 %)</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">지역보건의료기관</td>
+                      <td class="table-align-right" data-label="연도 · 2021">483</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">483 (21.08 %)</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">노인복지관</td>
+                      <td class="table-align-right" data-label="연도 · 2021">-</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="등록기관 유형">합계</td>
+                      <td class="table-align-right" data-label="연도 · 2021">2291</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">2291</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="completion-visual completion-visual--institution" role="img" aria-label="공공기관|비영리법인|의료기관|지역보건의료기관|노인복지관 연도별 수료 현황 차트">
+                <div class="completion-legend">
+                  <span>
+                    <i class="legend-dot legend-dot--1"></i>공공기관</span>
+                  <span>
+                    <i class="legend-dot legend-dot--2"></i>비영리법인</span>
+                  <span>
+                    <i class="legend-dot legend-dot--3"></i>의료기관</span>
+                  <span>
+                    <i class="legend-dot legend-dot--4"></i>지역보건의료기관</span>
+                  <span>
+                    <i class="legend-dot legend-dot--5"></i>노인복지관</span>
+                </div>
+                <div class="completion-axis">
+                  <span>2021</span>
+                  <span>2022</span>
+                  <span>2023</span>
+                  <span>2024</span>
+                  <span>2025</span>
+                </div>
+                <div class="completion-bars">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+                <div class="completion-line">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+            </section>
+            <section class="completion-section">
+              <h3>교육과정별 교육 수료 현황</h3>
+              <div class="stats-table-toolbar">
+                <select class="krds-select krds-control--small" aria-label="조회 연도">
+                  <option>2025</option>
+                  <option>2024</option>
+                  <option>2023</option>
+                </select>
+                <button class="outline-button" type="button">조회</button>
+                <button class="outline-button" type="button">엑셀다운</button>
+              </div>
+              <div class="admin-table-wrap">
+                <table class="admin-table completion-table completion-table--year">
+                  <colgroup>
+                    <col style="width:23.140496%">
+                    <col span="5" style="width:12.396694%">
+                    <col style="width:14.876033%">
+                  </colgroup>
+                  <thead>
+                    <tr>
+                      <th rowspan="2">교육과정 유형</th>
+                      <th colspan="5">연도</th>
+                      <th rowspan="2">합계</th>
+                    </tr>
+                    <tr>
+                      <th>2021</th>
+                      <th>2022</th>
+                      <th>2023</th>
+                      <th>2024</th>
+                      <th>2025</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="table-align-left" data-label="교육과정 유형">기본교육-정규</td>
+                      <td class="table-align-right" data-label="연도 · 2021">1731</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">1731</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="교육과정 유형">보수교육</td>
+                      <td class="table-align-right" data-label="연도 · 2021">-</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">-</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="교육과정 유형">심화교육</td>
+                      <td class="table-align-right" data-label="연도 · 2021">560</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">560</td>
+                    </tr>
+                    <tr>
+                      <td class="table-align-left" data-label="교육과정 유형">합계</td>
+                      <td class="table-align-right" data-label="연도 · 2021">2291</td>
+                      <td class="table-align-right" data-label="연도 · 2022">-</td>
+                      <td class="table-align-right" data-label="연도 · 2023">-</td>
+                      <td class="table-align-right" data-label="연도 · 2024">-</td>
+                      <td class="table-align-right" data-label="연도 · 2025">-</td>
+                      <td class="table-align-right" data-label="합계">2291</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="completion-visual completion-visual--course" role="img" aria-label="기본교육-정규|보수교육|심화교육 연도별 수료 현황 차트">
+                <div class="completion-legend">
+                  <span>
+                    <i class="legend-dot legend-dot--1"></i>기본교육-정규</span>
+                  <span>
+                    <i class="legend-dot legend-dot--2"></i>보수교육</span>
+                  <span>
+                    <i class="legend-dot legend-dot--3"></i>심화교육</span>
+                </div>
+                <div class="completion-axis">
+                  <span>2021</span>
+                  <span>2022</span>
+                  <span>2023</span>
+                  <span>2024</span>
+                  <span>2025</span>
+                </div>
+                <div class="completion-bars">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+                <div class="completion-line">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+    <section id="notice-detail-modal" class="nlmp-modal" role="dialog" aria-modal="true" aria-labelledby="notice-detail-title" hidden="">
+      <div class="nlmp-modal__backdrop" data-modal-close=""></div>
+      <div class="nlmp-modal__dialog nlmp-modal__dialog--large">
+        <header class="nlmp-modal__header">
+          <h2 id="notice-detail-title" class="nlmp-modal__title">공지사항관리</h2>
+          <button class="nlmp-modal__close" type="button" data-modal-close="" aria-label="닫기">
+            <img src="assets/images/admin/modal/close.svg" alt="">
+          </button>
+        </header>
+        <div class="nlmp-modal__body">
+          <div class="nlmp-modal__form-grid">
+            <div class="nlmp-modal__field">
+              <span class="nlmp-modal__label">상단노출</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticePinned">YES</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticePinned" checked>NO</label>
+              </span>
+            </div>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">구분</span>
+              <span class="nlmp-modal__control">
+                <select class="nlmp-modal__select">
+                  <option>일반</option>
+                  <option>교육</option>
+                  <option>공지</option>
+                </select>
+              </span>
+            </label>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">제목</span>
+              <span class="nlmp-modal__control">
+                <input class="nlmp-modal__input" value="2026년 6월 25일 의료기관 종사자 대상 교육 페이지 링크 및 유의사항 안내">
+              </span>
+            </label>
+            <div class="nlmp-modal__field notice-modal__editor-field">
+              <span class="nlmp-modal__label">내용</span>
+              <span class="nlmp-modal__control">
+                <span class="nlmp-modal__editor">
+                  <span class="nlmp-modal__editor-toolbar" aria-hidden="true">
+                    <i>↗</i>
+                    <i>
+                      <b>B</b>
+                    </i>
+                    <i>
+                      <em>I</em>
+                    </i>
+                    <i>
+                      <u>U</u>
+                    </i>
+                    <i>Helvetica</i>
+                    <i>12</i>
+                    <i>▦</i>
+                    <i>☷</i>
+                    <i>▣</i>
+                    <i>⌁</i>
+                  </span>
+                  <span class="nlmp-modal__editor-area" contenteditable="true" aria-label="공지사항 내용">2026년 6월 25일 의료기관 종사자 대상 교육 페이지 링크 및 유의사항 안내<br>
+                    <br>교육 참여 전 링크와 유의사항을 반드시 확인해 주세요.</span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <section class="notice-modal__attachment" aria-label="첨부파일">
+            <div class="notice-modal__attachment-bar">
+              <p>* 첨부파일 용량은 10MB 이하 3개로 제한합니다.</p>
+              <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button">파일 첨부</button>
+            </div>
+            <table class="notice-modal__file-table">
+              <thead>
+                <tr>
+                  <th>파일명</th>
+                  <th>사이즈</th>
+                  <th>삭제</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="table-align-left" data-label="파일명">교육페이지_링크_안내.xlsx</td>
+                  <td class="table-align-right" data-label="사이즈">9KB</td>
+                  <td class="table-align-center" data-label="삭제">
+                    <button class="nlmp-modal__button" type="button">삭제</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <footer class="nlmp-modal__footer">
+          <button class="nlmp-modal__button nlmp-modal__button--primary" type="button">수정</button>
+          <button class="nlmp-modal__button nlmp-modal__button--danger" type="button">삭제</button>
+          <button class="nlmp-modal__button" type="button" data-modal-close="">닫기</button>
+        </footer>
+      </div>
+    </section>
+    <section id="notice-create-modal" class="nlmp-modal" role="dialog" aria-modal="true" aria-labelledby="notice-create-title" hidden="">
+      <div class="nlmp-modal__backdrop" data-modal-close=""></div>
+      <div class="nlmp-modal__dialog nlmp-modal__dialog--large">
+        <header class="nlmp-modal__header">
+          <h2 id="notice-create-title" class="nlmp-modal__title">공지사항관리</h2>
+          <button class="nlmp-modal__close" type="button" data-modal-close="" aria-label="닫기">
+            <img src="assets/images/admin/modal/close.svg" alt="">
+          </button>
+        </header>
+        <div class="nlmp-modal__body">
+          <div class="nlmp-modal__form-grid">
+            <div class="nlmp-modal__field">
+              <span class="nlmp-modal__label">상단노출</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticeCreatePinned" value="yes">YES</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticeCreatePinned" value="no" checked>NO</label>
+              </span>
+            </div>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">구분</span>
+              <span class="nlmp-modal__control">
+                <select class="nlmp-modal__select" id="notice-create-category" autofocus="">
+                  <option value="">선택</option>
+                  <option>일반</option>
+                  <option>교육</option>
+                  <option>공지</option>
+                </select>
+              </span>
+            </label>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">제목</span>
+              <span class="nlmp-modal__control">
+                <input class="nlmp-modal__input" id="notice-create-subject" maxlength="200" aria-label="공지사항 제목">
+              </span>
+            </label>
+            <div class="nlmp-modal__field notice-modal__editor-field">
+              <span class="nlmp-modal__label">내용</span>
+              <span class="nlmp-modal__control">
+                <span class="nlmp-modal__editor">
+                  <span class="nlmp-modal__editor-toolbar" aria-hidden="true">
+                    <i>↗</i>
+                    <i>
+                      <b>B</b>
+                    </i>
+                    <i>
+                      <em>I</em>
+                    </i>
+                    <i>
+                      <u>U</u>
+                    </i>
+                    <i>Helvetica</i>
+                    <i>12</i>
+                    <i>▦</i>
+                    <i>☷</i>
+                    <i>▣</i>
+                    <i>⌁</i>
+                  </span>
+                  <span class="nlmp-modal__editor-area" id="notice-create-content" contenteditable="true" role="textbox" aria-multiline="true" aria-label="공지사항 내용"></span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <section class="notice-modal__attachment" aria-label="첨부파일">
+            <div class="notice-modal__attachment-bar">
+              <p>* 첨부파일 용량은 10MB 이하 3개로 제한합니다.</p>
+              <input id="notice-create-file" class="notice-modal__file-input" type="file" multiple>
+              <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button" data-file-picker="notice-create-file">파일 첨부</button>
+            </div>
+            <table class="notice-modal__file-table">
+              <thead>
+                <tr>
+                  <th>파일명</th>
+                  <th>사이즈</th>
+                  <th>삭제</th>
+                </tr>
+              </thead>
+              <tbody id="notice-create-files">
+                <tr class="notice-modal__empty">
+                  <td colspan="3" class="table-align-center" data-label="">첨부된 파일이 없습니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <footer class="nlmp-modal__footer">
+          <button class="nlmp-modal__button nlmp-modal__button--primary" type="button" data-notice-create-save="">저장</button>
+          <button class="nlmp-modal__button" type="button" data-modal-close="">닫기</button>
+        </footer>
+      </div>
+    </section>
+    <section id="popup-form-modal" class="nlmp-modal" role="dialog" aria-modal="true" aria-labelledby="popup-form-title" data-popup-mode="create" hidden="">
+      <div class="nlmp-modal__backdrop" data-modal-close=""></div>
+      <div class="nlmp-modal__dialog nlmp-modal__dialog--large popup-modal__dialog">
+        <header class="nlmp-modal__header">
+          <h2 id="popup-form-title" class="nlmp-modal__title">팝업관리</h2>
+          <button class="nlmp-modal__close" type="button" data-modal-close="" aria-label="닫기">
+            <img src="assets/images/admin/modal/close.svg" alt="">
+          </button>
+        </header>
+        <div class="nlmp-modal__body">
+          <div class="popup-modal__preview-bar">
+            <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button" data-popup-preview="">미리보기</button>
+          </div>
+          <div class="nlmp-modal__form-grid popup-modal__form-grid">
+            <label class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*제목</span>
+              <span class="nlmp-modal__control">
+                <input class="nlmp-modal__input" id="popup-form-subject" maxlength="200" placeholder="팝업제목" autofocus="">
+              </span>
+            </label>
+            <div class="nlmp-modal__field popup-modal__editor-field">
+              <span class="nlmp-modal__label">*팝업이미지 등록</span>
+              <span class="nlmp-modal__control popup-modal__editor-control">
+                <span class="nlmp-modal__editor">
+                  <span class="nlmp-modal__editor-toolbar" aria-hidden="true">
+                    <i>↗</i>
+                    <i>
+                      <b>B</b>
+                    </i>
+                    <i>
+                      <em>I</em>
+                    </i>
+                    <i>
+                      <u>U</u>
+                    </i>
+                    <i>Helvetica</i>
+                    <i>12</i>
+                    <i>▦</i>
+                    <i>☷</i>
+                    <i>▣</i>
+                    <i>⌁</i>
+                  </span>
+                  <span class="nlmp-modal__editor-area" id="popup-form-content" contenteditable="true" role="textbox" aria-multiline="true" aria-label="팝업 이미지 내용"></span>
+                </span>
+                <small>*입력 가능한 글자수는 한글1,000자 입니다.</small>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*사이즈</span>
+              <span class="nlmp-modal__control popup-modal__pair">
+                <label>
+                  <b>*가로</b>
+                  <input class="nlmp-modal__input" id="popup-form-width" inputmode="numeric" value="300">
+                </label>
+                <label>
+                  <b>*세로</b>
+                  <input class="nlmp-modal__input" id="popup-form-height" inputmode="numeric" value="400">
+                </label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*노출위치</span>
+              <span class="nlmp-modal__control popup-modal__pair">
+                <label>
+                  <b>*상하</b>
+                  <input class="nlmp-modal__input" id="popup-form-top" inputmode="numeric" placeholder="상하">
+                </label>
+                <label>
+                  <b>*좌우</b>
+                  <input class="nlmp-modal__input" id="popup-form-left" inputmode="numeric" placeholder="좌우">
+                </label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*게시기간</span>
+              <span class="nlmp-modal__control popup-modal__period">
+                <label class="popup-modal__period-group">
+                  <b>*시작</b>
+                  <span class="popup-modal__date-control">
+                    <input class="nlmp-modal__input" id="popup-form-start" placeholder="YY.MM.DD">
+                    <button type="button" aria-label="게시 시작일 달력 열기">
+                      <img src="assets/images/admin/date/calendar.svg" alt="">
+                    </button>
+                  </span>
+                </label>
+                <i>/</i>
+                <label class="popup-modal__period-group">
+                  <b>*종료</b>
+                  <span class="popup-modal__date-control">
+                    <input class="nlmp-modal__input" id="popup-form-end" placeholder="YY.MM.DD">
+                    <button type="button" aria-label="게시 종료일 달력 열기">
+                      <img src="assets/images/admin/date/calendar.svg" alt="">
+                    </button>
+                  </span>
+                </label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*표출방법</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio popup-modal__radio-control">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupDisplay" value="normal" checked>일반팝업</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupDisplay" value="top">상단팝업</label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*템플릿</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio popup-modal__radio-control">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupTemplate" value="a" checked>A형</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupTemplate" value="b">B형</label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*사용유무</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio popup-modal__radio-control">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupUse" value="use" checked>사용</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupUse" value="unused">미사용</label>
+              </span>
+            </div>
+          </div>
+          <section class="notice-modal__attachment popup-modal__attachment" aria-label="첨부파일">
+            <div class="notice-modal__attachment-bar">
+              <p>* 첨부파일 용량은 50MB 이하 3개로 제한합니다.</p>
+              <input id="popup-form-file" class="notice-modal__file-input" type="file" multiple>
+              <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button" data-file-picker="popup-form-file">파일 첨부</button>
+            </div>
+            <table class="notice-modal__file-table">
+              <thead>
+                <tr>
+                  <th>파일명</th>
+                  <th>사이즈</th>
+                  <th>삭제</th>
+                </tr>
+              </thead>
+              <tbody id="popup-form-files">
+                <tr class="notice-modal__empty">
+                  <td colspan="3" class="table-align-center" data-label="">첨부된 파일이 없습니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <footer class="nlmp-modal__footer">
+          <button class="nlmp-modal__button nlmp-modal__button--primary" type="button" data-popup-submit="">저장</button>
+          <button class="nlmp-modal__button nlmp-modal__button--danger" type="button" data-popup-delete="" hidden="">삭제</button>
+          <button class="nlmp-modal__button" type="button" data-modal-close="">닫기</button>
+        </footer>
+      </div>
+    </section>
+    <script src="assets/js/ui.js?v=20260910-gnb-restore1" defer></script>
+  </body>
+</html>

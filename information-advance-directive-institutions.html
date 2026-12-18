@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="사전연명의료의향서를 작성할 수 있는 등록기관을 찾습니다.">
+  <title>작성 가능 기관 | 사전연명의료의향서</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/portal-footer.css?v=20260917-footer-pc2">
+  <link rel="stylesheet" href="assets/css/information-common.css?v=20260917-lnb1">
+  <link rel="stylesheet" href="assets/css/information-gnb-state.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-all-menu-mobile.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-components.css?v=20260830-table-guide2">
+  <link rel="stylesheet" href="assets/css/information-documents.css?v=20260917-spacing2">
+  <link rel="stylesheet" href="assets/css/information-advance-directive-institutions.css?v=20260917-detail1">
+  <link rel="stylesheet" href="assets/css/information-institution-search.css?v=20260917-actions1">
+  <link rel="stylesheet" href="assets/css/portal-mobile.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+  <link rel="stylesheet" href="assets/css/portal-tablet.css?v=20260916-tabs1">
+  <link rel="stylesheet" href="assets/css/information-content-spacing.css?v=20260917-spacing1">
+  <link rel="stylesheet" href="assets/css/information-institution-search-mobile.css?v=20260928-1178">
+  <link rel="stylesheet" href="assets/css/information-institution-results-mobile.css?v=20260928-plan-board">
+  <link rel="stylesheet" href="assets/css/information-board-pagination-mobile.css?v=20260928-6863">
+</head>
+<body data-portal-table-policy class="information-page advance-institutions-page" data-info-gnb="advance" data-info-lnb="advance" data-info-page="information-advance-directive-institutions.html">
+  <div data-info-header></div>
+  <main id="main-content" class="info-subpage-shell">
+    <aside class="info-lnb" data-info-lnb></aside>
+    <article class="info-content document-page">
+      <nav class="info-breadcrumb" aria-label="현재 위치">
+        <a href="information-portal.html"><img src="assets/images/common/icon-home.svg" alt="" width="16" height="16">홈</a>
+        <span>사전연명의료의향서</span>
+        <span aria-current="page">작성 가능 기관</span>
+      </nav>
+      <h1 class="info-page-title">작성 가능 기관</h1>
+      <h2 class="institution-heading">등록기관 찾기</h2>
+      <p class="institution-description">전국에 있는 사전연명의료의향서 작성 가능 기관을 찾아보세요.</p>
+      <p id="institution-example-notice" class="sr-only">이 화면의 기관, 운영시간, 거리, 검색 건수와 페이지 번호는 Figma 디자인의 퍼블리싱 예시입니다. 실제 기관 정보와 지도·검색 API는 연결되어 있지 않습니다.</p>
+      <form class="institution-search" action="information-advance-directive-institutions.html" role="search" aria-label="등록기관 검색" aria-describedby="institution-example-notice">
+        <div class="institution-search__grid">
+          <div class="institution-field">
+            <label for="institution-area">시/도</label>
+            <select id="institution-area" name="area"><option value="">전체</option><option>서울특별시</option><option>세종특별자치시</option><option>경기도</option></select>
+          </div>
+          <div class="institution-search__district">
+            <div class="institution-field">
+              <label for="institution-district">시/군/구</label>
+              <select id="institution-district" name="district"><option value="">전체</option><option>광진구</option><option>부천시</option></select>
+            </div>
+            <button class="info-button institution-location" type="button"><img class="institution-location__desktop-icon" src="assets/images/common/location-map.svg" alt="" width="20" height="20"><img class="institution-location__mobile-icon" src="assets/images/common/institution-location-1178.svg" alt="" width="20" height="20">내위치보기</button>
+          </div>
+        </div>
+        <div class="institution-field institution-search__keyword">
+          <label for="institution-keyword">등록기관</label>
+          <input id="institution-keyword" type="search" name="keyword" placeholder="등록기관을 검색하세요">
+        </div>
+        <div class="institution-search__actions"><button class="info-button info-button--primary" type="submit">검색</button><button class="info-button" type="reset">초기화</button></div>
+        <p class="institution-status" id="institution-search-status" role="status" hidden></p>
+      </form>
+      <div id="institution-map" class="institution-map" role="region" aria-label="등록기관 지도 API 연결 예정 영역">
+        <span aria-hidden="true">지도API AREA</span>
+      </div>
+
+      <section class="institution-detail" aria-labelledby="institution-detail-title" aria-describedby="institution-example-notice">
+        <h2 class="institution-heading" id="institution-detail-title">희망등록기관4</h2>
+        <div class="institution-detail__columns">
+        <section class="institution-detail__card" aria-labelledby="institution-information-title">
+          <h3 id="institution-information-title">기관정보</h3>
+          <dl class="institution-detail__panel">
+            <div><dt>주소</dt><dd>세종특별자치시 도움6로 42(어진동)</dd></div>
+            <div><dt>대표전화</dt><dd>02-555-1234</dd></div>
+            <div>
+              <dt>운영방법</dt>
+              <dd class="institution-method">
+                <p>찾아가는상담, 상담예약제 운영</p>
+                <p class="institution-method__notice"><img src="assets/images/common/system-info-teal.svg" alt="" width="20" height="20"><span>찾아가는 상담, 상담예약제 운영의 경우 기관에 전화로 문의 부탁드립니다.</span></p>
+              </dd>
+            </div>
+            <div><dt>기관소개</dt><dd>희망등록기관 소개글입니다.</dd></div>
+          </dl>
+        </section>
+        <section class="institution-detail__card" aria-labelledby="institution-hours-title">
+          <h3 id="institution-hours-title">운영시간</h3>
+          <dl class="institution-detail__panel institution-hours">
+            <div><dt>월요일</dt><dd><p><span class="institution-hours__badge">운영시간</span>07:00 ~ 18:00</p><p><span class="institution-hours__badge institution-hours__badge--break">휴게시간</span>15:30 ~ 16:00</p></dd></div>
+            <div><dt>화요일</dt><dd><p><span class="institution-hours__badge">운영시간</span>07:00 ~ 18:00</p><p><span class="institution-hours__badge institution-hours__badge--break">휴게시간</span>15:30 ~ 16:00</p></dd></div>
+            <div><dt>수요일</dt><dd><p><span class="institution-hours__badge">운영시간</span>07:00 ~ 18:00</p><p><span class="institution-hours__badge institution-hours__badge--break">휴게시간</span>15:30 ~ 16:00</p></dd></div>
+            <div><dt>목요일</dt><dd><p><span class="institution-hours__badge">운영시간</span>07:00 ~ 18:00</p><p><span class="institution-hours__badge institution-hours__badge--break">휴게시간</span>15:30 ~ 16:00</p></dd></div>
+            <div><dt>금요일</dt><dd><p><span class="institution-hours__badge">운영시간</span>07:00 ~ 18:00</p><p><span class="institution-hours__badge institution-hours__badge--break">휴게시간</span>15:30 ~ 16:00</p></dd></div>
+            <div><dt>토요일</dt><dd>-</dd></div>
+          </dl>
+        </section>
+        </div>
+      </section>
+
+      <section class="institution-results" aria-labelledby="advance-result-title" aria-describedby="institution-example-notice">
+        <div class="institution-results__top"><strong id="advance-result-title">총 37건</strong></div>
+        <div class="info-table-wrap" tabindex="0" role="region" aria-label="등록기관 목록할 수 있습니다">
+          <table class="info-table" data-mobile-table="fit">
+            <caption class="sr-only">사전연명의료의향서 등록기관 검색 결과 예시</caption>
+            <colgroup><col class="institution-col-name"><col class="institution-col-address"><col class="institution-col-phone"><col class="institution-col-view"></colgroup>
+            <thead><tr><th scope="col">기관명</th><th scope="col">주소</th><th scope="col">전화번호</th><th scope="col">보기</th></tr></thead>
+            <tbody>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+            <tr>
+              <td><div class="institution-name"><span>사단법인누가참의원</span><span>0m</span></div></td>
+              <td>경기도 부천시 원미구 신흥로 79, 1,2,3,4,5층 (심곡동)</td>
+              <td>9073-3515</td>
+              <td><button class="institution-view" type="button" aria-label="사단법인누가참의원 지도 보기"><img src="assets/images/common/institution-map.svg" alt="" width="24" height="24"></button></td>
+            </tr>
+          </tbody></table>
+        </div>
+<nav data-mobile-board-pagination class="info-pagination institution-pagination" aria-label="검색 결과 페이지">
+          <button data-pagination-direction="previous" class="institution-pagination__direction" type="button" disabled><img class="institution-pagination__desktop-icon board-pagination__desktop-icon" src="assets/images/common/pagination-previous.svg" alt="" width="20" height="20"><img class="institution-pagination__mobile-icon board-pagination__mobile-icon" src="assets/images/information/system/legal-pagination-prev-3357.svg" alt="" width="20" height="20">이전</button>
+          <span class="is-current" aria-current="page">1</span>
+          <button type="button" aria-label="2페이지">2</button>
+          <button type="button" aria-label="3페이지">3</button>
+          <button type="button" aria-label="4페이지">4</button>
+          <button type="button" aria-label="5페이지">5</button>
+          <button class="institution-pagination__desktop-page board-pagination__desktop-page" type="button" aria-label="6페이지">6</button>
+          <button class="institution-pagination__desktop-page board-pagination__desktop-page" type="button" aria-label="7페이지">7</button>
+          <button class="institution-pagination__desktop-page board-pagination__desktop-page" type="button" aria-label="8페이지">8</button>
+          <span aria-hidden="true"><img class="institution-pagination__desktop-icon board-pagination__desktop-icon" src="assets/images/common/pagination-ellipsis.svg" alt="" width="24" height="24"><img class="institution-pagination__mobile-icon board-pagination__mobile-icon" src="assets/images/information/system/legal-pagination-ellipsis-3357.svg" alt="" width="24" height="24"></span>
+          <button type="button" aria-label="99페이지">99</button>
+          <button data-pagination-direction="next" class="institution-pagination__direction" type="button">다음<img class="institution-pagination__desktop-icon board-pagination__desktop-icon" src="assets/images/common/lnb-chevron-right.svg" alt="" width="20" height="20"><img class="institution-pagination__mobile-icon board-pagination__mobile-icon" src="assets/images/information/system/legal-pagination-next-3357.svg" alt="" width="20" height="20"></button>
+        </nav>
+        <p class="institution-status" id="institution-results-status" role="status" hidden></p>
+      </section>
+    </article>
+  </main>
+  <div data-info-footer></div>
+  <script src="assets/js/information-shell.js?v=20260917-menu-agency1" defer></script>
+  <script src="assets/js/information-gnb.js?v=20260913-all-menu1" defer></script>
+  <script src="assets/js/information-all-menu-mobile.js?v=20260916-device1" defer></script>
+  <script src="assets/js/information-advance-directive-institutions.js?v=20260910-advance-institutions1" defer></script>
+  <script src="assets/js/portal-footer.js?v=20260917-footer-pc2" data-portal="information" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

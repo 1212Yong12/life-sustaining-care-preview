@@ -1,0 +1,103 @@
+/* Shared portal tablet shell — Figma 522:5794 (800px).
+ * Load after page styles. Content-specific rules stay in the page stylesheet.
+ * Mobile <760px and desktop >=1024px are intentionally untouched. */
+@media (min-width: 760px) and (width < 1024px) {
+  html { scrollbar-gutter: auto; }
+  body :is(.info-header, .edu-header) { position: relative; background: #fff; color: #1e2124; --tablet-portal-accent: #006072; }
+  body .edu-header { --tablet-portal-accent: #ff8300; }
+  body :is(.info-header, .edu-header) :is(.info-container, .edu-container) { width: calc(100% - 64px); }
+  body :is(.info-header, .edu-header) .official-bar { height: 32px; background: #eef2f7; font-size: 15px; line-height: 1.5; }
+  body :is(.info-header, .edu-header) .official-bar > div { display: flex; align-items: center; gap: 8px; height: 100%; white-space: nowrap; }
+  body :is(.info-header, .edu-header) .official-bar img { width: 24px; height: 16px; flex-shrink: 0; }
+  body :is(.info-header, .edu-header) :is(.header-main, .brand-area) { height: 72px; padding: 0; border-bottom: 1px solid #cdd1d5; }
+  body :is(.info-header, .edu-header) .brand-line { display: flex; align-items: center; justify-content: space-between; height: 71px; padding: 0; gap: 16px; }
+  body :is(.info-header, .edu-header) :is(.info-brand, .edu-brand) { flex: 0 0 auto; }
+  body :is(.info-header, .edu-header) :is(.info-brand, .edu-brand) img { content: url('../images/common/portal-brand-mobile.svg'); display: block; width: 180px; height: 40px; object-fit: contain; }
+  body :is(.info-header, .edu-header) .portal-switch { position: absolute; top: 32px; right: 104px; z-index: 1; height: 71px; background: transparent; }
+  body :is(.info-header, .edu-header) .portal-switch > :is(.info-container, .edu-container) { display: flex; align-items: center; width: auto; height: 100%; margin: 0; padding: 0; gap: 0; }
+  body :is(.info-header, .edu-header) .portal-switch a { display: flex; align-items: center; justify-content: center; width: 83px; min-width: 0; height: 48px; margin: 0; padding: 0 12px; border: 1px solid #b1b8be; background: #fff; color: #464c53; font-size: 17px; font-weight: 700; line-height: 26px; white-space: nowrap; }
+  /* Hide the inactive tab's inner edge without changing tab or text geometry. */
+  body :is(.info-header, .edu-header) .portal-switch a:first-child { border-right-color: transparent; border-radius: 6px 0 0 6px; }
+  body :is(.info-header, .edu-header) .portal-switch a + a { border-left: 0; border-radius: 0 6px 6px 0; }
+  body :is(.info-header, .edu-header) .portal-switch a + a::before { display: none; }
+  body :is(.info-header, .edu-header) .portal-switch a.is-active { border-color: transparent; background: var(--tablet-portal-accent); color: #fff; }
+  body :is(.info-header, .edu-header) .header-tools { margin-left: auto; }
+  body :is(.info-header, .edu-header) .all-menu { display: grid; place-items: center; flex: 0 0 56px; width: 56px; height: 56px; margin: 0 0 0 auto; padding: 0; border: 0; background: transparent; }
+  body :is(.info-header, .edu-header) .all-menu img { content: url('../images/information/menu.svg'); width: 32px; height: 32px; }
+  body :is(.info-header, .edu-header) .all-menu span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+  body :is(.info-header, .edu-header) :is(.utility, .header-search, .info-nav, .edu-primary-nav, .info-gnb-panel, .edu-gnb-panel) { display: none; }
+  body :is(.info-header, .edu-header) :is(a, button):focus-visible { outline: 2px solid #256ef4; outline-offset: -2px; border-radius: 4px; }
+
+  /* Figma 523:8616: full-screen all-menu, 240px category rail + scrolling links.
+   * Both portals retain their existing menu data and accessible dialog owners. */
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) { --portal-menu-scale: var(--info-all-menu-font-scale, var(--edu-menu-scale, 1)); }
+  body:is(.information-page, .english-page.en-compact-menu) .info-all-menu-dialog[open],
+  body .edu-mobile-menu__body { grid-template-columns: 240px minmax(0, 1fr); }
+  body:is(.information-page, .english-page.en-compact-menu) .info-all-menu-mobile__header { border-bottom: 1px solid #cdd1d5; box-shadow: none; }
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) :is(.info-all-menu-mobile__utility, .edu-mobile-menu__utility) { padding: 16px 24px; }
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) :is(.info-all-menu-mobile__search, .edu-mobile-menu__search) { display: flex; margin: 0; padding: 0 24px 24px; }
+  body .edu-mobile-menu__search-box { display: flex; align-items: center; gap: 8px; width: 100%; height: 48px; padding: 0 8px 0 15px; border: 1px solid #58616a; border-radius: 6px; background: #fff; }
+  body .edu-mobile-menu__search input { min-width: 0; width: 0; height: 100%; flex: 1; padding: 0; border: 0; background: transparent; color: #1e2124; font-size: 17px; }
+  body .edu-mobile-menu__search input::placeholder { color: #8a949e; opacity: 1; }
+  body .edu-mobile-menu__search button { display: grid; place-items: center; flex: 0 0 36px; width: 36px; height: 40px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+  body .edu-mobile-menu__search img { display: block; width: 20px; height: 20px; }
+  body .edu-mobile-menu__search :is(input, button):focus-visible { outline: 2px solid #256ef4; outline-offset: -2px; }
+  body .edu-mobile-menu__login { position: absolute; top: 16px; right: 68px; height: 32px; padding: 0; font-size: 17px; line-height: 26px; }
+  body .edu-mobile-menu__close { flex-basis: 44px; width: 44px; height: 44px; margin: -6px -10px; padding: 10px; border-radius: 4px; }
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) :is(.info-all-menu-mobile__settings, .edu-mobile-menu__settings) { left: 24px; }
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) :is(.info-all-menu-mobile__categories, .edu-mobile-menu__rail) button { min-height: 77px; padding: 24px; font-size: calc(19px * var(--portal-menu-scale)); line-height: calc(29px * var(--portal-menu-scale)); white-space: normal; }
+  body .edu-mobile-menu__rail button:disabled { color: #8a949e; cursor: default; }
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) :is(.info-all-menu-dialog__groups, .edu-mobile-menu__groups) h3 { padding: 4px 8px 12px; font-size: calc(21px * var(--portal-menu-scale)); line-height: calc(32px * var(--portal-menu-scale)); }
+  body :is(.info-all-menu-dialog, .edu-mobile-menu) :is(.info-all-menu-dialog__groups, .edu-mobile-menu__groups) a { padding: 12px 8px; font-size: calc(19px * var(--portal-menu-scale)); line-height: calc(29px * var(--portal-menu-scale)); }
+  body .edu-mobile-menu__empty { display: block; margin: 0; padding: 24px 16px; color: #464c53; font-size: 17px; }
+  body .edu-mobile-menu :is(.edu-mobile-menu__group, li, .edu-mobile-menu__empty)[hidden] { display: none; }
+
+  /* One content column. Navigation remains available in the existing all-menu dialog. */
+  body.information-page .info-subpage-shell,
+  body.subpage-body .subpage-shell,
+  body.account-body .account-main { display: block; width: calc(100% - 64px); min-height: 0; margin-inline: auto; padding: 24px 0 64px; }
+  body.information-page .info-lnb,
+  body.subpage-body .side-nav { display: none; }
+  body.information-page .info-content,
+  body.subpage-body .subpage-content { min-width: 0; }
+  body.information-page .info-content > .info-breadcrumb,
+  body.subpage-body .subpage-content > .breadcrumb,
+  body.account-body .account-main > .account-breadcrumb { min-height: 24px; margin-bottom: 40px; }
+  body.information-page .info-content > .info-breadcrumb > [aria-current='page'],
+  body.subpage-body .subpage-content > .breadcrumb > :last-child:not(:first-child) { display: none; }
+  body.information-page .info-page-title,
+  body.subpage-body .subpage-content > h1 { margin: 0 0 16px; color: #1e2124; font-size: 32px; line-height: 1.5; letter-spacing: 1px; }
+  body.account-body :is(.account-title-row h1, .account-main > h1) { font-size: 32px; line-height: 1.5; letter-spacing: 1px; }
+  body.information-page[data-info-page='information-search.html'] #main-content .info-container { width: calc(100% - 64px); }
+  body.information-page .results-column { min-width: 0; }
+
+  /* Shared stacked footer for portal homes and subpages. */
+  body .portal-footer { font-weight: 400; }
+  body .portal-footer__partners { display: none; }
+  body .portal-footer__container { width: calc(100% - 64px); }
+  body .portal-footer__content { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; padding: 24px 0; }
+  body .portal-footer .portal-footer__logo { order: 0; width: 119px; height: 32px; }
+  body .portal-footer__middle, body .portal-footer__information { display: contents; }
+  body .portal-footer__information address { order: 1; font-size: 17px; line-height: 26px; word-break: normal; overflow-wrap: break-word; }
+  body .portal-footer__phone { order: 2; width: 100%; margin: -8px 0 0; gap: 2px 8px; font-size: 17px; line-height: 26px; }
+  body .portal-footer__phone > span:first-child { flex-basis: auto; font-weight: 700; }
+  body .portal-footer__hours::before { background: #6d7882; }
+  body .portal-footer__side { order: 3; padding: 0; }
+  body .portal-footer__guide-links { gap: 4px; }
+  body .portal-footer__guide-links a { min-height: 32px; padding: 0 2px; gap: 4px; font-size: 17px; line-height: 26px; }
+  body .portal-footer__social { margin-top: 24px; }
+  body .portal-footer__bottom { order: 4; width: 100%; flex-direction: column; gap: 20px; margin: 0; padding-top: 16px; font-size: 15px; line-height: 24px; }
+  body .portal-footer__bottom nav { gap: 4px 8px; }
+  body .portal-footer__bottom nav a { padding: 0 2px; }
+  body .portal-footer__bottom p { font-size: 13px; line-height: 20px; }
+  body .portal-footer__certifications { order: 5; margin: 0; gap: 16px; }
+  body .portal-footer__certifications img:first-child { width: 61px; height: 40px; }
+  body .portal-footer__certifications img + img { width: 40px; height: 40px; }
+  body :is(.portal-mobile-identifier, .home-mobile-identifier, .edu-home-identifier) { display: block; padding: 8px 32px; background: #1e2124; color: #fff; }
+  body :is(.portal-mobile-identifier__logo, .home-mobile-identifier__logo, .edu-home-identifier__logo) { position: relative; display: block; width: 64.167px; height: 20px; }
+  body :is(.portal-mobile-identifier__logo, .home-mobile-identifier__logo, .edu-home-identifier__logo) img { position: absolute; display: block; }
+  body :is(.portal-mobile-identifier__symbol, .home-mobile-identifier__symbol, .edu-home-identifier__symbol) { top: 0; left: 0; width: 20.228px; height: 20px; }
+  body :is(.portal-mobile-identifier__wordmark, .home-mobile-identifier__wordmark, .edu-home-identifier__wordmark) { top: 2.59px; left: 24.92px; width: 33.411px; height: 9.714px; }
+  body :is(.portal-mobile-identifier__caption, .home-mobile-identifier__caption, .edu-home-identifier__caption) { top: 14.58px; left: 25px; width: 36.819px; height: 3.567px; }
+  body :is(.portal-mobile-identifier, .home-mobile-identifier, .edu-home-identifier) p { margin: 4px 0 0; font-size: 13px; line-height: 20px; }
+}

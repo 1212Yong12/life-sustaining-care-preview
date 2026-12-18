@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>만족도관리 · 국립연명의료관리기관 교육포털</title>
+    <link rel="stylesheet" href="assets/css/admin-common.css">
+    <link rel="stylesheet" href="assets/css/semantic-navigation.css">
+    <link rel="stylesheet" href="assets/css/forms.css?v=20260916-breakpoints1">
+    <link rel="stylesheet" href="assets/css/buttons.css">
+    <link rel="stylesheet" href="assets/css/modal.css">
+    <link rel="stylesheet" href="assets/css/profile-menu.css">
+    <link rel="stylesheet" href="assets/css/lnb-menu.css?v=20260908-lnb-spacing1">
+    <link rel="stylesheet" href="assets/css/admin-table-guide.css?v=20260918-tables1">
+  </head>
+  <body data-static-page="elearn-survey" class="admin-table-layout">
+    <a class="skip-link" href="#common-main">본문 바로가기</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/admin/logo-symbol.svg" alt="">
+          <span>국립연명의료관리기관<br>교육포털</span>
+        </a>
+        <button class="mobile-menu" type="button" aria-controls="common-lnb" aria-expanded="false">이러닝 메뉴</button>
+        <nav class="primary-nav" aria-label="주요 메뉴">
+          <ul class="primary-nav__list">
+            <li>
+              <a data-section="common" href="notice.html" class="">공통</a>
+            </li>
+            <li>
+              <a data-section="elearn" href="elearn-schedule.html" class="is-active">이러닝</a>
+            </li>
+            <li>
+              <a data-section="offline" href="#">오프라인교육</a>
+            </li>
+            <li>
+              <a data-section="ontact" href="#">온택트교육</a>
+            </li>
+            <li>
+              <a data-section="stats" href="stats-history.html">통계관리</a>
+            </li>
+            <li>
+              <a data-section="system" href="system-code.html">시스템관리</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="profile" type="button" aria-label="사용자 메뉴 열기" aria-controls="profile-menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <img src="assets/images/admin/TOP_drop_down.svg" alt="">
+          </button>
+          <div id="profile-menu" class="profile-menu" role="menu" aria-label="사용자 메뉴" hidden="hidden">
+            <a class="profile-menu__item" href="#" role="menuitem">
+              <img src="assets/images/admin/common/profile-user.svg" alt="">
+              <span>관리자</span>
+            </a>
+            <button class="profile-menu__item" type="button" role="menuitem">
+              <img src="assets/images/admin/common/profile-logout.svg" alt="">
+              <span>로그아웃</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="common-layout">
+      <aside id="common-lnb" class="lnb" aria-label="이러닝 메뉴">
+        <h1 id="lnb-title">이러닝</h1>
+        <nav id="lnb-menu">
+          <ul class="lnb-menu-list">
+            <li class="lnb-group">
+              <a href="elearn-schedule.html" data-key="elearn-schedule" class="">
+                <span>교육일정조회</span>
+              </a>
+            </li>
+            <li class="lnb-group">
+              <a href="elearn-course.html" data-key="elearn-course" class="is-parent-active" aria-expanded="true">
+                <span>교육과정관리</span>
+                <img class="lnb-arrow" src="assets/images/admin/lnb/up.svg" alt="">
+              </a>
+              <ul class="lnb-submenu">
+                <li>
+                  <a href="elearn-course.html" data-key="elearn-course" class="">교육과정개설관리</a>
+                </li>
+                <li>
+                  <a href="elearn-exam.html" data-key="elearn-exam" class="">시험관리</a>
+                </li>
+                <li>
+                  <a href="elearn-survey.html" data-key="elearn-survey" class="is-active">만족도관리</a>
+                </li>
+              </ul>
+            </li>
+            <li class="lnb-group">
+              <a href="elearn-content.html" data-key="elearn-content" class="">
+                <span>콘텐츠관리</span>
+              </a>
+            </li>
+            <li class="lnb-group">
+              <a href="elearn-session.html" data-key="elearn-session" class="">
+                <span>교육과정기수개설</span>
+              </a>
+            </li>
+            <li class="lnb-group">
+              <a href="elearn-notice.html" data-key="elearn-notice" class="" aria-expanded="false">
+                <span>과정강의실관리</span>
+                <img class="lnb-arrow" src="assets/images/admin/lnb/down.svg" alt="">
+              </a>
+            </li>
+            <li class="lnb-group">
+              <a href="elearn-enrollment.html" data-key="elearn-enrollment" class="">
+                <span>수강신청관리</span>
+              </a>
+            </li>
+            <li class="lnb-group">
+              <a href="elearn-operation.html" data-key="elearn-operation" class="">
+                <span>교육과정운영</span>
+              </a>
+            </li>
+            <li class="lnb-static">
+              <span>수료관리</span>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <main id="common-main" class="common-main">
+        <div id="admin-page" data-page="elearn-survey">
+          <header class="page-title">
+            <h2 id="page-heading">만족도관리</h2>
+          </header>
+          <form class="search-panel search-panel--elearn-course" id="search-form">
+            <label class="krds-field">
+              <span class="krds-field__label">개설연도</span>
+              <select class="krds-select" name="openYear">
+                <option>전체</option>
+                <option>2026</option>
+                <option>2025</option>
+              </select>
+            </label>
+            <div class="krds-field">
+              <label class="krds-field__label" for="survey-classification-search">분류체계</label>
+              <div class="krds-search-field">
+                <input id="survey-classification-search" class="krds-input" type="search" name="classification" placeholder="검색어를 입력해주세요." autocomplete="off">
+                <button class="krds-search-field__button" type="submit" aria-label="분류체계 검색">
+                  <img src="assets/images/admin/search.svg" width="20" height="20" alt="">
+                </button>
+              </div>
+            </div>
+            <label class="krds-field">
+              <span class="krds-field__label">교육과정명</span>
+              <input class="krds-input" name="courseName" placeholder="과정명">
+            </label>
+            <label class="krds-field">
+              <span class="krds-field__label">교육대상</span>
+              <select class="krds-select" name="target">
+                <option>전체</option>
+                <option>등록기관</option>
+                <option>대국민</option>
+              </select>
+            </label>
+            <label class="krds-field">
+              <span class="krds-field__label">사용유무</span>
+              <select class="krds-select" name="use">
+                <option>전체</option>
+                <option>사용</option>
+                <option>미사용</option>
+              </select>
+            </label>
+            <label class="krds-field">
+              <span class="krds-field__label">과정리스트</span>
+              <select class="krds-select" name="courseList">
+                <option>전체</option>
+                <option>알기쉬운 연명의료결정제도</option>
+              </select>
+            </label>
+            <div class="search-divider" aria-hidden="true"></div>
+            <div class="search-actions">
+              <button class="primary-button" type="submit">검색</button>
+              <button class="secondary-button" type="reset">초기화</button>
+            </div>
+          </form>
+          <section class="list-section" aria-labelledby="list-count">
+            <div class="list-toolbar">
+              <strong id="list-count">총 37건</strong>
+              <div class="list-toolbar-actions">
+                <select class="krds-select krds-control--small" aria-label="페이지당 표시 개수">
+                  <option>10개씩 보기</option>
+                  <option>20개씩 보기</option>
+                </select>
+              </div>
+            </div>
+            <div class="admin-table-wrap">
+              <table class="admin-table admin-table--elearn-survey" data-table="elearn-survey">
+                <colgroup>
+                  <col style="width:5.000000%">
+                  <col style="width:7.500000%">
+                  <col style="width:13.750000%">
+                  <col style="width:22.500000%">
+                  <col style="width:6.250000%">
+                  <col style="width:8.750000%">
+                  <col style="width:6.250000%">
+                  <col style="width:8.750000%">
+                  <col style="width:8.750000%">
+                  <col style="width:12.500000%">
+                </colgroup>
+                <thead>
+                  <tr>
+                    <th>번호</th>
+                    <th>개설연도</th>
+                    <th>분류체계</th>
+                    <th>교육과정명</th>
+                    <th>기수유형</th>
+                    <th>교육대상</th>
+                    <th>사용유무</th>
+                    <th>등록자</th>
+                    <th>등록일</th>
+                    <th>만족도</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-rows">
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="table-align-center" data-label="번호">65</td>
+                    <td class="table-align-center" data-label="개설연도">2026</td>
+                    <td class="table-align-left" data-label="분류체계">이러닝 &gt; 등록기관</td>
+                    <td class="table-align-left" data-label="교육과정명">등록기관 가이드</td>
+                    <td class="table-align-center" data-label="기수유형">-</td>
+                    <td class="table-align-center" data-label="교육대상">등록기관</td>
+                    <td class="table-align-center" data-label="사용유무">사용</td>
+                    <td class="table-align-center" data-label="등록자">홍길동</td>
+                    <td class="table-align-center" data-label="등록일">2026.07.28</td>
+                    <td class="table-align-center" data-label="만족도">
+                      <button class="process-button" type="button">만족도관리</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <nav class="pagination" aria-label="페이지 탐색">
+              <button type="button" disabled>‹ 이전</button>
+              <button type="button" class="is-current" aria-current="page">1</button>
+              <button type="button">2</button>
+              <button type="button">3</button>
+              <button type="button">4</button>
+              <button type="button">5</button>
+              <button type="button">6</button>
+              <button type="button">7</button>
+              <button type="button">8</button>
+              <span>…</span>
+              <button type="button">99</button>
+              <button type="button">다음 ›</button>
+            </nav>
+          </section>
+        </div>
+      </main>
+    </div>
+    <section id="notice-detail-modal" class="nlmp-modal" role="dialog" aria-modal="true" aria-labelledby="notice-detail-title" hidden="">
+      <div class="nlmp-modal__backdrop" data-modal-close=""></div>
+      <div class="nlmp-modal__dialog nlmp-modal__dialog--large">
+        <header class="nlmp-modal__header">
+          <h2 id="notice-detail-title" class="nlmp-modal__title">공지사항관리</h2>
+          <button class="nlmp-modal__close" type="button" data-modal-close="" aria-label="닫기">
+            <img src="assets/images/admin/modal/close.svg" alt="">
+          </button>
+        </header>
+        <div class="nlmp-modal__body">
+          <div class="nlmp-modal__form-grid">
+            <div class="nlmp-modal__field">
+              <span class="nlmp-modal__label">상단노출</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticePinned">YES</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticePinned" checked>NO</label>
+              </span>
+            </div>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">구분</span>
+              <span class="nlmp-modal__control">
+                <select class="nlmp-modal__select">
+                  <option>일반</option>
+                  <option>교육</option>
+                  <option>공지</option>
+                </select>
+              </span>
+            </label>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">제목</span>
+              <span class="nlmp-modal__control">
+                <input class="nlmp-modal__input" value="2026년 6월 25일 의료기관 종사자 대상 교육 페이지 링크 및 유의사항 안내">
+              </span>
+            </label>
+            <div class="nlmp-modal__field notice-modal__editor-field">
+              <span class="nlmp-modal__label">내용</span>
+              <span class="nlmp-modal__control">
+                <span class="nlmp-modal__editor">
+                  <span class="nlmp-modal__editor-toolbar" aria-hidden="true">
+                    <i>↗</i>
+                    <i>
+                      <b>B</b>
+                    </i>
+                    <i>
+                      <em>I</em>
+                    </i>
+                    <i>
+                      <u>U</u>
+                    </i>
+                    <i>Helvetica</i>
+                    <i>12</i>
+                    <i>▦</i>
+                    <i>☷</i>
+                    <i>▣</i>
+                    <i>⌁</i>
+                  </span>
+                  <span class="nlmp-modal__editor-area" contenteditable="true" aria-label="공지사항 내용">2026년 6월 25일 의료기관 종사자 대상 교육 페이지 링크 및 유의사항 안내<br>
+                    <br>교육 참여 전 링크와 유의사항을 반드시 확인해 주세요.</span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <section class="notice-modal__attachment" aria-label="첨부파일">
+            <div class="notice-modal__attachment-bar">
+              <p>* 첨부파일 용량은 10MB 이하 3개로 제한합니다.</p>
+              <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button">파일 첨부</button>
+            </div>
+            <table class="notice-modal__file-table">
+              <thead>
+                <tr>
+                  <th>파일명</th>
+                  <th>사이즈</th>
+                  <th>삭제</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="table-align-left" data-label="파일명">교육페이지_링크_안내.xlsx</td>
+                  <td class="table-align-right" data-label="사이즈">9KB</td>
+                  <td class="table-align-center" data-label="삭제">
+                    <button class="nlmp-modal__button" type="button">삭제</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <footer class="nlmp-modal__footer">
+          <button class="nlmp-modal__button nlmp-modal__button--primary" type="button">수정</button>
+          <button class="nlmp-modal__button nlmp-modal__button--danger" type="button">삭제</button>
+          <button class="nlmp-modal__button" type="button" data-modal-close="">닫기</button>
+        </footer>
+      </div>
+    </section>
+    <section id="notice-create-modal" class="nlmp-modal" role="dialog" aria-modal="true" aria-labelledby="notice-create-title" hidden="">
+      <div class="nlmp-modal__backdrop" data-modal-close=""></div>
+      <div class="nlmp-modal__dialog nlmp-modal__dialog--large">
+        <header class="nlmp-modal__header">
+          <h2 id="notice-create-title" class="nlmp-modal__title">공지사항관리</h2>
+          <button class="nlmp-modal__close" type="button" data-modal-close="" aria-label="닫기">
+            <img src="assets/images/admin/modal/close.svg" alt="">
+          </button>
+        </header>
+        <div class="nlmp-modal__body">
+          <div class="nlmp-modal__form-grid">
+            <div class="nlmp-modal__field">
+              <span class="nlmp-modal__label">상단노출</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticeCreatePinned" value="yes">YES</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="noticeCreatePinned" value="no" checked>NO</label>
+              </span>
+            </div>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">구분</span>
+              <span class="nlmp-modal__control">
+                <select class="nlmp-modal__select" id="notice-create-category" autofocus="">
+                  <option value="">선택</option>
+                  <option>일반</option>
+                  <option>교육</option>
+                  <option>공지</option>
+                </select>
+              </span>
+            </label>
+            <label class="nlmp-modal__field">
+              <span class="nlmp-modal__label">제목</span>
+              <span class="nlmp-modal__control">
+                <input class="nlmp-modal__input" id="notice-create-subject" maxlength="200" aria-label="공지사항 제목">
+              </span>
+            </label>
+            <div class="nlmp-modal__field notice-modal__editor-field">
+              <span class="nlmp-modal__label">내용</span>
+              <span class="nlmp-modal__control">
+                <span class="nlmp-modal__editor">
+                  <span class="nlmp-modal__editor-toolbar" aria-hidden="true">
+                    <i>↗</i>
+                    <i>
+                      <b>B</b>
+                    </i>
+                    <i>
+                      <em>I</em>
+                    </i>
+                    <i>
+                      <u>U</u>
+                    </i>
+                    <i>Helvetica</i>
+                    <i>12</i>
+                    <i>▦</i>
+                    <i>☷</i>
+                    <i>▣</i>
+                    <i>⌁</i>
+                  </span>
+                  <span class="nlmp-modal__editor-area" id="notice-create-content" contenteditable="true" role="textbox" aria-multiline="true" aria-label="공지사항 내용"></span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <section class="notice-modal__attachment" aria-label="첨부파일">
+            <div class="notice-modal__attachment-bar">
+              <p>* 첨부파일 용량은 10MB 이하 3개로 제한합니다.</p>
+              <input id="notice-create-file" class="notice-modal__file-input" type="file" multiple>
+              <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button" data-file-picker="notice-create-file">파일 첨부</button>
+            </div>
+            <table class="notice-modal__file-table">
+              <thead>
+                <tr>
+                  <th>파일명</th>
+                  <th>사이즈</th>
+                  <th>삭제</th>
+                </tr>
+              </thead>
+              <tbody id="notice-create-files">
+                <tr class="notice-modal__empty">
+                  <td colspan="3" class="table-align-center" data-label="">첨부된 파일이 없습니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <footer class="nlmp-modal__footer">
+          <button class="nlmp-modal__button nlmp-modal__button--primary" type="button" data-notice-create-save="">저장</button>
+          <button class="nlmp-modal__button" type="button" data-modal-close="">닫기</button>
+        </footer>
+      </div>
+    </section>
+    <section id="popup-form-modal" class="nlmp-modal" role="dialog" aria-modal="true" aria-labelledby="popup-form-title" data-popup-mode="create" hidden="">
+      <div class="nlmp-modal__backdrop" data-modal-close=""></div>
+      <div class="nlmp-modal__dialog nlmp-modal__dialog--large popup-modal__dialog">
+        <header class="nlmp-modal__header">
+          <h2 id="popup-form-title" class="nlmp-modal__title">팝업관리</h2>
+          <button class="nlmp-modal__close" type="button" data-modal-close="" aria-label="닫기">
+            <img src="assets/images/admin/modal/close.svg" alt="">
+          </button>
+        </header>
+        <div class="nlmp-modal__body">
+          <div class="popup-modal__preview-bar">
+            <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button" data-popup-preview="">미리보기</button>
+          </div>
+          <div class="nlmp-modal__form-grid popup-modal__form-grid">
+            <label class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*제목</span>
+              <span class="nlmp-modal__control">
+                <input class="nlmp-modal__input" id="popup-form-subject" maxlength="200" placeholder="팝업제목" autofocus="">
+              </span>
+            </label>
+            <div class="nlmp-modal__field popup-modal__editor-field">
+              <span class="nlmp-modal__label">*팝업이미지 등록</span>
+              <span class="nlmp-modal__control popup-modal__editor-control">
+                <span class="nlmp-modal__editor">
+                  <span class="nlmp-modal__editor-toolbar" aria-hidden="true">
+                    <i>↗</i>
+                    <i>
+                      <b>B</b>
+                    </i>
+                    <i>
+                      <em>I</em>
+                    </i>
+                    <i>
+                      <u>U</u>
+                    </i>
+                    <i>Helvetica</i>
+                    <i>12</i>
+                    <i>▦</i>
+                    <i>☷</i>
+                    <i>▣</i>
+                    <i>⌁</i>
+                  </span>
+                  <span class="nlmp-modal__editor-area" id="popup-form-content" contenteditable="true" role="textbox" aria-multiline="true" aria-label="팝업 이미지 내용"></span>
+                </span>
+                <small>*입력 가능한 글자수는 한글1,000자 입니다.</small>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*사이즈</span>
+              <span class="nlmp-modal__control popup-modal__pair">
+                <label>
+                  <b>*가로</b>
+                  <input class="nlmp-modal__input" id="popup-form-width" inputmode="numeric" value="300">
+                </label>
+                <label>
+                  <b>*세로</b>
+                  <input class="nlmp-modal__input" id="popup-form-height" inputmode="numeric" value="400">
+                </label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*노출위치</span>
+              <span class="nlmp-modal__control popup-modal__pair">
+                <label>
+                  <b>*상하</b>
+                  <input class="nlmp-modal__input" id="popup-form-top" inputmode="numeric" placeholder="상하">
+                </label>
+                <label>
+                  <b>*좌우</b>
+                  <input class="nlmp-modal__input" id="popup-form-left" inputmode="numeric" placeholder="좌우">
+                </label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*게시기간</span>
+              <span class="nlmp-modal__control popup-modal__period">
+                <label class="popup-modal__period-group">
+                  <b>*시작</b>
+                  <span class="popup-modal__date-control">
+                    <input class="nlmp-modal__input" id="popup-form-start" placeholder="YY.MM.DD">
+                    <button type="button" aria-label="게시 시작일 달력 열기">
+                      <img src="assets/images/admin/date/calendar.svg" alt="">
+                    </button>
+                  </span>
+                </label>
+                <i>/</i>
+                <label class="popup-modal__period-group">
+                  <b>*종료</b>
+                  <span class="popup-modal__date-control">
+                    <input class="nlmp-modal__input" id="popup-form-end" placeholder="YY.MM.DD">
+                    <button type="button" aria-label="게시 종료일 달력 열기">
+                      <img src="assets/images/admin/date/calendar.svg" alt="">
+                    </button>
+                  </span>
+                </label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*표출방법</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio popup-modal__radio-control">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupDisplay" value="normal" checked>일반팝업</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupDisplay" value="top">상단팝업</label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*템플릿</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio popup-modal__radio-control">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupTemplate" value="a" checked>A형</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupTemplate" value="b">B형</label>
+              </span>
+            </div>
+            <div class="nlmp-modal__field popup-modal__field">
+              <span class="nlmp-modal__label">*사용유무</span>
+              <span class="nlmp-modal__control nlmp-modal__control--radio popup-modal__radio-control">
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupUse" value="use" checked>사용</label>
+                <label class="nlmp-modal__radio">
+                  <input type="radio" name="popupUse" value="unused">미사용</label>
+              </span>
+            </div>
+          </div>
+          <section class="notice-modal__attachment popup-modal__attachment" aria-label="첨부파일">
+            <div class="notice-modal__attachment-bar">
+              <p>* 첨부파일 용량은 50MB 이하 3개로 제한합니다.</p>
+              <input id="popup-form-file" class="notice-modal__file-input" type="file" multiple>
+              <button class="nlmp-modal__button nlmp-modal__button--secondary" type="button" data-file-picker="popup-form-file">파일 첨부</button>
+            </div>
+            <table class="notice-modal__file-table">
+              <thead>
+                <tr>
+                  <th>파일명</th>
+                  <th>사이즈</th>
+                  <th>삭제</th>
+                </tr>
+              </thead>
+              <tbody id="popup-form-files">
+                <tr class="notice-modal__empty">
+                  <td colspan="3" class="table-align-center" data-label="">첨부된 파일이 없습니다.</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+        <footer class="nlmp-modal__footer">
+          <button class="nlmp-modal__button nlmp-modal__button--primary" type="button" data-popup-submit="">저장</button>
+          <button class="nlmp-modal__button nlmp-modal__button--danger" type="button" data-popup-delete="" hidden="">삭제</button>
+          <button class="nlmp-modal__button" type="button" data-modal-close="">닫기</button>
+        </footer>
+      </div>
+    </section>
+    <script src="assets/js/ui.js?v=20260910-gnb-restore1" defer></script>
+  </body>
+</html>

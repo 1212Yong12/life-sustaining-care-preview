@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>권한별 메뉴관리 · 국립연명의료관리기관 교육포털</title>
+    <link rel="stylesheet" href="assets/css/admin-common.css">
+    <link rel="stylesheet" href="assets/css/semantic-navigation.css">
+    <link rel="stylesheet" href="assets/css/forms.css?v=20260916-breakpoints1">
+    <link rel="stylesheet" href="assets/css/buttons.css">
+    <link rel="stylesheet" href="assets/css/profile-menu.css">
+    <link rel="stylesheet" href="assets/css/lnb-menu.css?v=20260908-lnb-spacing1">
+    <link rel="stylesheet" href="assets/css/admin-table-guide.css?v=20260918-tables1">
+  </head>
+  <body data-static-page="system-role-menu" class="admin-table-layout">
+    <a class="skip-link" href="#common-main">본문 바로가기</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="assets/images/admin/logo-symbol.svg" alt="">
+          <span>국립연명의료관리기관<br>교육포털</span>
+        </a>
+        <button class="mobile-menu" type="button" aria-controls="common-lnb" aria-expanded="false">시스템관리 메뉴</button>
+        <nav class="primary-nav" aria-label="주요 메뉴">
+          <ul class="primary-nav__list">
+            <li><a data-section="common" href="notice.html">공통</a></li>
+            <li><a data-section="elearn" href="elearn-schedule.html">이러닝</a></li>
+            <li><a data-section="offline" href="#">오프라인교육</a></li>
+            <li><a data-section="ontact" href="#">온택트교육</a></li>
+            <li><a data-section="stats" href="stats-history.html">통계관리</a></li>
+            <li><a data-section="system" href="system-code.html" class="is-active">시스템관리</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="profile" type="button" aria-label="사용자 메뉴 열기" aria-controls="profile-menu" aria-expanded="false">
+            <span aria-hidden="true"></span><img src="assets/images/admin/TOP_drop_down.svg" alt="">
+          </button>
+          <div id="profile-menu" class="profile-menu" role="menu" aria-label="사용자 메뉴" hidden>
+            <a class="profile-menu__item" href="#" role="menuitem"><img src="assets/images/admin/common/profile-user.svg" alt=""><span>관리자</span></a>
+            <button class="profile-menu__item" type="button" role="menuitem"><img src="assets/images/admin/common/profile-logout.svg" alt=""><span>로그아웃</span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="common-layout">
+      <aside id="common-lnb" class="lnb" aria-label="시스템관리 메뉴">
+        <h1 id="lnb-title">시스템관리</h1>
+        <nav id="lnb-menu">
+          <ul class="lnb-menu-list">
+            <li class="lnb-group">
+              <a href="system-code.html" data-key="system-code" aria-expanded="false"><span>공통코드관리</span><img class="lnb-arrow" src="assets/images/admin/lnb/down.svg" alt=""></a>
+            </li>
+            <li class="lnb-group">
+              <a href="system-menu.html" data-key="system-menu" aria-expanded="false"><span>메뉴관리</span><img class="lnb-arrow" src="assets/images/admin/lnb/down.svg" alt=""></a>
+            </li>
+            <li class="lnb-group">
+              <a href="system-authority.html" data-key="system-authority" class="is-parent-active" aria-expanded="true"><span>권한관리</span><img class="lnb-arrow" src="assets/images/admin/lnb/up.svg" alt=""></a>
+              <ul class="lnb-submenu lnb-submenu--authority">
+                <li><a href="system-authority.html" data-key="system-authority">권한등급관리</a></li>
+                <li><a href="system-role-menu.html" data-key="system-role-menu" class="is-active">권한별메뉴관리</a></li>
+                <li><span>사용자권한관리</span></li>
+              </ul>
+            </li>
+            <li class="lnb-static"><span>교육분류체계관리</span></li>
+          </ul>
+        </nav>
+      </aside>
+      <main id="common-main" class="common-main">
+        <div id="admin-page" data-page="system-role-menu">
+          <header class="page-title"><h2 id="page-heading">권한별 메뉴관리</h2></header>
+          <section class="role-menu-management" aria-labelledby="page-heading">
+            <div class="menu-management-toolbar">
+              <label><span>메뉴구분</span><select class="krds-select"><option selected>사용자</option><option>관리자</option></select></label>
+              <div class="menu-management-actions">
+                <button class="secondary-button toolbar-refresh" type="button"><img src="assets/images/admin/system/refresh.svg" alt="">새로고침</button>
+                <button class="outline-button" type="button" data-tree-expand-all>펼치기</button>
+                <button class="outline-button" type="button" data-tree-collapse-all>접기</button>
+              </div>
+            </div>
+            <div class="role-menu-workspace">
+              <section class="role-menu-tree-panel" aria-labelledby="menu-tree-title">
+                <h3 id="menu-tree-title" class="sr-only">메뉴 트리</h3>
+                <div class="menu-tree">
+                  <div class="menu-tree-branch is-open">
+                    <div class="menu-tree-row">
+                      <button class="menu-tree-toggle" type="button" aria-expanded="true" aria-label="관리기관 소개 닫기"><img class="folder-icon" src="assets/images/admin/system/folder_open.svg" alt=""></button>
+                      <strong>관리기관 소개</strong>
+                    </div>
+                    <div class="menu-tree-children" aria-hidden="false">
+                      <span class="role-menu-tree-leaf">관리기관 소개 (/centerIntro/list)</span>
+                      <span class="role-menu-tree-leaf">보도자료 (/newsData/list)</span>
+                      <span class="role-menu-tree-leaf is-selected">오시는 길 (/direction/list)</span>
+                    </div>
+                  </div>
+                  <div class="menu-tree-branch">
+                    <div class="menu-tree-row"><button class="menu-tree-toggle" type="button" aria-expanded="false" aria-label="등록기관 교육과정 열기"><img class="folder-icon" src="assets/images/admin/system/folder_close.svg" alt=""></button><strong>등록기관 교육과정</strong></div>
+                    <div class="menu-tree-children" aria-hidden="true"><span class="role-menu-tree-leaf">교육일정조회</span><span class="role-menu-tree-leaf">교육과정 안내</span></div>
+                  </div>
+                  <div class="menu-tree-branch">
+                    <div class="menu-tree-row"><button class="menu-tree-toggle" type="button" aria-expanded="false" aria-label="의료기관 교육과정 열기"><img class="folder-icon" src="assets/images/admin/system/folder_close.svg" alt=""></button><strong>의료기관 교육과정</strong></div>
+                    <div class="menu-tree-children" aria-hidden="true"><span class="role-menu-tree-leaf">기본교육</span><span class="role-menu-tree-leaf">심화교육</span></div>
+                  </div>
+                  <div class="menu-tree-branch">
+                    <div class="menu-tree-row"><button class="menu-tree-toggle" type="button" aria-expanded="false" aria-label="이러닝 열기"><img class="folder-icon" src="assets/images/admin/system/folder_close.svg" alt=""></button><strong>이러닝</strong></div>
+                    <div class="menu-tree-children" aria-hidden="true"><span class="role-menu-tree-leaf">교육과정</span><span class="role-menu-tree-leaf">나의 강의실</span></div>
+                  </div>
+                  <div class="menu-tree-branch">
+                    <div class="menu-tree-row"><button class="menu-tree-toggle" type="button" aria-expanded="false" aria-label="나의 강의실 열기"><img class="folder-icon" src="assets/images/admin/system/folder_close.svg" alt=""></button><strong>나의 강의실</strong></div>
+                    <div class="menu-tree-children" aria-hidden="true"><span class="role-menu-tree-leaf">수강중인 과정</span><span class="role-menu-tree-leaf">수료 과정</span></div>
+                  </div>
+                  <div class="menu-tree-branch">
+                    <div class="menu-tree-row"><button class="menu-tree-toggle" type="button" aria-expanded="false" aria-label="교육지원센터 열기"><img class="folder-icon" src="assets/images/admin/system/folder_close.svg" alt=""></button><strong>교육지원센터</strong></div>
+                    <div class="menu-tree-children" aria-hidden="true"><span class="role-menu-tree-leaf">공지사항</span><span class="role-menu-tree-leaf">FAQ</span><span class="role-menu-tree-leaf">1:1 문의</span></div>
+                  </div>
+                </div>
+              </section>
+              <section class="role-menu-role-panel" aria-labelledby="role-list-count">
+                <div class="list-toolbar">
+                  <strong id="role-list-count">총 5건</strong>
+                  <div class="list-toolbar-actions">
+                    <button class="primary-button role-menu-save" type="button">저장</button>
+                    <select class="krds-select krds-control--small" aria-label="페이지당 표시 개수"><option>10개씩 보기</option><option>20개씩 보기</option></select>
+                  </div>
+                </div>
+                <div class="admin-table-wrap">
+                  <table class="admin-table admin-table--role-menu">
+                    <colgroup><col style="width:16.000000%"><col style="width:31.666667%"><col><col style="width:16.000000%"></colgroup>
+                    <thead><tr><th>번호</th><th>권한코드</th><th>권한명</th><th><input class="table-check" type="checkbox" aria-label="전체 권한 선택"></th></tr></thead>
+                    <tbody>
+                      <tr><td class="table-align-center" data-label="번호">2</td><td class="table-align-center" data-label="권한코드">ROLE_USER</td><td class="table-align-center" data-label="권한명">학습자</td><td class="table-align-center" data-label="선택"><input class="table-check" type="checkbox" aria-label="학습자 선택"></td></tr>
+                      <tr><td class="table-align-center" data-label="번호">1</td><td class="table-align-center" data-label="권한코드">ROLE_ADMIN</td><td class="table-align-center" data-label="권한명">총괄관리자</td><td class="table-align-center" data-label="선택"><input class="table-check" type="checkbox" checked aria-label="총괄관리자 선택"></td></tr>
+                      <tr><td class="table-align-center" data-label="번호">1103</td><td class="table-align-center" data-label="권한코드">ROLE_CONTROL</td><td class="table-align-center" data-label="권한명">관리기관담당자</td><td class="table-align-center" data-label="선택"><input class="table-check" type="checkbox" aria-label="관리기관담당자 선택"></td></tr>
+                      <tr><td class="table-align-center" data-label="번호">1102</td><td class="table-align-center" data-label="권한코드">ROLE_MEDICAL</td><td class="table-align-center" data-label="권한명">의료기관담당자</td><td class="table-align-center" data-label="선택"><input class="table-check" type="checkbox" aria-label="의료기관담당자 선택"></td></tr>
+                      <tr><td class="table-align-center" data-label="번호">1101</td><td class="table-align-center" data-label="권한코드">ROLE_REGI</td><td class="table-align-center" data-label="권한명">등록기관담당자</td><td class="table-align-center" data-label="선택"><input class="table-check" type="checkbox" aria-label="등록기관담당자 선택"></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <nav class="pagination role-menu-pagination" aria-label="권한 목록 페이지 탐색"><button type="button" disabled>‹ 이전</button><button type="button" class="is-current" aria-current="page">1</button><button type="button">다음 ›</button></nav>
+              </section>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="assets/js/ui.js?v=20260910-gnb-restore1" defer></script>
+  </body>
+</html>

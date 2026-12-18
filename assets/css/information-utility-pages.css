@@ -1,0 +1,4 @@
+/* 이용약관·사이트맵: 기관소개에 속하지 않는 독립 화면. */
+.information-page.information-utility-page .info-subpage-shell {
+  grid-template-columns: minmax(0, 1fr);
+}

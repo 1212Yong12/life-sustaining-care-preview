@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="사전연명의료의향서 조회를 위한 실명인증 팝업">
+  <title>실명인증 | 나의 사전연명의료의향서 조회하기</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/information-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-directive-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="information-popup-page directive-popup-page">
+  <article class="info-popup-frame" aria-labelledby="popup-title">
+    <header class="info-popup-header"><h1 id="popup-title">나의 사전연명의료의향서 조회</h1></header>
+    <form class="info-popup-body" method="dialog" autocomplete="off" data-identity-demo>
+      <section aria-labelledby="identity-title">
+        <h2 id="identity-title" class="popup-heading">실명인증</h2>
+        <ul class="popup-copy-list">
+          <li>본인인증한 정보와 아래 입력하는 정보가 불일치할 경우 사전연명의료의향서 조회가 불가능합니다.</li>
+        </ul>
+        <p class="directive-identity-warning">주민등록번호는 저장하지 않고, 서식 등록여부 확인 용도로만 사용 후 모든 정보는 즉시 삭제됩니다.</p>
+      </section>
+      <section class="directive-identity-fields" aria-label="실명인증 정보 입력">
+        <label class="popup-field"><span>성명</span><input type="text" placeholder="성명을 입력하세요." autocomplete="off" aria-describedby="identity-demo-help"></label>
+        <div class="popup-field-group"><span>주민등록번호</span><div class="popup-split-control"><label class="popup-field"><span class="sr-only">주민등록번호 앞자리</span><input type="text" inputmode="numeric" maxlength="6" autocomplete="off" aria-describedby="identity-demo-help"></label><span aria-hidden="true">-</span><label class="popup-field"><span class="sr-only">주민등록번호 뒷자리</span><input type="password" inputmode="numeric" maxlength="7" autocomplete="off" aria-describedby="identity-demo-help"></label></div></div>
+      </section>
+      <p id="identity-demo-help" class="sr-only">화면 시연입니다. 실제 개인정보를 입력하지 마세요. 입력값은 저장하거나 전송하지 않습니다.</p>
+      <div class="popup-button-row"><a class="popup-button" href="information-popup-directive-lookup.html">취소</a><button class="popup-button popup-button--primary" type="submit">확인</button></div>
+      <p class="directive-status" role="status" aria-live="polite" data-demo-status></p>
+    </form>
+  </article>
+  <script src="assets/js/information-directive-popups.js?v=20260913-directive1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

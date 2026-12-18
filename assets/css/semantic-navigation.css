@@ -1,0 +1,89 @@
+/* Semantic list structure for publishing navigation. */
+.primary-nav > .primary-nav__list {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.primary-nav > .primary-nav__list > li {
+  display: flex;
+  height: 100%;
+  align-items: center;
+}
+
+.lnb-menu-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lnb-menu-list > li,
+.lnb-submenu > li,
+.lnb-subgroup-children > li,
+.lnb-system-subgroup-list > li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lnb-submenu,
+.lnb-subgroup-children,
+.lnb-system-subgroup-list {
+  margin-top: 0;
+  margin-bottom: 0;
+  list-style: none;
+}
+
+.lnb-submenu {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+.lnb-subgroup-children {
+  padding-left: 0;
+}
+
+.lnb .lnb-submenu--stats > li > a,
+.lnb .lnb-submenu--stats > li > span {
+  display: block;
+  padding: 0;
+  background: transparent;
+  color: #717171;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.lnb .lnb-submenu--stats > li > a:hover,
+.lnb .lnb-submenu--stats > li > a.is-active {
+  color: #2d2d2d;
+  font-weight: 700;
+}
+
+.lnb .lnb-submenu--authority > li > a,
+.lnb .lnb-submenu--authority > li > span {
+  display: block;
+  padding: 3px 0;
+  background: transparent;
+  color: #717171;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.lnb .lnb-submenu--authority > li > a.is-active {
+  color: #2d2d2d;
+  font-weight: 700;
+}
+
+@media (max-width: 1200px) {
+  .primary-nav > .primary-nav__list {
+    gap: 18px;
+  }
+}

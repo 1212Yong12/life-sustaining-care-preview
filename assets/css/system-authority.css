@@ -1,0 +1,142 @@
+/* 첨부 권한등급 목록을 관리자 공통 디자인에 맞춘 화면 전용 스타일. */
+.authority-management .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.authority-management .authority-list-section {
+  margin-top: 0;
+  padding: 24px;
+}
+
+.authority-list-section .list-toolbar {
+  align-items: center;
+}
+
+.authority-list-section .list-toolbar-actions {
+  align-items: center;
+}
+
+.authority-list-section .authority-register {
+  min-width: 96px;
+}
+
+.admin-table--system-authority {
+  min-width: 900px;
+}
+
+.admin-table--system-authority[data-table] th,
+.admin-table--system-authority[data-table] td {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.admin-table--system-authority[data-table] td:nth-child(4) {
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.authority-role-name {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #0b50d0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.authority-role-name:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.authority-role-name:focus-visible,
+.authority-register:focus-visible,
+.authority-list-section .admin-table-wrap:focus-visible {
+  outline: 2px solid #256ef4;
+  outline-offset: 3px;
+}
+
+.authority-list-section .pagination {
+  justify-content: center;
+  margin-top: 24px;
+}
+
+/* Figma 559:29352: common modal foundations with authority-specific details. */
+.authority-modal .nlmp-modal__header {
+  height: 48px;
+  min-height: 48px;
+}
+
+.authority-modal .nlmp-modal__close {
+  margin-top: 4px;
+}
+
+.authority-modal .nlmp-modal__dialog:focus {
+  outline: none;
+}
+
+.authority-modal__code-field {
+  min-height: 92px;
+}
+
+.authority-modal .nlmp-modal__control {
+  padding-bottom: 11px;
+}
+
+.authority-modal__code-control {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.authority-modal .nlmp-modal__note {
+  line-height: 20px;
+  white-space: normal;
+}
+
+.authority-modal .nlmp-modal__button--danger {
+  border-color: #e71825;
+  background: #e71825;
+}
+
+@media (max-width: 560px) {
+  .authority-modal .nlmp-modal__field {
+    grid-template-columns: 84px minmax(0, 1fr);
+  }
+
+  .authority-modal .nlmp-modal__input {
+    min-width: 0;
+    padding-inline: 10px;
+  }
+
+  .authority-modal .nlmp-modal__footer {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 759px) {
+  .authority-management .authority-list-section {
+    padding: 16px;
+  }
+
+  .authority-list-section .list-toolbar {
+    height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .authority-list-section .list-toolbar-actions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+}

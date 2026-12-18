@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>국립연명의료관리기관 교육포털</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20260908-main-navigation1">
+    <link rel="stylesheet" href="assets/css/portal-main.css?v=20260918-main1">
+    <link rel="stylesheet" href="assets/css/modal.css">
+    <link rel="stylesheet" href="assets/css/semantic-navigation.css">
+    <link rel="stylesheet" href="assets/css/profile-menu.css">
+    <link rel="stylesheet" href="assets/css/admin-table-guide.css?v=20260918-tables1">
+  </head>
+  <body data-static-page="portal-main" class="admin-table-layout">
+    <a class="skip-link" href="#main">본문 바로가기</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="국립연명의료관리기관 교육포털 홈">
+          <img class="brand-mark" src="assets/images/admin/logo-symbol.svg" alt="">
+          <span>국립연명의료관리기관<br>교육포털</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">메뉴</button>
+        <nav id="primary-nav" class="primary-nav" aria-label="주요 메뉴">
+          <ul class="primary-nav__list">
+            <li>
+              <a data-section="common" href="notice.html">공통</a>
+            </li>
+            <li>
+              <a data-section="elearn" href="elearn-schedule.html">이러닝</a>
+            </li>
+            <li>
+              <span class="primary-nav__label" data-section="offline">오프라인교육</span>
+            </li>
+            <li>
+              <span class="primary-nav__label" data-section="ontact">온택트교육</span>
+            </li>
+            <li>
+              <a data-section="stats" href="stats-history.html">통계관리</a>
+            </li>
+            <li>
+              <a data-section="system" href="system-code.html">시스템관리</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="profile-button" type="button" aria-label="사용자 메뉴 열기" aria-controls="profile-menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <img src="assets/images/admin/TOP_drop_down.svg" alt="">
+          </button>
+          <div id="profile-menu" class="profile-menu" role="menu" aria-label="사용자 메뉴" hidden="hidden">
+            <a class="profile-menu__item" href="#" role="menuitem">
+              <img src="assets/images/admin/common/profile-user.svg" alt="">
+              <span>관리자</span>
+            </a>
+            <button class="profile-menu__item" type="button" role="menuitem">
+              <img src="assets/images/admin/common/profile-logout.svg" alt="">
+              <span>로그아웃</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="portal-layout">
+      <main id="main" class="dashboard">
+        <h1 class="sr-only">교육포털 대시보드</h1>
+        <section class="summary-grid" aria-label="업무 현황">
+          <article class="summary-card">
+            <div>
+              <p>1:1상담</p>
+              <strong>40,689</strong>
+            </div>
+            <span class="stat-icon violet">
+              <img src="assets/images/admin/stat-comments.svg" alt="">
+            </span>
+          </article>
+          <article class="summary-card">
+            <div>
+              <p>과정Q&amp;A(오프라인)</p>
+              <strong>278</strong>
+            </div>
+            <span class="stat-icon yellow">
+              <img src="assets/images/admin/stat-book.svg" alt="">
+            </span>
+          </article>
+          <article class="summary-card">
+            <div>
+              <p>과정Q&amp;A(온택트)</p>
+              <strong>40,689</strong>
+            </div>
+            <span class="stat-icon green">
+              <img src="assets/images/admin/stat-graduation.svg" alt="">
+            </span>
+          </article>
+          <article class="summary-card">
+            <div>
+              <p>과정Q&amp;A(이러닝)</p>
+              <strong>40,689</strong>
+            </div>
+            <span class="stat-icon blue">
+              <img src="assets/images/admin/stat-monitor.svg" alt="">
+            </span>
+          </article>
+          <article class="summary-card">
+            <div>
+              <p>수강 승인 대기 인원</p>
+              <strong>40,689</strong>
+            </div>
+            <span class="stat-icon coral group">
+              <img src="assets/images/admin/stat-group.svg" alt="">
+            </span>
+          </article>
+        </section>
+        <section class="panel-grid" aria-label="교육 관리 현황">
+          <article class="panel course-panel">
+            <header>
+              <h2 id="ontact-heading">신청중인과정(온택트)</h2>
+              <a href="#">전체보기 <img src="assets/images/admin/main-arrow-right-20260918.svg" alt=""></a>
+            </header>
+            <div class="table-wrap" role="region" aria-labelledby="ontact-heading" tabindex="0">
+              <table class="dashboard-table dashboard-table--course">
+                <colgroup><col class="table-col-course"><col><col><col><col></colgroup>
+                <thead><tr><th scope="col">과정명</th><th scope="col">기수</th><th scope="col">대상</th><th scope="col">신청인원</th><th scope="col">상세보기</th></tr></thead>
+                <tbody id="ontact-courses">
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">온택트 등록기관 교육과정</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">온택트 등록기관 교육과정</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">온택트 등록기관 교육과정</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">온택트 등록기관 교육과정</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">온택트 등록기관 교육과정</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel course-panel">
+            <header>
+              <h2 id="offline-heading">신청중인과정(오프라인)</h2>
+              <a href="#">전체보기 <img src="assets/images/admin/main-arrow-right-20260918.svg" alt=""></a>
+            </header>
+            <div class="table-wrap" role="region" aria-labelledby="offline-heading" tabindex="0">
+              <table class="dashboard-table dashboard-table--course">
+                <colgroup><col class="table-col-course"><col><col><col><col></colgroup>
+                <thead><tr><th scope="col">과정명</th><th scope="col">기수</th><th scope="col">대상</th><th scope="col">신청인원</th><th scope="col">상세보기</th></tr></thead>
+                <tbody id="offline-courses">
+                  <tr><td class="table-empty table-align-center" colspan="5" data-label="">신청중인 과정이 없습니다.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel course-panel">
+            <header>
+              <h2 id="elearning-heading">신청중인과정(이러닝)</h2>
+              <a href="#">전체보기 <img src="assets/images/admin/main-arrow-right-20260918.svg" alt=""></a>
+            </header>
+            <div class="table-wrap" role="region" aria-labelledby="elearning-heading" tabindex="0">
+              <table class="dashboard-table dashboard-table--course">
+                <colgroup><col class="table-col-course"><col><col><col><col></colgroup>
+                <thead><tr><th scope="col">과정명</th><th scope="col">기수</th><th scope="col">대상</th><th scope="col">신청인원</th><th scope="col">상세보기</th></tr></thead>
+                <tbody id="elearning-courses">
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">커리큘럼</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">커리큘럼</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">커리큘럼</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">커리큘럼</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="과정명"><span class="table-cell-clamp">커리큘럼</span></td><td class="table-align-center" data-label="기수">22-1</td><td class="table-align-center" data-label="대상">등록기관</td><td class="table-align-center" data-label="신청인원">7</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel panel--completion">
+            <header>
+              <h2 id="completion-heading">수료처리관리</h2>
+            </header>
+            <div class="table-wrap" role="region" aria-labelledby="completion-heading" tabindex="0">
+              <table class="dashboard-table dashboard-table--completion">
+                <colgroup><col><col class="table-col-title"><col><col><col><col></colgroup>
+                <thead><tr><th scope="col">과정명</th><th scope="col">과정분류</th><th scope="col">기수</th><th scope="col">교육대상</th><th scope="col">교육종료일</th><th scope="col">상세보기</th></tr></thead>
+                <tbody id="completion-requests">
+                  <tr><td class="table-align-center" data-label="과정명">온라인</td><td class="table-align-left" data-label="과정분류"><span class="table-cell-clamp">이러닝 의료기관 교육과정 개설입니다.</span></td><td class="table-align-center" data-label="기수">25-1</td><td class="table-align-center" data-label="교육대상">등록기관</td><td class="table-align-center" data-label="교육종료일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-center" data-label="과정명">온라인</td><td class="table-align-left" data-label="과정분류"><span class="table-cell-clamp">이러닝 의료기관 교육과정 개설입니다.</span></td><td class="table-align-center" data-label="기수">25-1</td><td class="table-align-center" data-label="교육대상">등록기관</td><td class="table-align-center" data-label="교육종료일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-center" data-label="과정명">온라인</td><td class="table-align-left" data-label="과정분류"><span class="table-cell-clamp">오프라인 의료기관 교육과정</span></td><td class="table-align-center" data-label="기수">25-1</td><td class="table-align-center" data-label="교육대상">등록기관</td><td class="table-align-center" data-label="교육종료일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-center" data-label="과정명">온라인</td><td class="table-align-left" data-label="과정분류"><span class="table-cell-clamp">오프라인 의료기관 교육과정</span></td><td class="table-align-center" data-label="기수">25-1</td><td class="table-align-center" data-label="교육대상">등록기관</td><td class="table-align-center" data-label="교육종료일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-center" data-label="과정명">온라인</td><td class="table-align-left" data-label="과정분류"><span class="table-cell-clamp">이러닝 의료기관 교육과정 개설입니다.</span></td><td class="table-align-center" data-label="기수">25-1</td><td class="table-align-center" data-label="교육대상">등록기관</td><td class="table-align-center" data-label="교육종료일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="panel panel--education">
+            <header>
+              <h2 id="education-heading">추가교육 신청</h2>
+              <a href="#">전체보기 <img src="assets/images/admin/main-arrow-right-20260918.svg" alt=""></a>
+            </header>
+            <div class="table-wrap" role="region" aria-labelledby="education-heading" tabindex="0">
+              <table class="dashboard-table dashboard-table--education">
+                <colgroup><col class="table-col-title"><col><col><col><col><col></colgroup>
+                <thead><tr><th scope="col">공지제목</th><th scope="col">병원명</th><th scope="col">담당자이름</th><th scope="col">교육대상</th><th scope="col">교육희망일</th><th scope="col">상세보기</th></tr></thead>
+                <tbody id="education-requests">
+                  <tr><td class="table-align-left" data-label="공지제목"><span class="table-cell-clamp">노인일자리 참여자 사전연명의료 교육</span></td><td class="table-align-left" data-label="병원명"><span class="table-cell-clamp">청주성남<br>시니어클럽</span></td><td class="table-align-center" data-label="담당자이름">홍길동</td><td class="table-align-center" data-label="교육대상">의료기관</td><td class="table-align-center" data-label="교육희망일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="공지제목"><span class="table-cell-clamp">노인일자리 참여자 사전연명의료 교육</span></td><td class="table-align-left" data-label="병원명"><span class="table-cell-clamp">당진시노인복지관</span></td><td class="table-align-center" data-label="담당자이름">홍길동</td><td class="table-align-center" data-label="교육대상">등록기관</td><td class="table-align-center" data-label="교육희망일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="공지제목"><span class="table-cell-clamp">노인일자리 참여자 사전연명의료 교육</span></td><td class="table-align-left" data-label="병원명"><span class="table-cell-clamp">청주성남<br>시니어클럽</span></td><td class="table-align-center" data-label="담당자이름">홍길동</td><td class="table-align-center" data-label="교육대상">의료기관</td><td class="table-align-center" data-label="교육희망일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="공지제목"><span class="table-cell-clamp">노인일자리 참여자 사전연명의료 교육</span></td><td class="table-align-left" data-label="병원명"><span class="table-cell-clamp">청주성남<br>시니어클럽</span></td><td class="table-align-center" data-label="담당자이름">홍길동</td><td class="table-align-center" data-label="교육대상">의료기관</td><td class="table-align-center" data-label="교육희망일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                  <tr><td class="table-align-left" data-label="공지제목"><span class="table-cell-clamp">노인일자리 참여자 사전연명의료 교육</span></td><td class="table-align-left" data-label="병원명"><span class="table-cell-clamp">청주성남<br>시니어클럽</span></td><td class="table-align-center" data-label="담당자이름">홍길동</td><td class="table-align-center" data-label="교육대상">의료기관</td><td class="table-align-center" data-label="교육희망일">23.09.27</td><td class="table-align-center" data-label="상세보기"><button class="detail-button" type="button">상세보기</button></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="assets/js/ui.js?v=20260910-gnb-restore1" defer></script>
+  </body>
+</html>

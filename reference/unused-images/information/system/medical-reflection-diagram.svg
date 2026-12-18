@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="400" height="160" viewBox="0 0 400 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="medical_reflection_diagram 1">
+<path id="Vector" d="M165 80H294" stroke="#B9C0C4" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector_2" d="M210 80H294" stroke="#006072" stroke-width="1.4" stroke-linecap="round"/>
+<path id="Vector_3" d="M210 23V139" stroke="#AEB6BA" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector_4" d="M205 78C213.284 78 220 71.2843 220 63C220 54.7157 213.284 48 205 48C196.716 48 190 54.7157 190 63C190 71.2843 196.716 78 205 78Z" fill="#DCE3E5" fill-opacity="0.85"/>
+<path id="Vector_5" d="M210 46C217.07 50.0149 222.949 55.8318 227.039 62.8583C231.13 69.8847 233.284 77.8697 233.284 86C233.284 94.1303 231.13 102.115 227.039 109.142C222.949 116.168 217.07 121.985 210 126" stroke="#8FA1A8" stroke-linecap="round" stroke-dasharray="1 4.5"/>
+<path id="Vector_6" d="M210 126.25C211.795 126.25 213.25 124.795 213.25 123C213.25 121.205 211.795 119.75 210 119.75C208.205 119.75 206.75 121.205 206.75 123C206.75 124.795 208.205 126.25 210 126.25Z" fill="#C4CBCE"/>
+<path id="Vector_7" d="M293 83.75C295.071 83.75 296.75 82.0711 296.75 80C296.75 77.9289 295.071 76.25 293 76.25C290.929 76.25 289.25 77.9289 289.25 80C289.25 82.0711 290.929 83.75 293 83.75Z" fill="#006072"/>
+<path id="Vector_8" d="M335 102C347.15 102 357 92.1503 357 80C357 67.8497 347.15 58 335 58C322.85 58 313 67.8497 313 80C313 92.1503 322.85 102 335 102Z" stroke="#5C7C85" stroke-width="1.5"/>
+<path id="Vector_9" d="M297 80H313" stroke="#006072" stroke-width="1.1" stroke-linecap="round"/>
+<path id="Vector_10" d="M18 80H46L55 72.5L64 80L71 56L81 101L91 44L102.5 89L113 64L122 80H165" stroke="#9CA3A8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

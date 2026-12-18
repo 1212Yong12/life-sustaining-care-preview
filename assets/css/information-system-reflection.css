@@ -1,0 +1,94 @@
+/* Figma 621:3156. Isolated from the English overview's existing photo banner. */
+.system-background-page .system-reflection-hero {
+  container: system-reflection / inline-size;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  min-height: 360px;
+  margin-bottom: 40px;
+  padding: 56px 40px;
+  border-radius: 12px;
+  background: #f0f0f0;
+}
+
+.system-reflection-hero__heading {
+  position: relative;
+}
+
+.system-reflection-hero h2 {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  color: #1d1d1d;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  word-break: keep-all;
+}
+
+.system-reflection-hero h2 em {
+  color: var(--info-primary);
+  font-style: normal;
+}
+
+.system-reflection-hero__diagram {
+  position: absolute;
+  top: -12px;
+  right: -5px;
+  display: block;
+  width: 400px;
+  height: 160px;
+  object-fit: contain;
+}
+
+.system-reflection-hero p {
+  margin: 0;
+  color: #2d2d2d;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  overflow-wrap: anywhere;
+}
+
+/* Stack by the actual banner width, including narrow desktop content columns. */
+@container system-reflection (max-width: 813px) {
+  .system-reflection-hero__heading {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .system-reflection-hero__diagram {
+    position: static;
+    align-self: center;
+    width: min(400px, 100%);
+    height: auto;
+    aspect-ratio: 5 / 2;
+  }
+
+  .system-reflection-hero p br { display: none; }
+}
+
+@media (width < 1024px) {
+  .system-background-page .system-reflection-hero { margin-bottom: 48px; }
+}
+
+@media (width < 760px) {
+  .system-background-page .system-reflection-hero {
+    min-height: 0;
+    padding: 24px 16px;
+    gap: 16px;
+  }
+
+  .system-reflection-hero h2 {
+    font-size: 25px;
+    letter-spacing: 0;
+  }
+
+  .system-reflection-hero p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}

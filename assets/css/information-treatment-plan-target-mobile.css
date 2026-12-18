@@ -1,0 +1,58 @@
+/* Figma vmRiIvSEMZPGOjPhNLi1vf / 1720:87, on page 1712:6863.
+   Keep the desktop banner and the comparison's headers unchanged. */
+
+/* State and confirmation descriptions are left-aligned at every viewport. */
+body[data-portal-table-policy].information-page.treatment-plan-target-page .document-comparison > tbody > tr:nth-child(n+2) > td {
+  text-align: left !important;
+}
+
+.information-page.treatment-plan-target-page .document-callout .target-callout-icon--mobile {
+  display: none;
+}
+
+@media (width < 760px) {
+  .information-page.treatment-plan-target-page .document-callout {
+    min-height: 0;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #f0f0f0;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout__mark {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout .target-callout-icon--desktop {
+    display: none;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout .target-callout-icon--mobile {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  .information-page.treatment-plan-target-page .document-callout p {
+    flex: 1 0 0;
+    min-width: 1px;
+    margin: 0;
+    color: #1e2124;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  /* Explicit page exception to the shared lookup-table centering policy. */
+  body[data-portal-table-policy].information-page.treatment-plan-target-page .document-comparison > tbody > tr > td {
+    text-align: left !important;
+  }
+}

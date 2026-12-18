@@ -1,0 +1,48 @@
+/* 공통 푸터: 첨부 footer__pc.svg (1920 × 322), 콘텐츠 1200px. 관련기관 띠는 별도 유지. */
+.portal-footer { width: 100%; margin: 0; color: #fff; font-family: PretendardGOV, "Noto Sans KR", sans-serif; font-size: 17px; font-weight: 700; line-height: 26px; }
+.portal-footer *, .portal-footer *::before, .portal-footer *::after { box-sizing: border-box; }
+.portal-footer a { color: inherit; text-decoration: none; }
+.portal-footer a[href]:hover { text-decoration: underline; text-underline-offset: 4px; }
+.portal-footer a[aria-disabled="true"] { cursor: default; }
+.portal-footer a:focus-visible, .portal-footer button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.portal-footer img { display: block; flex-shrink: 0; object-fit: contain; }
+.portal-footer__container { width: min(1200px, calc(100% - 48px)); margin: 0 auto; }
+.portal-footer__partners { height: 77px; border-top: 1px solid #d8d8d8; background: #fff; color: #2d2d2d; }
+.portal-footer__partner-row { height: 100%; display: flex; align-items: center; gap: 40px; }
+.portal-footer__controls { display: flex; flex: 0 0 auto; gap: 8px; }
+.portal-footer__controls button { width: 24px; height: 24px; display: grid; place-items: center; padding: 0; border: 1px solid #d8d8d8; border-radius: 0; background: #fff; cursor: pointer; }
+.portal-footer__controls button:hover, .portal-footer__controls button[aria-pressed="true"] { background: #eef2f7; border-color: #58616a; }
+.portal-footer__partner-viewport { min-width: 0; flex: 1; overflow-x: auto; scrollbar-width: none; }
+.portal-footer__partner-viewport::-webkit-scrollbar { display: none; }
+.portal-footer__partner-list { display: flex; align-items: center; width: max-content; min-width: 100%; gap: 40px; }
+.portal-footer__partner-list > a { flex: 0 0 auto; white-space: nowrap; }
+.portal-footer__surface { background: #33363d; }
+.portal-footer__content { padding: 40px 0 24px; }
+.portal-footer .portal-footer__logo { width: 190.3px; height: 43px; }
+.portal-footer__middle { display: grid; grid-template-columns: minmax(0, 1fr) 219px; align-items: start; gap: 24px; margin-top: 39px; }
+.portal-footer__information { min-width: 0; }
+.portal-footer__information address { margin: 0; font-style: normal; font-size: 17px; line-height: 26px; word-break: keep-all; }
+.portal-footer__phone { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; font-size: 17px; line-height: 26px; }
+.portal-footer__hours { display: inline-flex; align-items: center; gap: 8px; }
+.portal-footer__hours::before { content: ""; width: 1px; height: 12px; background: #464c53; }
+.portal-footer__certifications { display: flex; align-items: center; gap: 16px; margin-top: 16px; }
+.portal-footer__certifications img { height: 80px; }
+.portal-footer__bottom { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; margin-top: 40px; border-top: 1px solid #464c53; padding-top: 16px; font-size: 15px; line-height: 23px; }
+.portal-footer__bottom nav { display: flex; flex-wrap: wrap; gap: 16px; }
+.portal-footer__bottom nav a { color: rgb(255 255 255 / 70%); }
+.portal-footer__bottom nav .portal-footer__privacy { color: #fff; }
+.portal-footer__bottom p { margin: 0; }
+@media (max-width: 1000px) {
+  .portal-footer__bottom { flex-direction: column; gap: 12px; }
+}
+@media (width < 760px) {
+  .portal-footer__container { width: calc(100% - 32px); }
+  .portal-footer__partners { height: 64px; }
+  .portal-footer__partner-row { gap: 24px; }
+  .portal-footer__partner-list { gap: 24px; font-size: 15px; }
+  .portal-footer__content { padding: 32px 0 24px; }
+  .portal-footer__middle { grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 32px; }
+  .portal-footer__information address, .portal-footer__phone { font-size: 15px; line-height: 24px; }
+  .portal-footer__phone { gap: 4px 8px; }
+  .portal-footer__bottom { margin-top: 32px; font-size: 13px; line-height: 22px; }
+}

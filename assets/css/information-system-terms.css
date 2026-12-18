@@ -1,0 +1,125 @@
+/* Shared illustration cards: 주요용어 (435:739), 주요내용 (437:411),
+   유보/중단 요건 (449:6848), 결정 확인방법 (452:31746). */
+.withhold-confirmation-page .info-page-title,
+.withhold-requirements-page .info-page-title,
+.system-terms-page .info-page-title {
+  letter-spacing: 1px;
+}
+
+.withhold-confirmation-page .system-definition-list,
+.withhold-requirements-page .system-definition-list,
+.system-key-content-page .system-definition-list,
+.system-terms-page .system-definition-list {
+  display: grid;
+  gap: 12px;
+}
+
+.withhold-confirmation-page .system-definition-card,
+.withhold-requirements-page .system-definition-card,
+.system-key-content-page .system-definition-card,
+.system-terms-page .system-definition-card {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+}
+
+.withhold-confirmation-page .system-definition-card__illustration,
+.withhold-requirements-page .system-definition-card__illustration,
+.system-key-content-page .system-definition-card__illustration,
+.system-terms-page .system-definition-card__illustration {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #b1b8be;
+  border-right: 0;
+  border-radius: 12px 0 0 12px;
+  background: #e6f5f4;
+}
+
+.withhold-confirmation-page .system-definition-card__illustration img,
+.withhold-requirements-page .system-definition-card__illustration img,
+.system-key-content-page .system-definition-card__illustration img,
+.system-terms-page .system-definition-card__illustration img {
+  position: absolute;
+  top: calc(50% + .5px);
+  left: calc(50% - .5px);
+  display: block;
+  width: 120px;
+  height: 120px;
+  max-width: none;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+}
+
+.system-key-content-page .system-definition-card__illustration .system-definition-card__icon--small,
+.system-terms-page .system-definition-card__illustration .system-definition-card__icon--small {
+  width: 100px;
+  height: 100px;
+}
+
+.withhold-confirmation-page .system-definition-card__body,
+.withhold-requirements-page .system-definition-card__body,
+.system-key-content-page .system-definition-card__body,
+.system-terms-page .system-definition-card__body {
+  min-width: 0;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1px solid #b1b8be;
+  border-left: 0;
+  border-radius: 0 12px 12px 0;
+  background: #fff;
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.withhold-confirmation-page .system-definition-card__body h2,
+.withhold-requirements-page .system-definition-card__body h3,
+.system-key-content-page .system-definition-card__body h2,
+.system-terms-page .system-definition-card__body h2 {
+  margin: 0;
+  color: var(--info-text);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 29px;
+}
+
+.withhold-confirmation-page .system-definition-card__body p,
+.withhold-requirements-page .system-definition-card__body p,
+.system-key-content-page .system-definition-card__body p,
+.system-terms-page .system-definition-card__body p {
+  margin: 0;
+}
+
+@media (width < 760px) {
+  .withhold-confirmation-page .system-definition-card,
+  .withhold-requirements-page .system-definition-card,
+  .system-key-content-page .system-definition-card,
+  .system-terms-page .system-definition-card {
+    grid-template-columns: 1fr;
+  }
+
+  .withhold-confirmation-page .system-definition-card__illustration,
+  .withhold-requirements-page .system-definition-card__illustration,
+  .system-key-content-page .system-definition-card__illustration,
+  .system-terms-page .system-definition-card__illustration {
+    min-height: 144px;
+    border-right: 1px solid #b1b8be;
+    border-bottom: 0;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .withhold-confirmation-page .system-definition-card__body,
+  .withhold-requirements-page .system-definition-card__body,
+  .system-key-content-page .system-definition-card__body,
+  .system-terms-page .system-definition-card__body {
+    padding: 24px 20px;
+    border-left: 1px solid #b1b8be;
+    border-top: 0;
+    border-radius: 0 0 12px 12px;
+  }
+}

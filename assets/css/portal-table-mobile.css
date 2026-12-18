@@ -1,0 +1,207 @@
+/* PORTAL TABLE RULE: <760px means no horizontal scrolling, clipping or scaling.
+ * The mobile layout policy intentionally overrides page-specific desktop widths.
+ * 2–3 column comparisons stay tables; wide lists/statistics become labeled cards.
+ */
+@media (width < 760px) {
+  /* Fixed desktop popup frames must also shrink, or their tables cannot fit. */
+  body[data-portal-table-policy].information-popup-page .info-popup-frame {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+  body[data-portal-table-policy].information-popup-page .info-popup-body,
+  body[data-portal-table-policy].information-popup-page .info-popup-body > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  body[data-portal-table-policy] .portal-table-container {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    border-top: 0;
+  }
+  body[data-portal-table-policy] table:not(.calendar-table) {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    table-layout: fixed !important;
+  }
+  body[data-portal-table-policy] table:not(.calendar-table) > colgroup > col,
+  body[data-portal-table-policy] table:not(.calendar-table) > :is(thead, tbody, tfoot) > tr > :is(th, td) {
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+  body[data-portal-table-policy] table:not(.calendar-table) :is(a, button, input, select, textarea) {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+  body[data-portal-table-policy] .portal-table-fit > :is(thead, tbody, tfoot) > tr > :is(th, td) {
+    padding: 12px 8px;
+    height: auto !important;
+    line-height: 1.5;
+  }
+  body[data-portal-table-policy] .portal-table-cards {
+    position: relative;
+    display: block !important;
+    border: 0 !important;
+    border-spacing: 0;
+    background: transparent;
+  }
+  body[data-portal-table-policy] .portal-table-cards > colgroup { display: none; }
+  /* Keep real column headers in the accessibility tree; no duplicate controls. */
+  body[data-portal-table-policy] .portal-table-cards > thead {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  body[data-portal-table-policy] .portal-table-cards > :is(tbody, tfoot) {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+  }
+  body[data-portal-table-policy] .portal-table-cards > :is(tbody, tfoot) > tr:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 16px;
+    min-width: 0;
+    width: 100%;
+    height: auto !important;
+    margin: 0;
+    padding: 16px;
+    border: 1px solid #cdd1d5;
+    border-radius: 12px;
+    background: #fff;
+    box-sizing: border-box;
+  }
+  body[data-portal-table-policy] .portal-table-cards tr[hidden] { display: none !important; }
+  body[data-portal-table-policy] .portal-table-cards > thead > tr > :is(th, td) { display: table-cell !important; }
+  body[data-portal-table-policy] .portal-table-cards tr[data-mobile-context]:not([data-mobile-context=''])::before {
+    content: attr(data-mobile-context);
+    grid-column: 1 / -1;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #eef2f7;
+    color: #33363d;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  body[data-portal-table-policy] .portal-table-cards > :is(tbody, tfoot) > tr > :is(th, td) {
+    display: block !important;
+    min-width: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: #1e2124;
+    font-size: 15px !important;
+    font-weight: 400;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    overflow: visible !important;
+  }
+  body[data-portal-table-policy] .portal-table-cards > :is(tbody, tfoot) > tr > [data-mobile-label]:not([data-mobile-label=''])::before {
+    content: attr(data-mobile-label);
+    display: block;
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 4px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #58616a;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+  body[data-portal-table-policy] .portal-table-cards .portal-table-wide-cell { grid-column: 1 / -1; }
+  body[data-portal-table-policy] .portal-table-cards > tbody > tr > th {
+    font-size: 17px !important;
+    font-weight: 700;
+  }
+  body[data-portal-table-policy] .portal-table-cards > tbody > tr > .portal-table-card-title {
+    order: -1;
+    padding-bottom: 12px !important;
+    border-bottom: 1px solid #e6e8ea !important;
+    font-size: 17px !important;
+    font-weight: 700;
+  }
+  body[data-portal-table-policy] .portal-table-cards :is(td, th) > a {
+    display: inline-block !important;
+    width: auto !important;
+    max-width: 100%;
+    white-space: normal !important;
+    -webkit-line-clamp: unset !important;
+    overflow: visible !important;
+  }
+  body[data-portal-table-policy] .portal-table-cards :is(td, th) :is(button, .small-button, .button, .user-table__button) {
+    min-height: 40px;
+    height: auto;
+    padding: 8px 12px;
+    box-sizing: border-box;
+  }
+  body[data-portal-table-policy] .portal-table-cards .portal-table-message-row > :is(td, th) {
+    grid-column: 1 / -1;
+    padding: 16px 0 !important;
+    text-align: center !important;
+  }
+  body[data-portal-table-policy] .portal-table-cards .stat-sex-label { position: static; display: inline-block; margin-right: 8px; }
+  body[data-portal-table-policy] .portal-table-cards :is(a, button, input):focus-visible { outline: 2px solid #256ef4; outline-offset: 3px; }
+}
+
+/* Lookup-data alignment applies at every viewport size, including mobile cards.
+ * Calendar grids and explicitly marked input-form tables keep their own alignment.
+ * Currency is opt-in: dates, counts, phone numbers and distances are not amounts.
+ */
+body[data-portal-table-policy] table:not(.calendar-table, [data-mobile-table="calendar"], [data-table-layout="form"])
+  > :is(thead, tbody, tfoot) > tr > :is(th, td) {
+  text-align: center !important;
+}
+
+body[data-portal-table-policy] .portal-table-cards tr[data-mobile-context]:not([data-mobile-context=''])::before {
+  text-align: center;
+}
+
+/* Center the whole name/distance or title/lock group, not just its text. */
+body[data-portal-table-policy] .portal-responsive-table :is(.institution-name, .community-private-title) {
+  justify-content: center;
+}
+
+body[data-portal-table-policy] .portal-responsive-table .institution-name {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+body[data-portal-table-policy] .portal-responsive-table .community-private-title > a {
+  flex: 0 1 auto;
+}
+
+body[data-portal-table-policy] table:not(.calendar-table, [data-mobile-table="calendar"], [data-table-layout="form"])
+  > :is(tbody, tfoot) > tr > [data-table-cell="amount"] {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}

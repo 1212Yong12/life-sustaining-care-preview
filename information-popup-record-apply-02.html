@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="assets/js/portal-responsive.js?v=20260916-device2"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="기록열람 신청 2단계 대상환자 정보 입력 팝업">
+  <title>2단계 대상환자 | 기록열람 신청</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/layout.css?v=20260830-krds-gnb6">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/information-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/information-record-popups.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="information-popup-page record-popup-page" data-record-step="2">
+  
+  <article class="info-popup-frame" aria-labelledby="popup-title">
+    <header class="info-popup-header"><h1 id="popup-title">기록열람 신청</h1></header>
+    <form class="info-popup-body" method="dialog" autocomplete="off" data-record-form>
+      <div class="popup-title-stepper">
+        <h2 class="popup-page-title">2단계 대상환자</h2>
+        <div class="popup-progress" role="group" aria-label="기록열람 신청 진행 단계">
+          <div class="popup-progress__step"><div class="popup-progress__track"><span class="popup-progress__marker"><img src="assets/images/information/popups/step-complete.svg" alt="완료" width="20" height="20"></span><img class="popup-progress__line" src="assets/images/information/popups/step-line-complete.svg" alt=""></div><div class="popup-progress__label"><small>1단계</small><strong>신청인</strong></div></div>
+          <div class="popup-progress__step" aria-current="step"><div class="popup-progress__track"><span class="popup-progress__marker is-current" aria-label="현재 단계"></span><img class="popup-progress__line" src="assets/images/information/popups/step-line-before.svg" alt=""></div><div class="popup-progress__label"><small>2단계</small><strong>대상환자</strong></div></div>
+          <div class="popup-progress__step"><div class="popup-progress__track"><span class="popup-progress__marker is-before"></span><img class="popup-progress__line" src="assets/images/information/popups/step-line-before.svg" alt=""></div><div class="popup-progress__label"><small>3단계</small><strong>열람기록신청</strong></div></div>
+          <div class="popup-progress__step"><div class="popup-progress__track"><span class="popup-progress__marker is-before"></span></div><div class="popup-progress__label"><small>4단계</small><strong>제출서류</strong></div></div>
+        </div>
+      </div>
+      <section class="popup-form-section" aria-labelledby="patient-title">
+        <div class="popup-section-head"><h2 id="patient-title">기록을 열람할 환자</h2><p>신청 대상 환자 정보 입력</p></div>
+        <div class="popup-field-grid">
+          <label class="popup-field"><span>성명</span><input type="text" data-sample="시연용 이름" placeholder="성명을 입력하세요." required></label>
+          <label class="popup-field"><span>전화번호</span><input type="tel" inputmode="numeric" pattern="[0-9]{9,11}" data-sample="01000000000" placeholder="-없이 입력하세요." required></label>
+          <div class="popup-field-group popup-field--wide"><span>주민등록번호</span><div class="popup-split-control"><label class="popup-field"><span class="sr-only">주민등록번호 앞자리</span><input type="text" inputmode="numeric" minlength="6" maxlength="6" pattern="[0-9]{6}" data-sample="000000" required></label><span aria-hidden="true">-</span><label class="popup-field"><span class="sr-only">주민등록번호 뒷자리</span><input type="password" inputmode="numeric" minlength="7" maxlength="7" pattern="[0-9]{7}" data-sample="0000000" required></label></div></div>
+          <div class="popup-field popup-field--wide"><span>주소</span><div class="popup-field__stack"><div class="popup-address-row"><input class="is-muted" aria-label="우편번호" placeholder="우편번호" data-postcode readonly><button class="popup-small-button" type="button" data-record-address>주소검색</button></div><input class="is-muted" aria-label="기본 주소" placeholder="주소를 입력해주세요." data-address readonly><input type="text" aria-label="상세주소" data-sample="시연용 상세주소" placeholder="상세주소를 입력해주세요."></div></div>
+        </div>
+      </section>
+      <div class="popup-button-row"><a class="popup-button" href="information-popup-record-apply-01.html">이전</a><button class="popup-button popup-button--primary" type="submit">다음</button></div>
+      <p class="record-demo-status" role="status" aria-live="polite" data-record-status></p>
+    </form>
+  </article>
+  <script src="assets/js/information-record-popups.js?v=20260914-clean-preview1" defer></script>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

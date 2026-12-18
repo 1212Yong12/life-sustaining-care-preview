@@ -1,0 +1,130 @@
+/* Figma 555:22402 / 555:22558 and 596:7257:
+   shared compact heading icons inside outline cards. */
+:is(.information-page, .english-page):is(.withhold-requirements-page, .withhold-confirmation-page, .system-terms-page, .system-key-content-page) .system-definition-card {
+  display: block;
+  padding: 24px 32px;
+  border: 1px solid #b1b8be;
+  border-radius: 12px;
+  background: #fff;
+}
+
+:is(.information-page, .english-page):is(.withhold-requirements-page, .withhold-confirmation-page, .system-terms-page, .system-key-content-page) .system-definition-card__body {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+:is(.information-page, .english-page):is(.withhold-requirements-page, .withhold-confirmation-page, .system-terms-page, .system-key-content-page) .system-definition-card__body :is(h2, h3) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1e2124;
+}
+
+:is(.information-page, .english-page):is(.withhold-requirements-page, .withhold-confirmation-page, .system-terms-page, .system-key-content-page) .system-definition-card__title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.withhold-card-icon {
+  display: inline-flex;
+  flex: 0 0 24px;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.withhold-card-icon img {
+  display: block;
+  flex: none;
+  max-width: none;
+  object-fit: contain;
+}
+
+/* Preserve the exported vector bounds and transforms from the 24px Figma nodes. */
+.withhold-card-icon--blood img,
+.withhold-card-icon--medicine img,
+.withhold-card-icon--doctor img {
+  width: 17.5px;
+  height: 21.5px;
+}
+
+.withhold-card-icon--medical img {
+  width: 20.5px;
+  height: 21.5px;
+  margin-left: 1px;
+}
+
+.withhold-card-icon--blood img,
+.withhold-card-icon--medical img,
+.withhold-card-icon--medicine img {
+  transform: scaleX(-1);
+}
+
+.withhold-card-icon--assignments img {
+  width: 21.5px;
+  height: 19.5px;
+}
+
+.withhold-card-icon--family img {
+  width: 19.5px;
+  height: 19.5px;
+}
+
+.withhold-card-icon--doctor img,
+.withhold-card-icon--family img {
+  transform: scaleY(-1);
+}
+
+.withhold-card-icon--agreement img,
+.withhold-card-icon--hospital img,
+.withhold-card-icon--healthcare img {
+  width: 24px;
+  height: 24px;
+}
+
+@media (width < 760px) {
+  :is(.information-page, .english-page):is(.withhold-requirements-page, .withhold-confirmation-page, .system-terms-page, .system-key-content-page) .system-definition-card {
+    padding-inline: 20px;
+  }
+}
+
+/* Reset superseded mobile illustration-card styles on the revised content pages. */
+:is(.information-page, .english-page):is(.system-terms-page, .system-key-content-page) .system-definition-list {
+  gap: 12px;
+}
+
+:is(.information-page, .english-page):is(.system-terms-page, .system-key-content-page) .system-definition-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+:is(.information-page, .english-page):is(.system-terms-page, .system-key-content-page) .system-definition-card__body h2 {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 19px;
+  line-height: 29px;
+}
+
+.withhold-card-icon--cardiogram img,
+.withhold-card-icon--kit img {
+  width: 21.5px;
+  height: 19.5px;
+}
+
+.withhold-card-icon--aids img {
+  width: 17.5px;
+  height: 21.5px;
+}
+
+.withhold-card-icon--capsule img {
+  width: 19.5px;
+  height: 21.5px;
+  transform: scaleX(-1);
+}

@@ -1,0 +1,433 @@
+/* 연명의료계획서 작성 가능 기관 — Figma 451:30616.
+   Reuses the existing institution search, table and pagination patterns;
+   all overrides are limited to this page. */
+.plan-institutions-page .document-page {
+  padding-bottom: 0;
+}
+
+.plan-institutions-page .info-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.plan-institutions-page .document-page .info-page-title {
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.plan-institutions-page .institution-intro {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 128px;
+  margin: 0 0 40px;
+  padding: 24px 32px;
+  border-radius: 12px;
+  background: #e6f5f4;
+  color: var(--info-text, #1e2124);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 29px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.plan-institutions-page .institution-intro__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 80px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.plan-institutions-page .institution-intro__icon img {
+  display: block;
+  width: 60px;
+  height: 60px;
+}
+
+.plan-institutions-page .institution-intro p {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+}
+
+.plan-institutions-page .institution-heading {
+  margin: 0 0 24px;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+}
+
+.plan-institutions-page .institution-description {
+  position: relative;
+  margin: 0 0 40px;
+  padding-left: 32px;
+  color: #464c53;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.plan-institutions-page .institution-description::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #464c53;
+}
+
+.plan-institutions-page .institution-search {
+  display: grid;
+  gap: 16px;
+  margin: 0 0 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+}
+
+.plan-institutions-page .institution-search__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.plan-institutions-page .institution-search__district {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 130px;
+  align-items: end;
+  gap: 8px;
+}
+
+.plan-institutions-page .institution-field,
+.plan-institutions-page .institution-field:last-child {
+  display: grid;
+  grid-column: auto;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
+}
+
+.plan-institutions-page .institution-field > label {
+  color: #464c53;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 23px;
+}
+
+.plan-institutions-page .institution-field select,
+.plan-institutions-page .institution-field input,
+.plan-institutions-page .institution-field .krds-dropdown__trigger {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  min-height: 48px;
+  border: 1px solid #58616a;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #1e2124;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.plan-institutions-page .institution-field input {
+  padding: 0 16px;
+}
+
+.plan-institutions-page .institution-field input::placeholder {
+  color: #8a949e;
+  opacity: 1;
+}
+
+.plan-institutions-page .institution-field select {
+  appearance: none;
+  padding: 0 52px 0 16px;
+  background-image: url("../images/common/select-arrow-filled.svg");
+  background-position: right 16px center;
+  background-repeat: no-repeat;
+  background-size: 20px;
+}
+
+.plan-institutions-page .institution-field .krds-dropdown {
+  --krds-dropdown-arrow: url("../images/common/select-arrow-filled.svg");
+  width: 100%;
+  min-width: 0;
+}
+
+.plan-institutions-page .institution-field .krds-dropdown__label,
+.plan-institutions-page .institution-field .krds-dropdown__option-label {
+  color: inherit;
+  font-size: 17px;
+  line-height: 26px;
+  white-space: nowrap;
+}
+
+.plan-institutions-page .institution-field .krds-dropdown__trigger:focus-visible,
+.plan-institutions-page .institution-field .krds-dropdown.is-open .krds-dropdown__trigger {
+  border: 2px solid #006072;
+  padding-left: 15px;
+  padding-right: 51px;
+  background-position: right 15px center;
+}
+
+.plan-institutions-page .institution-field .krds-dropdown.is-placeholder .krds-dropdown__trigger {
+  color: #8a949e;
+}
+
+.plan-institutions-page .institution-search__keyword {
+  padding-bottom: 24px;
+  box-shadow: inset 0 -1px #d8d8d8;
+}
+
+.plan-institutions-page .institution-search__actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.plan-institutions-page .institution-search .info-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 78px;
+  min-height: 48px;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid #58616a;
+  border-radius: 6px;
+  background: #fff;
+  color: #1e2124;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  white-space: nowrap;
+}
+
+.plan-institutions-page .institution-search .info-button--primary {
+  border-color: #2d2d2d;
+  background: #2d2d2d;
+  color: #fff;
+}
+
+.plan-institutions-page .institution-location img {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+}
+
+.plan-institutions-page .institution-map {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 550px;
+  min-height: 550px;
+  margin: 0 0 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: #cdd1d5;
+  color: rgb(0 0 0 / 10%);
+  font-size: 66px;
+  font-weight: 700;
+  line-height: 99px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.plan-institutions-page .institution-results__top {
+  margin: 0 0 16px;
+}
+
+.plan-institutions-page .institution-results__top strong {
+  color: #131416;
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.plan-institutions-page .institution-results .info-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 0;
+}
+
+.plan-institutions-page .institution-results .info-table {
+  width: 100%;
+  min-width: 894px;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.plan-institutions-page .institution-results .info-table th:nth-child(n) {
+  width: auto;
+}
+
+/* Figma 614:1174: institution / distance / address / phone / map. */
+.plan-institutions-page .institution-col-name { width: 165px; }
+.plan-institutions-page .institution-col-distance { width: 80px; }
+.plan-institutions-page .institution-col-address { width: 448px; }
+.plan-institutions-page .institution-col-phone { width: 121px; }
+.plan-institutions-page .institution-col-view { width: 80px; }
+
+.plan-institutions-page .institution-results .info-table th {
+  height: 39px;
+  min-height: 0;
+  padding: 8px 16px;
+  border: 0;
+  background: #f0f0f0;
+  color: #1d1d1d;
+  box-shadow: inset 0 -1px #c6c6c6;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 23px;
+  text-align: left;
+}
+
+.plan-institutions-page .institution-results .info-table td {
+  height: 50px;
+  padding: 12px 16px;
+  border: 0;
+  background: #fff;
+  color: #464c53;
+  box-shadow: inset 0 -1px #cdd1d5;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.plan-institutions-page .institution-name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.plan-institutions-page .institution-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  min-width: 0;
+  height: 26px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  vertical-align: top;
+  cursor: pointer;
+}
+
+.plan-institutions-page .institution-pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.plan-institutions-page .institution-pagination > button,
+.plan-institutions-page .institution-pagination > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 40px;
+  height: 40px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #33363d;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.plan-institutions-page .institution-pagination > .is-current {
+  background: #006072;
+  color: #fff;
+  font-weight: 700;
+}
+
+.plan-institutions-page .institution-pagination > .institution-pagination__direction {
+  gap: 4px;
+  min-width: 62px;
+  padding: 0;
+}
+
+.plan-institutions-page .institution-pagination > button:disabled {
+  color: #8a949e;
+  cursor: default;
+}
+
+.plan-institutions-page .institution-pagination > button:not(:disabled):hover {
+  background: #e6f5f4;
+}
+
+.plan-institutions-page .institution-status {
+  margin: 16px 0 0;
+  padding: 12px 16px;
+  border: 1px solid #b1b8be;
+  border-radius: 6px;
+  background: #f4f5f6;
+  color: #464c53;
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.plan-institutions-page .institution-status[hidden] {
+  display: none;
+}
+
+.plan-institutions-page .document-page button:focus-visible,
+.plan-institutions-page .document-page input:focus-visible,
+.plan-institutions-page .document-page select:focus-visible,
+.plan-institutions-page .document-page [tabindex="0"]:focus-visible {
+  outline: 2px solid #006072;
+  outline-offset: 3px;
+}
+
+@media (width < 760px) {
+  .plan-institutions-page .institution-intro {
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .plan-institutions-page .institution-intro__icon {
+    flex-basis: 64px;
+    width: 64px;
+    height: 64px;
+  }
+
+  .plan-institutions-page .institution-intro__icon img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .plan-institutions-page .institution-search__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plan-institutions-page .institution-map {
+    height: 360px;
+    min-height: 360px;
+    font-size: clamp(28px, 7vw, 48px);
+    line-height: 1.5;
+  }
+}

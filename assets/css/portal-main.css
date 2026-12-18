@@ -1,0 +1,147 @@
+/* Admin home revision — Figma 592:3943. Shared admin pages stay unchanged. */
+body[data-static-page="portal-main"] .summary-card {
+  height: 126px;
+  padding: 24px;
+}
+
+body[data-static-page="portal-main"] .summary-card strong {
+  font-size: 32px;
+}
+
+body[data-static-page="portal-main"] .stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 20px;
+}
+
+body[data-static-page="portal-main"] .panel-grid {
+  width: 100%;
+  max-width: 1432px;
+  gap: 32px;
+}
+
+body[data-static-page="portal-main"] .panel {
+  height: auto;
+  min-height: 361px;
+  padding: 20px;
+}
+
+body[data-static-page="portal-main"] .panel--completion,
+body[data-static-page="portal-main"] .panel--education {
+  min-height: 471px;
+}
+
+body[data-static-page="portal-main"] .panel header {
+  height: 26px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+body[data-static-page="portal-main"] .panel header a {
+  gap: 4px;
+  white-space: nowrap;
+}
+
+body[data-static-page="portal-main"] .panel header a img {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+body[data-static-page="portal-main"] .table-wrap {
+  margin: 0;
+  padding: 0;
+}
+
+body[data-static-page="portal-main"] .dashboard-table {
+  min-width: 0;
+  table-layout: fixed;
+  line-height: 1.5;
+}
+
+body[data-static-page="portal-main"] .table-col-course {
+  width: 39.393939%;
+}
+
+body[data-static-page="portal-main"] .table-col-title {
+  width: 24.242424%;
+}
+
+body[data-static-page="portal-main"] .dashboard-table th {
+  height: 39px;
+  padding: 8px 16px;
+  border: 0;
+  background: var(--line);
+  text-align: center;
+}
+
+body[data-static-page="portal-main"] .dashboard-table td {
+  height: 70px;
+  padding: 12px 16px;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+body[data-static-page="portal-main"] .dashboard-table--course td {
+  height: 48px;
+}
+
+body[data-static-page="portal-main"] .dashboard-table--course td:first-child,
+body[data-static-page="portal-main"] .dashboard-table--course td:nth-child(2),
+body[data-static-page="portal-main"] .dashboard-table--completion td:nth-child(2),
+body[data-static-page="portal-main"] .dashboard-table--education td:first-child,
+body[data-static-page="portal-main"] .dashboard-table--education td:nth-child(2) {
+  text-align: left;
+}
+
+body[data-static-page="portal-main"] .dashboard-table .table-empty {
+  height: 240px;
+  text-align: center;
+}
+
+body[data-static-page="portal-main"] .table-wrap:focus-visible {
+  outline: 2px solid var(--button);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1500px) {
+  body[data-static-page="portal-main"] .summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1479px) {
+  body[data-static-page="portal-main"] .panel-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  body[data-static-page="portal-main"] .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  body[data-static-page="portal-main"] .summary-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body[data-static-page="portal-main"] .panel-grid {
+    gap: 20px;
+  }
+
+  body[data-static-page="portal-main"] .panel {
+    padding: 20px 12px;
+  }
+
+  body[data-static-page="portal-main"] .panel h2 {
+    font-size: 16px;
+  }
+
+  body[data-static-page="portal-main"] .panel header a {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,19 @@
+/* Fit the complete original branch geometry to the mobile viewport. */
+
+@media (width < 760px) {
+  .withhold-flow-page--revised .system-flow__viewport {
+    width: 100%;
+    margin-inline: 0;
+  }
+
+  .withhold-flow-page--revised .system-flow__viewport.is-fit {
+    height: var(--flow-fit-height);
+    overflow: hidden;
+  }
+
+  .withhold-flow-page--revised .system-flow__viewport.is-fit .system-flow__chart {
+    margin: 0;
+    transform: scale(var(--flow-fit-scale));
+    transform-origin: left top;
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko" class="classroom-online-document">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>공지사항 | 온라인 강의실</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/education-table-guide.css?v=20260914-table-head1">
+  <link rel="stylesheet" href="assets/css/classroom-home.css?v=20260916-breakpoints1">
+  <link rel="stylesheet" href="assets/css/classroom-online.css?v=20260916-breakpoints1">
+  <script src="assets/js/classroom.js?v=20260916-device1" defer></script>
+  <link rel="stylesheet" href="assets/css/portal-table-mobile.css?v=20260917-alignment1">
+</head>
+<body data-portal-table-policy class="is-online">
+  <div class="classroom-app">
+    <header class="classroom-header"><a class="online-brand" href="education-index.html" aria-label="교육포털 가이드로 이동"><img src="assets/images/classroom/logo.svg" width="190" height="43" alt="국가생명윤리정책원 국립연명의료관리기관"></a></header>
+    <div class="classroom-layout">
+      <aside class="classroom-sidebar">
+        <h1 class="sidebar-heading">온라인 강의실</h1>
+        <div class="mobile-current"><img src="assets/images/classroom/notice.svg" width="20" height="20" alt=""><span>공지사항</span></div>
+        <button class="mobile-menu-button" type="button" aria-label="메뉴 열기" aria-controls="classroom-nav" aria-expanded="false"><img src="assets/images/classroom/menu.svg" width="24" height="24" alt=""></button>
+        <nav class="classroom-nav" id="classroom-nav" aria-label="온라인 강의실 메뉴">
+          <a href="classroom-home.html"><img src="assets/images/classroom/home.svg" width="20" height="20" alt="">홈</a>
+          <a class="is-active" href="classroom-notice.html" aria-current="page"><img src="assets/images/classroom/notice.svg" width="20" height="20" alt="">공지사항</a>
+          <a href="classroom-curriculum.html"><img src="assets/images/classroom/curriculum.svg" width="20" height="20" alt="">학습목차</a>
+          <a href="classroom-exam.html"><img src="assets/images/classroom/exam.svg" width="20" height="20" alt="">시험</a>
+          <a href="classroom-survey.html"><img src="assets/images/classroom/survey.svg" width="20" height="20" alt="">설문</a>
+          <a href="classroom-qa.html"><img src="assets/images/classroom/qa.svg" width="20" height="20" alt="">Q&amp;A</a>
+          <a href="classroom-material.html"><img src="assets/images/classroom/material.svg" width="20" height="20" alt="">자료실</a>
+        </nav>
+      </aside>
+      <main class="classroom-content" id="classroom-content">
+        <h2 class="content-title">공지사항</h2>
+        <div class="section-stack">
+        <section class="progress-card" aria-label="학습 현황">
+          <div class="progress-summary">
+            <div class="dday-box">
+              <span class="dday-label">D-day</span>
+              <strong class="dday-value">D-14</strong>
+              <time class="dday-date" datetime="2025-08-12T00:00:00">25.08.12 00:00:00~</time>
+            </div>
+            <div class="progress-list">
+              <div class="progress-item">
+                <span class="progress-track" role="progressbar" aria-label="나의 진도율" aria-valuemin="0" aria-valuemax="100" aria-valuenow="71"><span class="progress-fill" style="width:71%"></span></span>
+                <strong>나의 진도율</strong><span class="progress-percent">71%</span>
+              </div>
+              <div class="progress-item">
+                <span class="progress-track" role="progressbar" aria-label="권장 진도율" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42"><span class="progress-fill" style="width:42%"></span></span>
+                <strong>권장 진도율</strong><span class="progress-percent">42%</span>
+              </div>
+            </div>
+          </div>
+          <a class="continue-button" href="classroom-curriculum.html"><span>이어서</span><span>학습하기</span></a>
+        </section>
+          <section class="data-section">
+          <form class="search-tools" role="search">
+            <select class="is-placeholder" aria-label="검색 구분"><option value="">전체</option><option value="title">제목</option><option value="content">내용</option></select>
+            <div class="search-field"><input type="search" aria-label="검색어" placeholder="검색어를 입력해주세요."><button type="submit" aria-label="검색"><img src="assets/images/classroom/search.svg" width="20" height="20" alt=""></button></div>
+          </form>
+          <div class="table-scroll" role="region" aria-label="공지사항 목록" tabindex="0">
+            <table class="data-table">
+              <caption class="sr-only">공지사항 목록</caption>
+              <colgroup><col style="width:80px"><col style="width:235px"><col style="width:84px"><col style="width:80px"><col style="width:121px"><col style="width:80px"></colgroup>
+              <thead><tr><th scope="col">번호</th><th scope="col">제목</th><th scope="col">첨부파일</th><th scope="col">등록자</th><th scope="col">등록일</th><th scope="col">조회수</th></tr></thead>
+              <tbody><tr><td>01</td><td class="title-cell">등록기관 운영가이드</td><td><img class="attachment-icon" src="assets/images/classroom/attachment.svg" width="24" height="24" alt="첨부파일 있음"></td><td>홍길동</td><td>2026.07.28</td><td>510</td></tr></tbody>
+            </table>
+          </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="assets/js/portal-table-mobile.js?v=20260916-breakpoints1" defer></script>
+</body>
+</html>

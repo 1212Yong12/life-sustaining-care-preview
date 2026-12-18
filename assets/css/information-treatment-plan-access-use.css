@@ -1,0 +1,94 @@
+/* 연명의료계획서 조회·열람 및 활용 — Figma 443:8004. */
+.treatment-plan-access-page .document-page {
+  padding-bottom: 0;
+}
+
+.treatment-plan-access-page .info-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.treatment-plan-access-page .document-page .info-page-title {
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.treatment-plan-access-page .document-access-list {
+  gap: 40px;
+}
+
+.treatment-plan-access-page .document-access-item {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.treatment-plan-access-page .document-access-item h2 {
+  margin: 0 0 24px;
+  color: #1d1d1d;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 38px;
+  letter-spacing: 1px;
+}
+
+.treatment-plan-access-page .document-access-bullets {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treatment-plan-access-page .document-access-bullets li {
+  position: relative;
+  min-width: 0;
+  padding-left: 32px;
+  color: var(--info-subtle);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 26px;
+  letter-spacing: 0;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.treatment-plan-access-page .document-access-bullets li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--info-subtle);
+}
+
+.treatment-plan-access-page .document-access-item .document-inline-button {
+  display: flex;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  min-width: 64px;
+  min-height: 40px;
+  margin: 12px 0 0 32px;
+  padding: 7px 12px;
+  gap: 4px;
+  border-radius: 6px;
+  color: var(--info-text);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.treatment-plan-access-page .document-inline-button img {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+@media (max-width: 1000px) {
+  .treatment-plan-access-page .plan-access-desktop-break {
+    display: none;
+  }
+}
